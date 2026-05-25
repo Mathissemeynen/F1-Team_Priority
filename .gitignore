@@ -1,0 +1,60 @@
+# ── Large data files ──────────────────────────────────────────────────────────
+data/master_laps.csv
+data/laptime_model_dataset.csv
+data/overtake_dataset.csv
+data/raw/
+data/cache/
+
+# ── FastF1 cache ──────────────────────────────────────────────────────────────
+cache/
+fastf1_cache/
+*.f1cache
+
+# ── Trained model files (too large for Git) ───────────────────────────────────
+models/*.pkl
+models/test_predictions.csv
+models/laptime_feature_importance.csv
+models/laptime_model_eval.csv
+
+# ── Generated calibration outputs ─────────────────────────────────────────────
+# Keep: base_table.csv, decision_points.csv, counterfactual_timelines.csv
+# These are manageable in size and needed for reproducibility checks
+calibration/results/
+calibration/features.csv
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── VSCode ────────────────────────────────────────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Thesis document files ─────────────────────────────────────────────────────
+thesis/
+*.docx
+*.pdf
+
+# ── Logs and temp files ───────────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+logs/

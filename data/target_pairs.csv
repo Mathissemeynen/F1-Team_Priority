@@ -1,0 +1,177 @@
+Season,Round,RaceName,TeamA,LeadDriverA,SecondDriverA,TeamB,LeadDriverB,SecondDriverB
+2018,1,Australian Grand Prix,Ferrari,VET,RAI,Mercedes,HAM,BOT
+2018,2,Bahrain Grand Prix,Ferrari,VET,RAI,Mercedes,HAM,BOT
+2018,3,Chinese Grand Prix,Ferrari,VET,RAI,Mercedes,HAM,BOT
+2018,4,Azerbaijan Grand Prix,Ferrari,VET,RAI,Mercedes,HAM,BOT
+2018,5,Spanish Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,6,Monaco Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,7,Canadian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,8,French Grand Prix,Ferrari,VET,RAI,Mercedes,HAM,BOT
+2018,9,Austrian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,10,British Grand Prix,Ferrari,VET,RAI,Mercedes,HAM,BOT
+2018,11,German Grand Prix,Ferrari,VET,RAI,Mercedes,HAM,BOT
+2018,12,Hungarian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,13,Belgian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,14,Italian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,15,Singapore Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,16,Russian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,17,Japanese Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,18,United States Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,19,Mexican Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,20,Brazilian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2018,21,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,RAI
+2019,1,Australian Grand Prix,Mercedes,BOT,HAM,Red Bull Racing,VER,GAS
+2019,2,Bahrain Grand Prix,Mercedes,BOT,HAM,Red Bull Racing,VER,GAS
+2019,3,Chinese Grand Prix,Mercedes,BOT,HAM,Red Bull Racing,VER,GAS
+2019,4,Azerbaijan Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,GAS
+2019,5,Spanish Grand Prix,Mercedes,BOT,HAM,Ferrari,VET,LEC
+2019,6,Monaco Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,GAS
+2019,7,Canadian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,LEC
+2019,8,French Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,LEC
+2019,9,Austrian Grand Prix,Mercedes,HAM,BOT,Ferrari,VET,LEC
+2019,10,British Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,GAS
+2019,11,German Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,GAS
+2019,12,Hungarian Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,GAS
+2019,13,Belgian Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2019,14,Italian Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2019,15,Singapore Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2019,16,Russian Grand Prix,Mercedes,HAM,BOT,Ferrari,LEC,VET
+2019,17,Japanese Grand Prix,Mercedes,HAM,BOT,Ferrari,LEC,VET
+2019,18,Mexican Grand Prix,Mercedes,HAM,BOT,Ferrari,LEC,VET
+2019,19,United States Grand Prix,Mercedes,HAM,BOT,Ferrari,LEC,VET
+2019,20,Brazilian Grand Prix,Mercedes,HAM,BOT,Ferrari,LEC,VET
+2019,21,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,1,Austrian Grand Prix,Mercedes,BOT,HAM,Ferrari,LEC,VET
+2020,2,Styrian Grand Prix,Mercedes,BOT,HAM,Ferrari,LEC,VET
+2020,3,Hungarian Grand Prix,Mercedes,BOT,HAM,McLaren,NOR,SAI
+2020,4,British Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,5,70th Anniversary Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,6,Spanish Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,7,Belgian Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,8,Italian Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,9,Tuscan Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,10,Russian Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,11,Eifel Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,12,Portuguese Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,13,Emilia Romagna Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,14,Turkish Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,15,Bahrain Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2020,16,Sakhir Grand Prix,Mercedes,BOT,RUS,Red Bull Racing,VER,ALB
+2020,17,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,ALB
+2021,1,Bahrain Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,2,Emilia Romagna Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,3,Portuguese Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,4,Spanish Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,5,Monaco Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,7,French Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,8,Styrian Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,9,Austrian Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,10,British Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,11,Hungarian Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,12,Belgian Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,13,Dutch Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,14,Italian Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,15,Russian Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,16,Turkish Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2021,17,United States Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,18,Mexico City Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,19,São Paulo Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,20,Qatar Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,21,Saudi Arabian Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,BOT
+2021,22,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,Red Bull Racing,VER,PER
+2022,1,Bahrain Grand Prix,Ferrari,LEC,SAI,Mercedes,HAM,RUS
+2022,2,Saudi Arabian Grand Prix,Ferrari,LEC,SAI,Mercedes,HAM,RUS
+2022,3,Australian Grand Prix,Ferrari,LEC,SAI,Red Bull Racing,VER,PER
+2022,4,Emilia Romagna Grand Prix,Ferrari,LEC,SAI,Mercedes,RUS,HAM
+2022,5,Miami Grand Prix,Ferrari,LEC,SAI,Red Bull Racing,VER,PER
+2022,6,Spanish Grand Prix,Ferrari,LEC,SAI,Red Bull Racing,VER,PER
+2022,7,Monaco Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,9,Canadian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,10,British Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,11,Austrian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,12,French Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,13,Hungarian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,14,Belgian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,15,Dutch Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,16,Italian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,17,Singapore Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,18,Japanese Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,19,United States Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,20,Mexico City Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,21,São Paulo Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2022,22,Abu Dhabi Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2023,1,Bahrain Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,2,Saudi Arabian Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,3,Australian Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,4,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,5,Miami Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,6,Monaco Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,7,Spanish Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,8,Canadian Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,9,Austrian Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,10,British Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,11,Hungarian Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,12,Belgian Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,13,Dutch Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2023,14,Italian Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,15,Singapore Grand Prix,Red Bull Racing,VER,PER,Aston Martin,ALO,STR
+2023,16,Japanese Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2023,17,Qatar Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2023,18,United States Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2023,19,Mexico City Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2023,20,São Paulo Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2023,21,Las Vegas Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2023,22,Abu Dhabi Grand Prix,Red Bull Racing,VER,PER,Mercedes,HAM,RUS
+2024,1,Bahrain Grand Prix,Red Bull Racing,VER,PER,Ferrari,SAI,LEC
+2024,2,Saudi Arabian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,BEA
+2024,3,Australian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2024,4,Japanese Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2024,5,Chinese Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2024,6,Miami Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2024,7,Emilia Romagna Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2024,8,Monaco Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2024,9,Canadian Grand Prix,Red Bull Racing,VER,PER,Ferrari,LEC,SAI
+2024,10,Spanish Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,11,Austrian Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,12,British Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,13,Hungarian Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,14,Belgian Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,15,Dutch Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,16,Italian Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,17,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,18,Singapore Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,19,United States Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,20,Mexico City Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,21,São Paulo Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,22,Las Vegas Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,23,Qatar Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2024,24,Abu Dhabi Grand Prix,Red Bull Racing,VER,PER,McLaren,NOR,PIA
+2025,1,Australian Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,LAW
+2025,2,Chinese Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,LAW
+2025,3,Japanese Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2025,4,Bahrain Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2025,5,Saudi Arabian Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2025,6,Miami Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,7,Emilia Romagna Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,8,Monaco Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,9,Spanish Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2025,10,Canadian Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,11,Austrian Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,12,British Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,13,Belgian Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,14,Hungarian Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,15,Dutch Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,16,Italian Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,17,Azerbaijan Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,18,Singapore Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,19,United States Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,20,Mexico City Grand Prix,McLaren,PIA,NOR,Red Bull Racing,VER,TSU
+2025,21,São Paulo Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2025,22,Las Vegas Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2025,23,Qatar Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2025,24,Abu Dhabi Grand Prix,McLaren,NOR,PIA,Red Bull Racing,VER,TSU
+2026,1,Australian Grand Prix,Mercedes,RUS,ANT,Ferrari,LEC,HAM
+2026,2,Chinese Grand Prix,Mercedes,RUS,ANT,Ferrari,LEC,HAM
+2026,3,Japanese Grand Prix,Mercedes,ANT,RUS,Ferrari,HAM,LEC

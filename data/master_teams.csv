@@ -1,0 +1,353 @@
+Season,Round,RaceName,Team,LeadDriver,SecondDriver,LeadDriverPtsBefore,SecondDriverPtsBefore,TeamPtsBefore,LeadStartPos,SecondStartPos,LeadStartCompound,SecondStartCompound,LeadNStops,SecondNStops,LeadPitLaps,SecondPitLaps,LeadPitCompounds,SecondPitCompounds,LeadFinalPos,SecondFinalPos,LeadDNF,SecondDNF
+2018,1,Australian Grand Prix,Ferrari,VET,RAI,0.0,0.0,0.0,3,2.0,ULTRASOFT,ULTRASOFT,1,1.0,[26.0],[18.0],['SOFT'],['SOFT'],1,3.0,False,False
+2018,1,Australian Grand Prix,Mercedes,HAM,BOT,0.0,0.0,0.0,1,15.0,ULTRASOFT,ULTRASOFT,1,1.0,[19.0],[25.0],['SOFT'],['SUPERSOFT'],2,8.0,False,False
+2018,2,Bahrain Grand Prix,Ferrari,VET,RAI,25.0,15.0,40.0,1,3.0,SUPERSOFT,SUPERSOFT,1,2.0,[17.0],"[18.0, 34.0]",['SUPERSOFT'],"['SUPERSOFT', 'UNKNOWN']",30,3.0,False,True
+2018,2,Bahrain Grand Prix,Mercedes,HAM,BOT,18.0,4.0,22.0,10,2.0,SOFT,SUPERSOFT,1,1.0,[25.0],[19.0],['SOFT'],['SUPERSOFT'],30,30.0,False,False
+2018,3,Chinese Grand Prix,Ferrari,VET,RAI,50.0,15.0,65.0,1,4.0,SOFT,SOFT,1,1.0,[20.0],[27.0],['SOFT'],['SOFT'],8,3.0,False,False
+2018,3,Chinese Grand Prix,Mercedes,HAM,BOT,33.0,22.0,55.0,5,2.0,SOFT,SOFT,1,1.0,[18.0],[19.0],['SOFT'],['SOFT'],5,2.0,False,False
+2018,4,Azerbaijan Grand Prix,Ferrari,VET,RAI,54.0,30.0,84.0,1,6.0,SUPERSOFT,nan,2,2.0,"[30.0, 40.0]","[1.0, 40.0]","['SOFT', 'ULTRASOFT']","['SOFT', 'ULTRASOFT']",4,2.0,False,False
+2018,4,Azerbaijan Grand Prix,Mercedes,HAM,BOT,45.0,40.0,85.0,2,3.0,SUPERSOFT,SUPERSOFT,2,1.0,"[22.0, 40.0]",[40.0],"['SOFT', 'ULTRASOFT']",['ULTRASOFT'],1,30.0,False,False
+2018,5,Spanish Grand Prix,Mercedes,HAM,BOT,70.0,40.0,110.0,1,3.0,SOFT,SOFT,1,1.0,[25.0],[19.0],['MEDIUM'],['MEDIUM'],1,2.0,False,False
+2018,5,Spanish Grand Prix,Ferrari,VET,RAI,66.0,48.0,114.0,2,4.0,SOFT,SOFT,2,1.0,"[17.0, 41.0]",[25.0],"['MEDIUM', 'MEDIUM']",['UNKNOWN'],4,11.0,False,True
+2018,6,Monaco Grand Prix,Mercedes,HAM,BOT,95.0,58.0,153.0,3,5.0,HYPERSOFT,HYPERSOFT,1,1.0,[12.0],[17.0],['ULTRASOFT'],['SUPERSOFT'],3,5.0,False,False
+2018,6,Monaco Grand Prix,Ferrari,VET,RAI,78.0,48.0,126.0,2,4.0,HYPERSOFT,HYPERSOFT,1,1.0,[16.0],[17.0],['ULTRASOFT'],['ULTRASOFT'],2,4.0,False,False
+2018,7,Canadian Grand Prix,Mercedes,HAM,BOT,110.0,68.0,178.0,4,2.0,ULTRASOFT,ULTRASOFT,1,1.0,[16.0],[36.0],['SUPERSOFT'],['SUPERSOFT'],5,2.0,False,False
+2018,7,Canadian Grand Prix,Ferrari,VET,RAI,96.0,60.0,156.0,1,6.0,ULTRASOFT,ULTRASOFT,1,1.0,[37.0],[32.0],['SUPERSOFT'],['SUPERSOFT'],1,6.0,False,False
+2018,8,French Grand Prix,Ferrari,VET,RAI,121.0,68.0,189.0,17,7.0,nan,ULTRASOFT,2,1.0,"[1.0, 40.0]",[34.0],"['SOFT', 'ULTRASOFT']",['SUPERSOFT'],5,3.0,False,False
+2018,8,French Grand Prix,Mercedes,HAM,BOT,120.0,86.0,206.0,1,18.0,SUPERSOFT,nan,1,2.0,[33.0],"[1.0, 39.0]",['SOFT'],"['SOFT', 'SUPERSOFT']",1,7.0,False,False
+2018,9,Austrian Grand Prix,Mercedes,HAM,BOT,145.0,92.0,237.0,1,2.0,SUPERSOFT,SUPERSOFT,2,0.0,"[25.0, 52.0]",[],"['SOFT', 'SUPERSOFT']",[],30,30.0,True,True
+2018,9,Austrian Grand Prix,Ferrari,VET,RAI,131.0,83.0,214.0,8,4.0,ULTRASOFT,ULTRASOFT,1,1.0,[15.0],[15.0],['SOFT'],['SOFT'],3,2.0,False,False
+2018,10,British Grand Prix,Ferrari,VET,RAI,146.0,101.0,247.0,1,4.0,SOFT,SOFT,2,2.0,"[20.0, 33.0]","[13.0, 33.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'SOFT']",1,3.0,False,False
+2018,10,British Grand Prix,Mercedes,HAM,BOT,145.0,92.0,237.0,17,2.0,SOFT,SOFT,1,1.0,[25.0],[21.0],['MEDIUM'],['MEDIUM'],2,4.0,False,False
+2018,11,German Grand Prix,Ferrari,VET,RAI,171.0,116.0,287.0,1,3.0,ULTRASOFT,ULTRASOFT,1,2.0,[25.0],"[14.0, 53.0]",['SOFT'],"['SOFT', 'ULTRASOFT']",30,3.0,True,False
+2018,11,German Grand Prix,Mercedes,HAM,BOT,163.0,104.0,267.0,13,2.0,SOFT,ULTRASOFT,1,2.0,[42.0],"[28.0, 52.0]",['ULTRASOFT'],"['SOFT', 'ULTRASOFT']",1,2.0,False,False
+2018,12,Hungarian Grand Prix,Mercedes,HAM,BOT,188.0,122.0,310.0,1,2.0,ULTRASOFT,ULTRASOFT,1,1.0,[25.0],[15.0],['SOFT'],['SOFT'],1,5.0,False,False
+2018,12,Hungarian Grand Prix,Ferrari,VET,RAI,171.0,131.0,302.0,3,4.0,SOFT,ULTRASOFT,1,2.0,[39.0],"[14.0, 38.0]",['ULTRASOFT'],"['SOFT', 'SOFT']",2,3.0,False,False
+2018,13,Belgian Grand Prix,Mercedes,HAM,BOT,213.0,132.0,345.0,2,15.0,nan,nan,2,3.0,"[1.0, 21.0]","[1.0, 2.0, 29.0]","['SUPERSOFT', 'SOFT']","['SOFT', 'SUPERSOFT', 'SOFT']",2,4.0,False,False
+2018,13,Belgian Grand Prix,Ferrari,VET,RAI,189.0,146.0,335.0,1,17.0,nan,nan,2,3.0,"[1.0, 22.0]","[1.0, 7.0, 8.0]","['SUPERSOFT', 'SOFT']","['MEDIUM', 'MEDIUM', 'UNKNOWN']",1,16.0,False,True
+2018,14,Italian Grand Prix,Mercedes,HAM,BOT,231.0,144.0,375.0,2,4.0,SUPERSOFT,SUPERSOFT,1,1.0,[28.0],[36.0],['SOFT'],['SOFT'],1,4.0,False,False
+2018,14,Italian Grand Prix,Ferrari,VET,RAI,214.0,146.0,360.0,18,1.0,nan,SUPERSOFT,2,1.0,"[1.0, 29.0]",[20.0],"['SOFT', 'SUPERSOFT']",['SOFT'],5,2.0,False,False
+2018,15,Singapore Grand Prix,Mercedes,HAM,BOT,256.0,159.0,415.0,1,4.0,HYPERSOFT,HYPERSOFT,1,1.0,[15.0],[16.0],['SOFT'],['SOFT'],1,4.0,False,False
+2018,15,Singapore Grand Prix,Ferrari,VET,RAI,226.0,164.0,390.0,2,5.0,HYPERSOFT,HYPERSOFT,1,1.0,[14.0],[22.0],['ULTRASOFT'],['SOFT'],3,5.0,False,False
+2018,16,Russian Grand Prix,Mercedes,HAM,BOT,281.0,171.0,452.0,2,1.0,ULTRASOFT,ULTRASOFT,1,1.0,[14.0],[12.0],['SOFT'],['SOFT'],1,2.0,False,False
+2018,16,Russian Grand Prix,Ferrari,VET,RAI,241.0,174.0,415.0,3,4.0,ULTRASOFT,ULTRASOFT,1,1.0,[13.0],[18.0],['SOFT'],['SOFT'],3,4.0,False,False
+2018,17,Japanese Grand Prix,Mercedes,HAM,BOT,306.0,189.0,495.0,1,2.0,SOFT,SOFT,1,1.0,[24.0],[23.0],['MEDIUM'],['MEDIUM'],1,2.0,False,False
+2018,17,Japanese Grand Prix,Ferrari,VET,RAI,256.0,186.0,442.0,4,5.0,SUPERSOFT,SUPERSOFT,1,1.0,[26.0],[17.0],['SOFT'],['MEDIUM'],6,5.0,False,False
+2018,18,United States Grand Prix,Mercedes,HAM,BOT,331.0,207.0,538.0,2,3.0,SUPERSOFT,SUPERSOFT,2,1.0,"[11.0, 37.0]",[23.0],"['SOFT', 'SOFT']",['SOFT'],3,5.0,False,False
+2018,18,United States Grand Prix,Ferrari,VET,RAI,264.0,196.0,460.0,15,1.0,SUPERSOFT,ULTRASOFT,1,1.0,[26.0],[21.0],['SOFT'],['SOFT'],4,1.0,False,False
+2018,19,Mexican Grand Prix,Mercedes,HAM,BOT,346.0,217.0,563.0,2,5.0,ULTRASOFT,ULTRASOFT,2,3.0,"[11.0, 47.0]","[11.0, 48.0, 62.0]","['SUPERSOFT', 'ULTRASOFT']","['SUPERSOFT', 'ULTRASOFT', 'HYPERSOFT']",4,5.0,False,False
+2018,19,Mexican Grand Prix,Ferrari,VET,RAI,276.0,221.0,497.0,4,7.0,ULTRASOFT,ULTRASOFT,2,1.0,"[17.0, 47.0]",[17.0],"['SUPERSOFT', 'ULTRASOFT']",['SUPERSOFT'],2,3.0,False,False
+2018,20,Brazilian Grand Prix,Mercedes,HAM,BOT,358.0,227.0,585.0,1,2.0,SUPERSOFT,SUPERSOFT,1,2.0,[19.0],"[18.0, 59.0]",['MEDIUM'],"['MEDIUM', 'SOFT']",1,5.0,False,False
+2018,20,Brazilian Grand Prix,Ferrari,VET,RAI,294.0,236.0,530.0,3,4.0,SOFT,SOFT,2,1.0,"[27.0, 53.0]",[31.0],"['MEDIUM', 'SUPERSOFT']",['MEDIUM'],6,3.0,False,False
+2018,21,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,383.0,237.0,620.0,1,2.0,ULTRASOFT,ULTRASOFT,1,2.0,[7.0],"[16.0, 40.0]",['SUPERSOFT'],"['SUPERSOFT', 'ULTRASOFT']",1,5.0,False,False
+2018,21,Abu Dhabi Grand Prix,Ferrari,VET,RAI,302.0,251.0,553.0,3,4.0,ULTRASOFT,ULTRASOFT,1,1.0,[15.0],[7.0],['SUPERSOFT'],['UNKNOWN'],2,19.0,False,True
+2019,1,Australian Grand Prix,Mercedes,BOT,HAM,0.0,0.0,0.0,1,2.0,SOFT,SOFT,1,1.0,[23.0],[15.0],['MEDIUM'],['MEDIUM'],1,2.0,False,False
+2019,1,Australian Grand Prix,Red Bull Racing,VER,GAS,0.0,0.0,0.0,4,17.0,SOFT,MEDIUM,1,1.0,[25.0],[37.0],['MEDIUM'],['SOFT'],3,11.0,False,False
+2019,2,Bahrain Grand Prix,Mercedes,BOT,HAM,26.0,18.0,44.0,2,4.0,SOFT,SOFT,2,2.0,"[12.0, 37.0]","[13.0, 34.0]","['MEDIUM', 'MEDIUM']","['SOFT', 'MEDIUM']",2,1.0,False,False
+2019,2,Bahrain Grand Prix,Red Bull Racing,VER,GAS,15.0,0.0,15.0,5,12.0,SOFT,SOFT,2,2.0,"[11.0, 32.0]","[9.0, 39.0]","['MEDIUM', 'MEDIUM']","['SOFT', 'MEDIUM']",4,8.0,False,False
+2019,3,Chinese Grand Prix,Mercedes,BOT,HAM,44.0,43.0,87.0,2,1.0,MEDIUM,MEDIUM,2,2.0,"[21.0, 36.0]","[22.0, 36.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",2,1.0,False,False
+2019,3,Chinese Grand Prix,Red Bull Racing,VER,GAS,27.0,4.0,31.0,5,6.0,MEDIUM,SOFT,2,3.0,"[17.0, 34.0]","[19.0, 39.0, 53.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM', 'SOFT']",4,6.0,False,False
+2019,4,Azerbaijan Grand Prix,Mercedes,HAM,BOT,68.0,62.0,130.0,2,1.0,SOFT,SOFT,1,1.0,[13.0],[12.0],['MEDIUM'],['MEDIUM'],2,1.0,False,False
+2019,4,Azerbaijan Grand Prix,Red Bull Racing,VER,GAS,39.0,13.0,52.0,5,19.0,SOFT,MEDIUM,1,0.0,[14.0],[],['MEDIUM'],[],4,30.0,False,True
+2019,5,Spanish Grand Prix,Mercedes,BOT,HAM,87.0,86.0,173.0,2,1.0,SOFT,SOFT,2,2.0,"[26.0, 45.0]","[27.0, 46.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'SOFT']",2,1.0,False,False
+2019,5,Spanish Grand Prix,Ferrari,VET,LEC,52.0,47.0,99.0,4,5.0,SOFT,SOFT,2,2.0,"[19.0, 40.0]","[25.0, 46.0]","['MEDIUM', 'MEDIUM']","['HARD', 'MEDIUM']",4,5.0,False,False
+2019,6,Monaco Grand Prix,Mercedes,HAM,BOT,112.0,105.0,217.0,1,2.0,SOFT,SOFT,1,2.0,[11.0],"[11.0, 12.0]",['MEDIUM'],"['MEDIUM', 'HARD']",1,4.0,False,False
+2019,6,Monaco Grand Prix,Red Bull Racing,VER,GAS,66.0,21.0,87.0,3,7.0,SOFT,SOFT,1,2.0,[11.0],"[27.0, 62.0]",['HARD'],"['MEDIUM', 'SOFT']",2,5.0,False,False
+2019,7,Canadian Grand Prix,Mercedes,HAM,BOT,137.0,120.0,257.0,2,7.0,MEDIUM,MEDIUM,1,2.0,[28.0],"[30.0, 67.0]",['HARD'],"['HARD', 'SOFT']",2,4.0,False,False
+2019,7,Canadian Grand Prix,Ferrari,VET,LEC,82.0,57.0,139.0,1,3.0,MEDIUM,MEDIUM,1,1.0,[26.0],[33.0],['HARD'],['HARD'],1,3.0,False,False
+2019,8,French Grand Prix,Mercedes,HAM,BOT,162.0,133.0,295.0,1,2.0,MEDIUM,MEDIUM,1,1.0,[24.0],[23.0],['HARD'],['HARD'],1,2.0,False,False
+2019,8,French Grand Prix,Ferrari,VET,LEC,100.0,72.0,172.0,7,3.0,MEDIUM,MEDIUM,2,1.0,"[25.0, 51.0]",[21.0],"['HARD', 'SOFT']",['HARD'],5,3.0,False,False
+2019,9,Austrian Grand Prix,Mercedes,HAM,BOT,187.0,151.0,338.0,3,2.0,MEDIUM,MEDIUM,1,1.0,[30.0],[21.0],['HARD'],['HARD'],5,3.0,False,False
+2019,9,Austrian Grand Prix,Ferrari,VET,LEC,111.0,87.0,198.0,6,1.0,SOFT,SOFT,2,1.0,"[21.0, 50.0]",[22.0],"['HARD', 'SOFT']",['HARD'],4,2.0,False,False
+2019,10,British Grand Prix,Mercedes,HAM,BOT,197.0,166.0,363.0,2,1.0,MEDIUM,MEDIUM,1,2.0,[20.0],"[16.0, 45.0]",['HARD'],"['MEDIUM', 'SOFT']",1,2.0,False,False
+2019,10,British Grand Prix,Red Bull Racing,VER,GAS,126.0,43.0,169.0,4,6.0,MEDIUM,MEDIUM,2,1.0,"[13.0, 20.0]",[12.0],"['MEDIUM', 'HARD']",['HARD'],5,4.0,False,False
+2019,11,German Grand Prix,Mercedes,HAM,BOT,223.0,184.0,407.0,1,2.0,WET,WET,6,4.0,"[3.0, 28.0, 29.0, 47.0, 53.0, 56.0]","[3.0, 26.0, 30.0, 46.0]","['INTERMEDIATE', 'SOFT', 'INTERMEDIATE', 'SOFT', 'SOFT', 'SOFT']","['INTERMEDIATE', 'MEDIUM', 'INTERMEDIATE', 'SOFT']",11,30.0,False,True
+2019,11,German Grand Prix,Red Bull Racing,VER,GAS,136.0,55.0,191.0,4,8.0,WET,WET,5,4.0,"[3.0, 25.0, 29.0, 41.0, 46.0]","[3.0, 26.0, 28.0, 46.0]","['INTERMEDIATE', 'MEDIUM', 'INTERMEDIATE', 'INTERMEDIATE', 'SOFT']","['INTERMEDIATE', 'SOFT', 'INTERMEDIATE', 'SOFT']",1,30.0,False,False
+2019,12,Hungarian Grand Prix,Mercedes,HAM,BOT,225.0,184.0,409.0,2,4.0,MEDIUM,MEDIUM,2,2.0,"[31.0, 48.0]","[5.0, 46.0]","['HARD', 'HARD']","['HARD', 'MEDIUM']",1,8.0,False,False
+2019,12,Hungarian Grand Prix,Red Bull Racing,VER,GAS,162.0,55.0,217.0,1,9.0,MEDIUM,MEDIUM,2,1.0,"[25.0, 67.0]",[28.0],"['HARD', 'SOFT']",['HARD'],2,6.0,False,False
+2019,13,Belgian Grand Prix,Mercedes,HAM,BOT,250.0,188.0,438.0,3,4.0,SOFT,SOFT,1,1.0,[22.0],[23.0],['MEDIUM'],['MEDIUM'],2,3.0,False,False
+2019,13,Belgian Grand Prix,Red Bull Racing,VER,ALB,181.0,16.0,244.0,30,13.0,SOFT,MEDIUM,0,1.0,[],[23.0],[],['SOFT'],30,5.0,True,False
+2019,14,Italian Grand Prix,Mercedes,HAM,BOT,268.0,203.0,471.0,2,3.0,SOFT,SOFT,2,1.0,"[19.0, 49.0]",[27.0],"['MEDIUM', 'SOFT']",['MEDIUM'],3,2.0,False,False
+2019,14,Italian Grand Prix,Red Bull Racing,VER,ALB,181.0,26.0,254.0,20,9.0,MEDIUM,SOFT,2,1.0,"[1.0, 27.0]",[26.0],"['SOFT', 'MEDIUM']",['MEDIUM'],8,6.0,False,False
+2019,15,Singapore Grand Prix,Mercedes,HAM,BOT,284.0,221.0,505.0,2,5.0,SOFT,SOFT,1,1.0,[26.0],[22.0],['HARD'],['HARD'],4,5.0,False,False
+2019,15,Singapore Grand Prix,Red Bull Racing,VER,ALB,185.0,34.0,266.0,4,6.0,SOFT,SOFT,1,1.0,[19.0],[20.0],['HARD'],['HARD'],3,6.0,False,False
+2019,16,Russian Grand Prix,Mercedes,HAM,BOT,296.0,231.0,527.0,3,5.0,MEDIUM,MEDIUM,1,1.0,[28.0],[28.0],['SOFT'],['SOFT'],1,2.0,False,False
+2019,16,Russian Grand Prix,Ferrari,LEC,VET,200.0,194.0,394.0,2,1.0,SOFT,SOFT,2,1.0,"[22.0, 30.0]",[26.0],"['MEDIUM', 'MEDIUM']",['UNKNOWN'],3,2.0,False,True
+2019,17,Japanese Grand Prix,Mercedes,HAM,BOT,322.0,249.0,571.0,4,1.0,SOFT,SOFT,2,2.0,"[21.0, 42.0]","[17.0, 36.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'SOFT']",3,1.0,False,False
+2019,17,Japanese Grand Prix,Ferrari,LEC,VET,215.0,194.0,409.0,3,2.0,SOFT,SOFT,3,2.0,"[3.0, 25.0, 46.0]","[16.0, 31.0]","['MEDIUM', 'SOFT', 'SOFT']","['SOFT', 'MEDIUM']",6,2.0,False,False
+2019,18,Mexican Grand Prix,Mercedes,HAM,BOT,338.0,274.0,612.0,5,7.0,MEDIUM,MEDIUM,1,1.0,[23.0],[36.0],['HARD'],['HARD'],1,3.0,False,False
+2019,18,Mexican Grand Prix,Ferrari,LEC,VET,223.0,212.0,435.0,1,2.0,MEDIUM,MEDIUM,2,1.0,"[15.0, 43.0]",[37.0],"['MEDIUM', 'HARD']",['HARD'],4,2.0,False,False
+2019,19,United States Grand Prix,Mercedes,HAM,BOT,363.0,289.0,652.0,3,1.0,MEDIUM,MEDIUM,1,2.0,[24.0],"[14.0, 35.0]",['HARD'],"['HARD', 'MEDIUM']",2,1.0,False,False
+2019,19,United States Grand Prix,Ferrari,LEC,VET,236.0,230.0,466.0,4,6.0,MEDIUM,MEDIUM,2,1.0,"[20.0, 42.0]",[8.0],"['HARD', 'SOFT']",['UNKNOWN'],4,20.0,False,True
+2019,20,Brazilian Grand Prix,Mercedes,HAM,BOT,381.0,314.0,695.0,2,4.0,SOFT,SOFT,3,2.0,"[20.0, 43.0, 66.0]","[26.0, 41.0]","['SOFT', 'MEDIUM', 'SOFT']","['HARD', 'MEDIUM']",3,30.0,False,True
+2019,20,Brazilian Grand Prix,Ferrari,LEC,VET,249.0,230.0,479.0,11,3.0,MEDIUM,SOFT,2,2.0,"[29.0, 54.0]","[25.0, 49.0]","['HARD', 'SOFT']","['MEDIUM', 'SOFT']",30,30.0,False,False
+2019,21,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,387.0,314.0,701.0,1,15.0,MEDIUM,MEDIUM,1,1.0,[26.0],[29.0],['HARD'],['HARD'],1,4.0,False,False
+2019,21,Abu Dhabi Grand Prix,Red Bull Racing,VER,ALB,260.0,84.0,391.0,3,5.0,MEDIUM,MEDIUM,1,1.0,[25.0],[13.0],['HARD'],['HARD'],2,6.0,False,False
+2020,1,Austrian Grand Prix,Mercedes,BOT,HAM,0.0,0.0,0.0,1,5.0,SOFT,SOFT,2,2.0,"[22.0, 52.0]","[21.0, 51.0]","['SOFT', 'HARD']","['SOFT', 'HARD']",30,30.0,False,False
+2020,1,Austrian Grand Prix,Ferrari,LEC,VET,0.0,0.0,0.0,7,10.0,SOFT,MEDIUM,3,3.0,"[21.0, 46.0, 51.0]","[21.0, 46.0, 51.0]","['SOFT', 'HARD', 'MEDIUM']","['MEDIUM', 'HARD', 'SOFT']",30,30.0,False,False
+2020,2,Styrian Grand Prix,Mercedes,BOT,HAM,25.0,12.0,37.0,4,1.0,SOFT,SOFT,1,1.0,[34.0],[27.0],['MEDIUM'],['MEDIUM'],2,1.0,False,False
+2020,2,Styrian Grand Prix,Ferrari,LEC,VET,18.0,1.0,19.0,9,16.0,SOFT,MEDIUM,2,1.0,"[1.0, 4.0]",[1.0],"['HARD', 'UNKNOWN']",['UNKNOWN'],19,16.0,True,True
+2020,3,Hungarian Grand Prix,Mercedes,BOT,HAM,43.0,37.0,80.0,6,1.0,INTERMEDIATE,INTERMEDIATE,3,3.0,"[2.0, 33.0, 49.0]","[3.0, 37.0, 66.0]","['MEDIUM', 'MEDIUM', 'HARD']","['MEDIUM', 'MEDIUM', 'SOFT']",3,1.0,False,False
+2020,3,Hungarian Grand Prix,McLaren,NOR,SAI,26.0,13.0,39.0,13,8.0,INTERMEDIATE,INTERMEDIATE,2,2.0,"[4.0, 35.0]","[3.0, 40.0]","['MEDIUM', 'HARD']","['MEDIUM', 'HARD']",13,10.0,False,False
+2020,4,British Grand Prix,Mercedes,HAM,BOT,63.0,58.0,121.0,1,2.0,MEDIUM,MEDIUM,1,2.0,[13.0],"[13.0, 50.0]",['HARD'],"['HARD', 'SOFT']",1,11.0,False,False
+2020,4,British Grand Prix,Red Bull Racing,VER,ALB,33.0,22.0,55.0,3,12.0,MEDIUM,MEDIUM,2,2.0,"[13.0, 50.0]","[6.0, 30.0]","['HARD', 'SOFT']","['HARD', 'MEDIUM']",2,8.0,False,False
+2020,5,70th Anniversary Grand Prix,Mercedes,HAM,BOT,88.0,58.0,146.0,2,1.0,MEDIUM,MEDIUM,2,2.0,"[14.0, 41.0]","[13.0, 32.0]","['HARD', 'HARD']","['HARD', 'HARD']",2,3.0,False,False
+2020,5,70th Anniversary Grand Prix,Red Bull Racing,VER,ALB,52.0,26.0,78.0,3,9.0,HARD,MEDIUM,2,2.0,"[26.0, 32.0]","[6.0, 30.0]","['MEDIUM', 'HARD']","['HARD', 'HARD']",1,5.0,False,False
+2020,6,Spanish Grand Prix,Mercedes,HAM,BOT,107.0,73.0,180.0,1,4.0,SOFT,SOFT,2,3.0,"[23.0, 50.0]","[23.0, 48.0, 64.0]","['MEDIUM', 'MEDIUM']","['MEDIUM', 'SOFT', 'MEDIUM']",1,3.0,False,False
+2020,6,Spanish Grand Prix,Red Bull Racing,VER,ALB,77.0,36.0,113.0,2,6.0,SOFT,SOFT,2,2.0,"[21.0, 41.0]","[17.0, 39.0]","['MEDIUM', 'MEDIUM']","['HARD', 'MEDIUM']",2,8.0,False,False
+2020,7,Belgian Grand Prix,Mercedes,HAM,BOT,132.0,89.0,221.0,1,2.0,MEDIUM,MEDIUM,1,1.0,[11.0],[11.0],['HARD'],['HARD'],1,2.0,False,False
+2020,7,Belgian Grand Prix,Red Bull Racing,VER,ALB,95.0,40.0,135.0,3,6.0,MEDIUM,SOFT,1,1.0,[11.0],[11.0],['SOFT'],['SOFT'],3,6.0,False,False
+2020,8,Italian Grand Prix,Mercedes,HAM,BOT,157.0,107.0,264.0,1,6.0,SOFT,SOFT,3,2.0,"[20.0, 26.0, 28.0]","[22.0, 26.0]","['MEDIUM', 'HARD', 'HARD']","['MEDIUM', 'MEDIUM']",7,5.0,False,False
+2020,8,Italian Grand Prix,Red Bull Racing,VER,ALB,110.0,48.0,158.0,7,15.0,SOFT,SOFT,3,2.0,"[22.0, 26.0, 30.0]","[22.0, 26.0]","['MEDIUM', 'MEDIUM', 'UNKNOWN']","['MEDIUM', 'HARD']",16,15.0,True,False
+2020,9,Tuscan Grand Prix,Mercedes,HAM,BOT,164.0,117.0,281.0,2,1.0,SOFT,SOFT,5,5.0,"[7.0, 8.0, 32.0, 44.0, 45.0]","[7.0, 8.0, 31.0, 43.0, 45.0]","['SOFT', 'MEDIUM', 'HARD', 'MEDIUM', 'SOFT']","['SOFT', 'MEDIUM', 'HARD', 'MEDIUM', 'SOFT']",1,2.0,False,False
+2020,9,Tuscan Grand Prix,Red Bull Racing,VER,ALB,110.0,48.0,158.0,30,4.0,SOFT,SOFT,0,5.0,[],"[7.0, 8.0, 32.0, 43.0, 45.0]",[],"['SOFT', 'SOFT', 'MEDIUM', 'SOFT', 'SOFT']",30,3.0,True,False
+2020,10,Russian Grand Prix,Mercedes,HAM,BOT,190.0,135.0,325.0,1,2.0,SOFT,MEDIUM,1,1.0,[16.0],[26.0],['HARD'],['HARD'],3,1.0,False,False
+2020,10,Russian Grand Prix,Red Bull Racing,VER,ALB,110.0,63.0,173.0,3,17.0,MEDIUM,SOFT,1,2.0,[25.0],"[1.0, 27.0]",['HARD'],"['HARD', 'MEDIUM']",2,10.0,False,False
+2020,11,Eifel Grand Prix,Mercedes,HAM,BOT,205.0,161.0,366.0,2,1.0,SOFT,SOFT,2,2.0,"[16.0, 45.0]","[13.0, 18.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'UNKNOWN']",1,12.0,False,True
+2020,11,Eifel Grand Prix,Red Bull Racing,VER,ALB,128.0,64.0,192.0,3,6.0,SOFT,SOFT,2,2.0,"[16.0, 45.0]","[7.0, 23.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'UNKNOWN']",2,9.0,False,True
+2020,12,Portuguese Grand Prix,Mercedes,HAM,BOT,230.0,161.0,391.0,3,1.0,MEDIUM,MEDIUM,1,1.0,[40.0],[41.0],['HARD'],['HARD'],1,2.0,False,False
+2020,12,Portuguese Grand Prix,Red Bull Racing,VER,ALB,147.0,64.0,211.0,5,9.0,SOFT,SOFT,1,2.0,[23.0],"[19.0, 46.0]",['MEDIUM'],"['MEDIUM', 'SOFT']",3,12.0,False,False
+2020,13,Emilia Romagna Grand Prix,Mercedes,HAM,BOT,256.0,179.0,435.0,3,1.0,MEDIUM,MEDIUM,2,2.0,"[30.0, 52.0]","[19.0, 51.0]","['HARD', 'SOFT']","['HARD', 'SOFT']",1,2.0,False,False
+2020,13,Emilia Romagna Grand Prix,Red Bull Racing,VER,ALB,162.0,64.0,226.0,2,7.0,MEDIUM,SOFT,1,2.0,[18.0],"[14.0, 59.0]",['HARD'],"['HARD', 'SOFT']",30,15.0,True,False
+2020,14,Turkish Grand Prix,Mercedes,HAM,BOT,282.0,197.0,479.0,6,18.0,WET,WET,1,2.0,[8.0],"[7.0, 46.0]",['INTERMEDIATE'],"['INTERMEDIATE', 'INTERMEDIATE']",1,14.0,False,False
+2020,14,Turkish Grand Prix,Red Bull Racing,VER,ALB,162.0,64.0,226.0,4,5.0,WET,WET,3,2.0,"[11.0, 18.0, 43.0]","[12.0, 34.0]","['INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE']","['INTERMEDIATE', 'INTERMEDIATE']",6,7.0,False,False
+2020,15,Bahrain Grand Prix,Mercedes,HAM,BOT,307.0,197.0,504.0,1,6.0,MEDIUM,MEDIUM,3,4.0,"[1.0, 19.0, 35.0]","[1.0, 4.0, 25.0, 38.0]","['MEDIUM', 'MEDIUM', 'HARD']","['MEDIUM', 'HARD', 'MEDIUM', 'MEDIUM']",1,8.0,False,False
+2020,15,Bahrain Grand Prix,Red Bull Racing,VER,ALB,170.0,70.0,240.0,2,4.0,MEDIUM,MEDIUM,4,3.0,"[1.0, 20.0, 34.0, 46.0]","[1.0, 19.0, 34.0]","['MEDIUM', 'HARD', 'HARD', 'MEDIUM']","['MEDIUM', 'MEDIUM', 'HARD']",2,3.0,False,False
+2020,16,Sakhir Grand Prix,Mercedes,BOT,RUS,201.0,0.0,533.0,2,1.0,MEDIUM,MEDIUM,2,4.0,"[49.0, 62.0]","[45.0, 62.0, 63.0, 78.0]","['HARD', 'HARD']","['HARD', 'MEDIUM', 'MEDIUM', 'SOFT']",8,9.0,False,False
+2020,16,Sakhir Grand Prix,Red Bull Racing,VER,ALB,189.0,85.0,274.0,30,12.0,SOFT,MEDIUM,0,2.0,[],"[47.0, 62.0]",[],"['HARD', 'SOFT']",30,6.0,True,False
+2020,17,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,332.0,205.0,540.0,3,2.0,MEDIUM,MEDIUM,1,1.0,[10.0],[10.0],['HARD'],['HARD'],3,2.0,False,False
+2020,17,Abu Dhabi Grand Prix,Red Bull Racing,VER,ALB,189.0,93.0,282.0,1,5.0,MEDIUM,SOFT,1,1.0,[10.0],[10.0],['HARD'],['HARD'],1,4.0,False,False
+2021,1,Bahrain Grand Prix,Mercedes,HAM,BOT,0.0,0.0,0.0,2,4.0,MEDIUM,MEDIUM,2,3.0,"[13.0, 28.0]","[16.0, 30.0, 54.0]","['HARD', 'HARD']","['HARD', 'HARD', 'MEDIUM']",1,3.0,False,False
+2021,1,Bahrain Grand Prix,Red Bull Racing,VER,PER,0.0,0.0,0.0,1,19.0,MEDIUM,MEDIUM,2,3.0,"[17.0, 39.0]","[2.0, 19.0, 38.0]","['MEDIUM', 'HARD']","['MEDIUM', 'HARD', 'MEDIUM']",2,5.0,False,False
+2021,2,Emilia Romagna Grand Prix,Mercedes,HAM,BOT,25.0,16.0,41.0,2,10.0,INTERMEDIATE,INTERMEDIATE,4,1.0,"[28.0, 31.0, 32.0, 33.0]",[28.0],"['MEDIUM', 'MEDIUM', 'MEDIUM', 'MEDIUM']",['MEDIUM'],2,30.0,False,True
+2021,2,Emilia Romagna Grand Prix,Red Bull Racing,VER,PER,18.0,10.0,28.0,1,4.0,INTERMEDIATE,INTERMEDIATE,2,2.0,"[27.0, 33.0]","[28.0, 33.0]","['MEDIUM', 'MEDIUM']","['MEDIUM', 'SOFT']",1,12.0,False,False
+2021,3,Portuguese Grand Prix,Mercedes,HAM,BOT,44.0,16.0,60.0,2,1.0,MEDIUM,MEDIUM,3,4.0,"[2.0, 3.0, 37.0]","[2.0, 3.0, 36.0, 63.0]","['MEDIUM', 'MEDIUM', 'HARD']","['MEDIUM', 'MEDIUM', 'HARD', 'SOFT']",1,3.0,False,False
+2021,3,Portuguese Grand Prix,Red Bull Racing,VER,PER,43.0,10.0,53.0,3,5.0,MEDIUM,MEDIUM,4,3.0,"[2.0, 3.0, 35.0, 64.0]","[2.0, 3.0, 51.0]","['MEDIUM', 'MEDIUM', 'HARD', 'SOFT']","['MEDIUM', 'MEDIUM', 'SOFT']",2,4.0,False,False
+2021,4,Spanish Grand Prix,Mercedes,HAM,BOT,69.0,32.0,101.0,2,4.0,SOFT,SOFT,2,2.0,"[28.0, 42.0]","[23.0, 53.0]","['MEDIUM', 'MEDIUM']","['MEDIUM', 'SOFT']",1,3.0,False,False
+2021,4,Spanish Grand Prix,Red Bull Racing,VER,PER,61.0,22.0,83.0,1,6.0,SOFT,SOFT,2,2.0,"[24.0, 60.0]","[27.0, 57.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'SOFT']",2,5.0,False,False
+2021,5,Monaco Grand Prix,Mercedes,HAM,BOT,94.0,47.0,141.0,6,2.0,SOFT,SOFT,2,1.0,"[29.0, 67.0]",[30.0],"['HARD', 'SOFT']",['UNKNOWN'],7,1.0,False,True
+2021,5,Monaco Grand Prix,Red Bull Racing,VER,PER,80.0,32.0,112.0,1,8.0,SOFT,SOFT,1,1.0,[34.0],[35.0],['HARD'],['HARD'],1,4.0,False,False
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,105.0,44.0,149.0,3,4.0,SOFT,SOFT,1,3.0,[12.0],"[13.0, 47.0, 48.0]",['HARD'],"['HARD', 'HARD', 'SOFT']",30,1.0,False,False
+2021,6,Azerbaijan Grand Prix,Mercedes,HAM,BOT,101.0,47.0,148.0,2,10.0,SOFT,SOFT,3,3.0,"[11.0, 47.0, 48.0]","[11.0, 47.0, 48.0]","['HARD', 'HARD', 'SOFT']","['HARD', 'SOFT', 'SOFT']",16,12.0,False,False
+2021,7,French Grand Prix,Red Bull Racing,VER,PER,105.0,69.0,174.0,2,4.0,MEDIUM,MEDIUM,2,1.0,"[18.0, 32.0]",[24.0],"['HARD', 'MEDIUM']",['HARD'],1,3.0,False,False
+2021,7,French Grand Prix,Mercedes,HAM,BOT,101.0,47.0,148.0,1,3.0,MEDIUM,MEDIUM,1,1.0,[19.0],[17.0],['HARD'],['HARD'],2,4.0,False,False
+2021,8,Styrian Grand Prix,Red Bull Racing,VER,PER,131.0,84.0,215.0,1,4.0,MEDIUM,SOFT,1,2.0,[29.0],"[26.0, 54.0]",['HARD'],"['HARD', 'MEDIUM']",1,4.0,False,False
+2021,8,Styrian Grand Prix,Mercedes,HAM,BOT,119.0,59.0,178.0,2,5.0,MEDIUM,MEDIUM,2,1.0,"[28.0, 69.0]",[27.0],"['HARD', 'SOFT']",['HARD'],2,3.0,False,False
+2021,9,Austrian Grand Prix,Red Bull Racing,VER,PER,156.0,96.0,252.0,1,3.0,MEDIUM,MEDIUM,2,1.0,"[32.0, 60.0]",[32.0],"['HARD', 'HARD']",['HARD'],1,5.0,False,False
+2021,9,Austrian Grand Prix,Mercedes,HAM,BOT,138.0,74.0,212.0,4,5.0,MEDIUM,MEDIUM,2,1.0,"[31.0, 53.0]",[30.0],"['HARD', 'HARD']",['HARD'],4,2.0,False,False
+2021,10,British Grand Prix,Red Bull Racing,VER,PER,182.0,104.0,286.0,30,19.0,MEDIUM,HARD,0,4.0,[],"[2.0, 18.0, 38.0, 48.0]",[],"['HARD', 'MEDIUM', 'MEDIUM', 'SOFT']",30,16.0,True,False
+2021,10,British Grand Prix,Mercedes,HAM,BOT,150.0,92.0,242.0,2,3.0,MEDIUM,MEDIUM,2,2.0,"[2.0, 27.0]","[2.0, 22.0]","['MEDIUM', 'HARD']","['MEDIUM', 'HARD']",1,3.0,False,False
+2021,11,Hungarian Grand Prix,Red Bull Racing,VER,PER,182.0,104.0,286.0,9,30.0,INTERMEDIATE,INTERMEDIATE,5,0.0,"[1.0, 2.0, 3.0, 20.0, 40.0]",[],"['INTERMEDIATE', 'INTERMEDIATE', 'MEDIUM', 'HARD', 'MEDIUM']",[],10,30.0,False,True
+2021,11,Hungarian Grand Prix,Mercedes,HAM,BOT,175.0,107.0,282.0,1,30.0,INTERMEDIATE,INTERMEDIATE,4,0.0,"[2.0, 4.0, 19.0, 47.0]",[],"['INTERMEDIATE', 'MEDIUM', 'HARD', 'MEDIUM']",[],3,30.0,False,True
+2021,12,Belgian Grand Prix,Mercedes,HAM,BOT,300.0,300.0,,3,12.0,UNKNOWN,UNKNOWN,1,1.0,[3.0],[3.0],['UNKNOWN'],['UNKNOWN'],3,12.0,False,False
+2021,12,Belgian Grand Prix,Red Bull Racing,VER,PER,288.0,288.0,,1,20.0,UNKNOWN,UNKNOWN,1,1.0,[3.0],[3.0],['UNKNOWN'],['UNKNOWN'],1,20.0,False,False
+2021,13,Dutch Grand Prix,Mercedes,HAM,BOT,200.5,107.0,307.5,2,3.0,SOFT,SOFT,3,2.0,"[20.0, 39.0, 70.0]","[31.0, 67.0]","['MEDIUM', 'MEDIUM', 'SOFT']","['MEDIUM', 'SOFT']",2,3.0,False,False
+2021,13,Dutch Grand Prix,Red Bull Racing,VER,PER,196.5,104.0,300.5,1,19.0,SOFT,HARD,2,2.0,"[21.0, 40.0]","[8.0, 47.0]","['MEDIUM', 'HARD']","['MEDIUM', 'SOFT']",1,8.0,False,False
+2021,14,Italian Grand Prix,Red Bull Racing,VER,PER,221.5,108.0,329.5,2,7.0,MEDIUM,MEDIUM,1,1.0,[23.0],[26.0],['HARD'],['HARD'],30,3.0,True,False
+2021,14,Italian Grand Prix,Mercedes,HAM,BOT,219.5,122.0,341.5,4,16.0,HARD,HARD,1,1.0,[25.0],[26.0],['UNKNOWN'],['MEDIUM'],1,4.0,True,False
+2021,15,Russian Grand Prix,Red Bull Racing,VER,PER,221.5,118.0,339.5,17,8.0,HARD,HARD,2,2.0,"[26.0, 48.0]","[36.0, 50.0]","['MEDIUM', 'INTERMEDIATE']","['MEDIUM', 'INTERMEDIATE']",2,9.0,False,False
+2021,15,Russian Grand Prix,Mercedes,HAM,BOT,219.5,137.0,356.5,7,15.0,MEDIUM,HARD,2,2.0,"[26.0, 49.0]","[28.0, 47.0]","['HARD', 'INTERMEDIATE']","['MEDIUM', 'INTERMEDIATE']",1,5.0,False,False
+2021,16,Turkish Grand Prix,Mercedes,HAM,BOT,244.5,147.0,391.5,9,1.0,INTERMEDIATE,INTERMEDIATE,1,1.0,[50.0],[37.0],['INTERMEDIATE'],['INTERMEDIATE'],5,1.0,False,False
+2021,16,Turkish Grand Prix,Red Bull Racing,VER,PER,239.5,120.0,359.5,2,4.0,INTERMEDIATE,INTERMEDIATE,1,1.0,[36.0],[37.0],['INTERMEDIATE'],['INTERMEDIATE'],2,3.0,False,False
+2021,17,United States Grand Prix,Red Bull Racing,VER,PER,257.5,135.0,392.5,2,3.0,MEDIUM,MEDIUM,2,2.0,"[10.0, 29.0]","[12.0, 30.0]","['HARD', 'HARD']","['MEDIUM', 'HARD']",1,3.0,False,False
+2021,17,United States Grand Prix,Mercedes,HAM,BOT,254.5,173.0,427.5,1,9.0,MEDIUM,MEDIUM,2,2.0,"[13.0, 37.0]","[15.0, 34.0]","['HARD', 'HARD']","['HARD', 'HARD']",2,6.0,False,False
+2021,18,Mexico City Grand Prix,Red Bull Racing,VER,PER,282.5,150.0,432.5,1,3.0,MEDIUM,MEDIUM,1,1.0,[33.0],[40.0],['HARD'],['HARD'],1,3.0,False,False
+2021,18,Mexico City Grand Prix,Mercedes,HAM,BOT,273.5,181.0,454.5,2,18.0,MEDIUM,MEDIUM,1,4.0,[29.0],"[1.0, 40.0, 63.0, 67.0]",['HARD'],"['HARD', 'MEDIUM', 'SOFT', 'SOFT']",2,15.0,False,False
+2021,19,São Paulo Grand Prix,Red Bull Racing,VER,PER,307.5,165.0,472.5,1,2.0,MEDIUM,MEDIUM,4,5.0,"[7.0, 8.0, 27.0, 40.0]","[7.0, 8.0, 28.0, 42.0, 69.0]","['MEDIUM', 'MEDIUM', 'HARD', 'HARD']","['MEDIUM', 'MEDIUM', 'HARD', 'HARD', 'SOFT']",2,4.0,False,False
+2021,19,São Paulo Grand Prix,Mercedes,HAM,BOT,291.5,181.0,472.5,6,3.0,MEDIUM,MEDIUM,4,4.0,"[7.0, 8.0, 26.0, 43.0]","[7.0, 8.0, 30.0, 41.0]","['MEDIUM', 'MEDIUM', 'HARD', 'HARD']","['MEDIUM', 'MEDIUM', 'HARD', 'HARD']",1,3.0,False,False
+2021,20,Qatar Grand Prix,Red Bull Racing,VER,PER,325.5,178.0,503.5,4,9.0,MEDIUM,MEDIUM,3,2.0,"[17.0, 41.0, 55.0]","[19.0, 41.0]","['HARD', 'MEDIUM', 'SOFT']","['HARD', 'MEDIUM']",2,4.0,False,False
+2021,20,Qatar Grand Prix,Mercedes,HAM,BOT,316.5,196.0,512.5,1,11.0,MEDIUM,MEDIUM,2,2.0,"[18.0, 42.0]","[33.0, 49.0]","['HARD', 'MEDIUM']","['HARD', 'UNKNOWN']",1,13.0,False,True
+2021,21,Saudi Arabian Grand Prix,Red Bull Racing,VER,PER,344.5,190.0,534.5,3,5.0,MEDIUM,MEDIUM,2,2.0,"[13.0, 15.0]","[10.0, 13.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",2,30.0,False,True
+2021,21,Saudi Arabian Grand Prix,Mercedes,HAM,BOT,341.5,196.0,537.5,1,2.0,MEDIUM,MEDIUM,3,3.0,"[10.0, 13.0, 15.0]","[10.0, 13.0, 15.0]","['HARD', 'HARD', 'HARD']","['HARD', 'HARD', 'MEDIUM']",1,3.0,False,False
+2021,22,Abu Dhabi Grand Prix,Mercedes,HAM,BOT,367.5,211.0,578.5,1,8.0,MEDIUM,MEDIUM,1,1.0,[14.0],[30.0],['HARD'],['HARD'],2,6.0,False,False
+2021,22,Abu Dhabi Grand Prix,Red Bull Racing,VER,PER,362.5,190.0,552.5,2,3.0,SOFT,SOFT,3,4.0,"[13.0, 36.0, 53.0]","[21.0, 36.0, 53.0, 55.0]","['HARD', 'HARD', 'SOFT']","['HARD', 'HARD', 'SOFT', 'UNKNOWN']",1,3.0,False,False
+2022,1,Bahrain Grand Prix,Ferrari,LEC,SAI,0.0,0.0,0.0,1,3.0,SOFT,SOFT,3,3.0,"[15.0, 31.0, 46.0]","[14.0, 33.0, 44.0]","['SOFT', 'MEDIUM', 'SOFT']","['SOFT', 'MEDIUM', 'SOFT']",1,2.0,False,False
+2022,1,Bahrain Grand Prix,Mercedes,HAM,RUS,0.0,0.0,0.0,4,7.0,SOFT,SOFT,3,3.0,"[11.0, 27.0, 44.0]","[15.0, 33.0, 45.0]","['HARD', 'MEDIUM', 'SOFT']","['HARD', 'MEDIUM', 'SOFT']",3,4.0,False,False
+2022,2,Saudi Arabian Grand Prix,Ferrari,LEC,SAI,26.0,18.0,44.0,2,4.0,MEDIUM,MEDIUM,1,1.0,[16.0],[16.0],['HARD'],['HARD'],2,3.0,False,False
+2022,2,Saudi Arabian Grand Prix,Mercedes,HAM,RUS,15.0,12.0,27.0,14,6.0,HARD,MEDIUM,1,1.0,[40.0],[16.0],['MEDIUM'],['HARD'],10,5.0,False,False
+2022,3,Australian Grand Prix,Ferrari,LEC,SAI,45.0,33.0,78.0,1,14.0,MEDIUM,HARD,1,0.0,[22.0],[],['HARD'],[],1,14.0,False,True
+2022,3,Australian Grand Prix,Red Bull Racing,VER,PER,25.0,12.0,37.0,2,4.0,MEDIUM,MEDIUM,1,1.0,[18.0],[20.0],['HARD'],['HARD'],30,2.0,True,False
+2022,4,Emilia Romagna Grand Prix,Ferrari,LEC,SAI,71.0,33.0,104.0,4,30.0,INTERMEDIATE,INTERMEDIATE,3,0.0,"[19.0, 49.0, 53.0]",[],"['MEDIUM', 'SOFT', 'SOFT']",[],6,30.0,False,True
+2022,4,Emilia Romagna Grand Prix,Mercedes,RUS,HAM,37.0,28.0,65.0,6,12.0,INTERMEDIATE,INTERMEDIATE,1,1.0,[18.0],[18.0],['MEDIUM'],['MEDIUM'],4,14.0,False,False
+2022,5,Miami Grand Prix,Ferrari,LEC,SAI,79.0,33.0,112.0,1,3.0,MEDIUM,MEDIUM,1,1.0,[24.0],[27.0],['HARD'],['HARD'],2,3.0,False,False
+2022,5,Miami Grand Prix,Red Bull Racing,VER,PER,51.0,48.0,99.0,2,4.0,MEDIUM,MEDIUM,1,2.0,[26.0],"[27.0, 41.0]",['HARD'],"['HARD', 'MEDIUM']",1,4.0,False,False
+2022,6,Spanish Grand Prix,Ferrari,LEC,SAI,97.0,48.0,145.0,1,5.0,SOFT,SOFT,2,3.0,"[21.0, 27.0]","[10.0, 31.0, 45.0]","['MEDIUM', 'UNKNOWN']","['MEDIUM', 'MEDIUM', 'SOFT']",4,4.0,True,False
+2022,6,Spanish Grand Prix,Red Bull Racing,VER,PER,77.0,60.0,137.0,2,4.0,SOFT,SOFT,3,3.0,"[13.0, 28.0, 44.0]","[17.0, 37.0, 53.0]","['MEDIUM', 'SOFT', 'MEDIUM']","['MEDIUM', 'MEDIUM', 'SOFT']",1,2.0,False,False
+2022,7,Monaco Grand Prix,Red Bull Racing,VER,PER,102.0,79.0,181.0,4,3.0,WET,WET,3,3.0,"[18.0, 22.0, 30.0]","[16.0, 22.0, 30.0]","['INTERMEDIATE', 'HARD', 'MEDIUM']","['INTERMEDIATE', 'HARD', 'MEDIUM']",3,1.0,False,False
+2022,7,Monaco Grand Prix,Ferrari,LEC,SAI,97.0,60.0,157.0,1,2.0,WET,WET,3,2.0,"[18.0, 21.0, 30.0]","[21.0, 30.0]","['INTERMEDIATE', 'HARD', 'HARD']","['HARD', 'HARD']",4,2.0,False,False
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,117.0,104.0,221.0,3,1.0,MEDIUM,MEDIUM,2,2.0,"[18.0, 33.0]","[16.0, 33.0]","['HARD', 'HARD']","['HARD', 'HARD']",1,2.0,False,False
+2022,8,Azerbaijan Grand Prix,Ferrari,LEC,SAI,109.0,78.0,187.0,2,4.0,MEDIUM,MEDIUM,2,0.0,"[9.0, 20.0]",[],"['HARD', 'HARD']",[],17,30.0,True,True
+2022,9,Canadian Grand Prix,Red Bull Racing,VER,PER,142.0,123.0,265.0,1,11.0,MEDIUM,HARD,2,0.0,"[9.0, 43.0]",[],"['HARD', 'HARD']",[],1,30.0,False,True
+2022,9,Canadian Grand Prix,Ferrari,LEC,SAI,109.0,78.0,187.0,18,3.0,HARD,MEDIUM,1,2.0,[41.0],"[20.0, 49.0]",['MEDIUM'],"['HARD', 'HARD']",5,2.0,False,False
+2022,10,British Grand Prix,Red Bull Racing,VER,PER,167.0,123.0,290.0,1,6.0,SOFT,MEDIUM,4,3.0,"[1.0, 12.0, 23.0, 39.0]","[1.0, 5.0, 39.0]","['MEDIUM', 'MEDIUM', 'HARD', 'SOFT']","['MEDIUM', 'MEDIUM', 'SOFT']",7,2.0,False,False
+2022,10,British Grand Prix,Ferrari,LEC,SAI,119.0,97.0,216.0,4,2.0,MEDIUM,MEDIUM,2,3.0,"[1.0, 25.0]","[1.0, 20.0, 39.0]","['MEDIUM', 'HARD']","['MEDIUM', 'HARD', 'SOFT']",4,1.0,False,False
+2022,11,Austrian Grand Prix,Red Bull Racing,VER,PER,173.0,141.0,314.0,1,20.0,MEDIUM,MEDIUM,3,2.0,"[13.0, 36.0, 58.0]","[1.0, 24.0]","['HARD', 'HARD', 'MEDIUM']","['HARD', 'UNKNOWN']",2,20.0,False,True
+2022,11,Austrian Grand Prix,Ferrari,LEC,SAI,131.0,122.0,253.0,2,3.0,MEDIUM,MEDIUM,3,2.0,"[26.0, 49.0, 58.0]","[27.0, 50.0]","['HARD', 'HARD', 'MEDIUM']","['HARD', 'HARD']",1,30.0,False,True
+2022,12,French Grand Prix,Red Bull Racing,VER,PER,192.0,141.0,333.0,2,4.0,MEDIUM,MEDIUM,1,1.0,[16.0],[18.0],['HARD'],['HARD'],1,4.0,False,False
+2022,12,French Grand Prix,Ferrari,LEC,SAI,156.0,122.0,278.0,1,18.0,MEDIUM,HARD,0,2.0,[],"[18.0, 42.0]",[],"['MEDIUM', 'MEDIUM']",30,5.0,True,False
+2022,13,Hungarian Grand Prix,Red Bull Racing,VER,PER,217.0,153.0,370.0,8,9.0,SOFT,SOFT,2,2.0,"[16.0, 38.0]","[18.0, 42.0]","['MEDIUM', 'MEDIUM']","['MEDIUM', 'MEDIUM']",1,5.0,False,False
+2022,13,Hungarian Grand Prix,Ferrari,LEC,SAI,156.0,133.0,289.0,3,2.0,MEDIUM,MEDIUM,3,2.0,"[21.0, 39.0, 54.0]","[17.0, 47.0]","['MEDIUM', 'HARD', 'SOFT']","['MEDIUM', 'SOFT']",6,4.0,False,False
+2022,14,Belgian Grand Prix,Red Bull Racing,VER,PER,242.0,163.0,405.0,8,2.0,SOFT,MEDIUM,2,2.0,"[15.0, 30.0]","[14.0, 27.0]","['MEDIUM', 'MEDIUM']","['MEDIUM', 'HARD']",1,2.0,False,False
+2022,14,Belgian Grand Prix,Ferrari,LEC,SAI,164.0,145.0,309.0,10,1.0,SOFT,SOFT,3,2.0,"[3.0, 25.0, 42.0]","[11.0, 25.0]","['MEDIUM', 'MEDIUM', 'SOFT']","['MEDIUM', 'HARD']",5,3.0,False,False
+2022,15,Dutch Grand Prix,Red Bull Racing,VER,PER,268.0,181.0,449.0,1,5.0,SOFT,SOFT,4,4.0,"[18.0, 48.0, 56.0, 57.0]","[14.0, 40.0, 56.0, 57.0]","['MEDIUM', 'HARD', 'SOFT', 'SOFT']","['MEDIUM', 'HARD', 'MEDIUM', 'MEDIUM']",1,6.0,False,False
+2022,15,Dutch Grand Prix,Ferrari,LEC,SAI,172.0,160.0,332.0,2,3.0,SOFT,SOFT,4,3.0,"[17.0, 45.0, 56.0, 57.0]","[14.0, 43.0, 57.0]","['MEDIUM', 'HARD', 'SOFT', 'SOFT']","['MEDIUM', 'HARD', 'SOFT']",3,5.0,False,False
+2022,16,Italian Grand Prix,Red Bull Racing,VER,PER,294.0,191.0,485.0,4,15.0,SOFT,MEDIUM,2,2.0,"[25.0, 48.0]","[7.0, 42.0]","['MEDIUM', 'SOFT']","['HARD', 'SOFT']",1,6.0,False,False
+2022,16,Italian Grand Prix,Ferrari,LEC,SAI,187.0,164.0,351.0,1,16.0,SOFT,MEDIUM,3,2.0,"[12.0, 33.0, 48.0]","[30.0, 47.0]","['MEDIUM', 'SOFT', 'SOFT']","['SOFT', 'SOFT']",2,4.0,False,False
+2022,17,Singapore Grand Prix,Red Bull Racing,VER,PER,319.0,200.0,519.0,12,1.0,INTERMEDIATE,INTERMEDIATE,2,1.0,"[35.0, 40.0]",[35.0],"['MEDIUM', 'SOFT']",['MEDIUM'],7,1.0,False,False
+2022,17,Singapore Grand Prix,Ferrari,LEC,SAI,205.0,176.0,381.0,2,3.0,INTERMEDIATE,INTERMEDIATE,1,1.0,[34.0],[35.0],['MEDIUM'],['MEDIUM'],2,3.0,False,False
+2022,18,Japanese Grand Prix,Red Bull Racing,VER,PER,325.0,225.0,550.0,1,3.0,INTERMEDIATE,INTERMEDIATE,2,2.0,"[2.0, 7.0]","[2.0, 7.0]","['WET', 'INTERMEDIATE']","['WET', 'INTERMEDIATE']",30,3.0,False,False
+2022,18,Japanese Grand Prix,Ferrari,LEC,SAI,223.0,191.0,414.0,2,30.0,INTERMEDIATE,INTERMEDIATE,2,0.0,"[2.0, 7.0]",[],"['WET', 'INTERMEDIATE']",[],2,30.0,False,True
+2022,19,United States Grand Prix,Red Bull Racing,VER,PER,350.0,243.0,593.0,1,7.0,MEDIUM,MEDIUM,2,2.0,"[13.0, 35.0]","[14.0, 38.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",1,4.0,False,False
+2022,19,United States Grand Prix,Ferrari,LEC,SAI,238.0,191.0,429.0,10,19.0,MEDIUM,MEDIUM,2,1.0,"[18.0, 35.0]",[1.0],"['HARD', 'MEDIUM']",['UNKNOWN'],3,19.0,False,True
+2022,20,Mexico City Grand Prix,Red Bull Racing,VER,PER,375.0,255.0,630.0,1,3.0,SOFT,SOFT,1,1.0,[25.0],[23.0],['MEDIUM'],['MEDIUM'],1,3.0,False,False
+2022,20,Mexico City Grand Prix,Ferrari,LEC,SAI,253.0,191.0,444.0,6,5.0,SOFT,SOFT,1,1.0,[28.0],[29.0],['MEDIUM'],['MEDIUM'],6,5.0,False,False
+2022,21,São Paulo Grand Prix,Red Bull Racing,VER,PER,400.0,270.0,670.0,3,4.0,SOFT,SOFT,3,2.0,"[7.0, 23.0, 48.0]","[23.0, 47.0]","['MEDIUM', 'SOFT', 'SOFT']","['MEDIUM', 'MEDIUM']",6,7.0,False,False
+2022,21,São Paulo Grand Prix,Ferrari,LEC,SAI,261.0,201.0,462.0,6,7.0,MEDIUM,MEDIUM,3,3.0,"[7.0, 21.0, 44.0]","[17.0, 36.0, 53.0]","['MEDIUM', 'SOFT', 'SOFT']","['SOFT', 'MEDIUM', 'SOFT']",4,3.0,False,False
+2022,22,Abu Dhabi Grand Prix,Red Bull Racing,VER,PER,408.0,276.0,684.0,1,2.0,MEDIUM,MEDIUM,1,2.0,[20.0],"[15.0, 33.0]",['HARD'],"['HARD', 'HARD']",1,3.0,False,False
+2022,22,Abu Dhabi Grand Prix,Ferrari,LEC,SAI,273.0,216.0,489.0,3,5.0,MEDIUM,MEDIUM,1,2.0,[21.0],"[17.0, 39.0]",['HARD'],"['HARD', 'HARD']",2,4.0,False,False
+2023,1,Bahrain Grand Prix,Red Bull Racing,VER,PER,0.0,0.0,0.0,1,3.0,SOFT,SOFT,2,2.0,"[14.0, 36.0]","[17.0, 34.0]","['SOFT', 'HARD']","['SOFT', 'HARD']",1,2.0,False,False
+2023,1,Bahrain Grand Prix,Aston Martin,ALO,STR,0.0,0.0,0.0,7,9.0,SOFT,SOFT,2,2.0,"[14.0, 34.0]","[15.0, 30.0]","['HARD', 'HARD']","['HARD', 'HARD']",3,6.0,False,False
+2023,2,Saudi Arabian Grand Prix,Red Bull Racing,VER,PER,25.0,18.0,43.0,13,2.0,MEDIUM,MEDIUM,1,1.0,[18.0],[18.0],['HARD'],['HARD'],2,1.0,False,False
+2023,2,Saudi Arabian Grand Prix,Aston Martin,ALO,STR,15.0,8.0,23.0,1,4.0,MEDIUM,MEDIUM,1,1.0,[18.0],[13.0],['HARD'],['HARD'],3,30.0,False,True
+2023,3,Australian Grand Prix,Red Bull Racing,VER,PER,44.0,43.0,87.0,3,18.0,MEDIUM,HARD,3,5.0,"[8.0, 55.0, 57.0]","[1.0, 2.0, 8.0, 55.0, 57.0]","['HARD', 'SOFT', 'SOFT']","['MEDIUM', 'HARD', 'HARD', 'SOFT', 'SOFT']",1,6.0,False,False
+2023,3,Australian Grand Prix,Aston Martin,ALO,STR,30.0,8.0,38.0,5,7.0,MEDIUM,MEDIUM,3,3.0,"[8.0, 55.0, 57.0]","[8.0, 55.0, 57.0]","['HARD', 'SOFT', 'SOFT']","['HARD', 'SOFT', 'SOFT']",3,5.0,False,False
+2023,4,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,69.0,54.0,123.0,2,3.0,MEDIUM,MEDIUM,1,1.0,[10.0],[11.0],['HARD'],['HARD'],2,1.0,False,False
+2023,4,Azerbaijan Grand Prix,Aston Martin,ALO,STR,45.0,20.0,65.0,6,7.0,MEDIUM,MEDIUM,1,1.0,[11.0],[11.0],['HARD'],['HARD'],4,7.0,False,False
+2023,5,Miami Grand Prix,Red Bull Racing,VER,PER,87.0,79.0,166.0,9,1.0,HARD,MEDIUM,1,1.0,[45.0],[20.0],['MEDIUM'],['HARD'],1,2.0,False,False
+2023,5,Miami Grand Prix,Aston Martin,ALO,STR,57.0,26.0,83.0,2,17.0,MEDIUM,HARD,1,1.0,[24.0],[42.0],['HARD'],['MEDIUM'],3,12.0,False,False
+2023,6,Monaco Grand Prix,Red Bull Racing,VER,PER,113.0,97.0,210.0,1,18.0,MEDIUM,MEDIUM,1,5.0,[55.0],"[1.0, 34.0, 53.0, 57.0, 70.0]",['INTERMEDIATE'],"['HARD', 'MEDIUM', 'INTERMEDIATE', 'WET', 'INTERMEDIATE']",1,17.0,False,False
+2023,6,Monaco Grand Prix,Aston Martin,ALO,STR,72.0,26.0,98.0,2,17.0,HARD,HARD,2,1.0,"[54.0, 55.0]",[51.0],"['MEDIUM', 'INTERMEDIATE']",['INTERMEDIATE'],2,30.0,False,True
+2023,7,Spanish Grand Prix,Red Bull Racing,VER,PER,138.0,97.0,235.0,1,11.0,MEDIUM,MEDIUM,2,2.0,"[26.0, 52.0]","[27.0, 50.0]","['HARD', 'SOFT']","['HARD', 'SOFT']",1,4.0,False,False
+2023,7,Spanish Grand Prix,Aston Martin,ALO,STR,90.0,26.0,116.0,6,3.0,SOFT,SOFT,2,2.0,"[19.0, 44.0]","[14.0, 34.0]","['SOFT', 'HARD']","['SOFT', 'HARD']",7,6.0,False,False
+2023,8,Canadian Grand Prix,Red Bull Racing,VER,PER,164.0,109.0,273.0,1,12.0,MEDIUM,HARD,2,2.0,"[12.0, 42.0]","[37.0, 68.0]","['HARD', 'MEDIUM']","['MEDIUM', 'SOFT']",1,6.0,False,False
+2023,8,Canadian Grand Prix,Aston Martin,ALO,STR,96.0,34.0,130.0,3,14.0,MEDIUM,MEDIUM,2,2.0,"[12.0, 41.0]","[11.0, 27.0]","['HARD', 'HARD']","['HARD', 'HARD']",2,10.0,False,False
+2023,9,Austrian Grand Prix,Red Bull Racing,VER,PER,189.0,118.0,307.0,1,14.0,MEDIUM,MEDIUM,4,3.0,"[2.0, 24.0, 49.0, 69.0]","[2.0, 25.0, 50.0]","['MEDIUM', 'HARD', 'MEDIUM', 'SOFT']","['MEDIUM', 'MEDIUM', 'HARD']",1,3.0,False,False
+2023,9,Austrian Grand Prix,Aston Martin,ALO,STR,114.0,36.0,150.0,6,9.0,HARD,MEDIUM,3,4.0,"[2.0, 15.0, 44.0]","[2.0, 15.0, 36.0, 54.0]","['HARD', 'MEDIUM', 'MEDIUM']","['MEDIUM', 'HARD', 'HARD', 'MEDIUM']",6,10.0,False,False
+2023,10,British Grand Prix,Red Bull Racing,VER,PER,215.0,133.0,348.0,2,16.0,MEDIUM,MEDIUM,1,1.0,[33.0],[28.0],['SOFT'],['SOFT'],1,6.0,False,False
+2023,10,British Grand Prix,Aston Martin,ALO,STR,124.0,38.0,162.0,7,11.0,MEDIUM,MEDIUM,1,1.0,[33.0],[31.0],['SOFT'],['SOFT'],7,11.0,False,False
+2023,11,Hungarian Grand Prix,Red Bull Racing,VER,PER,241.0,141.0,382.0,1,8.0,MEDIUM,HARD,2,2.0,"[23.0, 51.0]","[24.0, 42.0]","['HARD', 'MEDIUM']","['MEDIUM', 'MEDIUM']",1,3.0,False,False
+2023,11,Hungarian Grand Prix,Aston Martin,ALO,STR,130.0,38.0,168.0,7,10.0,MEDIUM,SOFT,2,2.0,"[20.0, 43.0]","[9.0, 34.0]","['HARD', 'HARD']","['HARD', 'HARD']",9,10.0,False,False
+2023,12,Belgian Grand Prix,Red Bull Racing,VER,PER,267.0,156.0,423.0,4,1.0,SOFT,SOFT,2,2.0,"[14.0, 30.0]","[13.0, 29.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'SOFT']",1,2.0,False,False
+2023,12,Belgian Grand Prix,Aston Martin,ALO,STR,132.0,39.0,171.0,6,9.0,MEDIUM,MEDIUM,2,1.0,"[10.0, 29.0]",[20.0],"['MEDIUM', 'SOFT']",['SOFT'],5,9.0,False,False
+2023,13,Dutch Grand Prix,Red Bull Racing,VER,PER,292.0,174.0,466.0,1,13.0,SOFT,SOFT,6,6.0,"[2.0, 11.0, 49.0, 61.0, 63.0, 64.0]","[1.0, 12.0, 45.0, 60.0, 63.0, 64.0]","['INTERMEDIATE', 'SOFT', 'SOFT', 'INTERMEDIATE', 'WET', 'INTERMEDIATE']","['INTERMEDIATE', 'SOFT', 'SOFT', 'INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE']",1,3.0,False,False
+2023,13,Dutch Grand Prix,Mercedes,HAM,RUS,144.0,92.0,236.0,11,6.0,MEDIUM,SOFT,5,7.0,"[3.0, 9.0, 45.0, 60.0, 64.0]","[4.0, 10.0, 16.0, 60.0, 63.0, 64.0, 67.0]","['INTERMEDIATE', 'SOFT', 'SOFT', 'INTERMEDIATE', 'INTERMEDIATE']","['INTERMEDIATE', 'SOFT', 'HARD', 'INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE']",6,17.0,False,False
+2023,14,Italian Grand Prix,Red Bull Racing,VER,PER,317.0,186.0,503.0,2,5.0,MEDIUM,MEDIUM,1,1.0,[20.0],[21.0],['HARD'],['HARD'],1,2.0,False,False
+2023,14,Italian Grand Prix,Aston Martin,ALO,STR,161.0,41.0,202.0,11,19.0,MEDIUM,MEDIUM,1,1.0,[21.0],[20.0],['HARD'],['HARD'],9,30.0,False,False
+2023,15,Singapore Grand Prix,Red Bull Racing,VER,PER,342.0,204.0,546.0,10,13.0,HARD,HARD,1,1.0,[40.0],[39.0],['MEDIUM'],['MEDIUM'],5,8.0,False,False
+2023,15,Singapore Grand Prix,Aston Martin,ALO,STR,163.0,,204.0,6,,MEDIUM,,2,,"[20.0, 44.0]",[],"['HARD', 'SOFT']",[],15,,False,False
+2023,16,Japanese Grand Prix,Red Bull Racing,VER,PER,352.0,208.0,560.0,1,7.0,MEDIUM,MEDIUM,2,5.0,"[16.0, 37.0]","[2.0, 12.0, 13.0, 14.0, 15.0]","['MEDIUM', 'HARD']","['HARD', 'SOFT', 'SOFT', 'SOFT', 'UNKNOWN']",1,19.0,False,True
+2023,16,Japanese Grand Prix,Mercedes,HAM,RUS,176.0,102.0,278.0,8,9.0,MEDIUM,MEDIUM,2,1.0,"[16.0, 34.0]",[24.0],"['HARD', 'HARD']",['HARD'],5,7.0,False,False
+2023,17,Qatar Grand Prix,Red Bull Racing,VER,PER,378.0,208.0,586.0,1,17.0,MEDIUM,HARD,3,3.0,"[17.0, 34.0, 51.0]","[17.0, 31.0, 43.0]","['MEDIUM', 'HARD', 'MEDIUM']","['MEDIUM', 'MEDIUM', 'MEDIUM']",1,11.0,False,False
+2023,17,Qatar Grand Prix,Mercedes,HAM,RUS,186.0,108.0,294.0,30,18.0,SOFT,MEDIUM,0,4.0,[],"[1.0, 14.0, 32.0, 50.0]",[],"['MEDIUM', 'MEDIUM', 'HARD', 'SOFT']",30,4.0,True,False
+2023,18,United States Grand Prix,Red Bull Racing,VER,PER,404.0,209.0,613.0,5,9.0,MEDIUM,MEDIUM,2,2.0,"[16.0, 35.0]","[17.0, 37.0]","['MEDIUM', 'HARD']","['MEDIUM', 'HARD']",1,5.0,False,False
+2023,18,United States Grand Prix,Mercedes,HAM,RUS,186.0,120.0,306.0,4,8.0,MEDIUM,MEDIUM,2,2.0,"[20.0, 38.0]","[21.0, 39.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",2,7.0,False,False
+2023,19,Mexico City Grand Prix,Red Bull Racing,VER,PER,429.0,221.0,650.0,1,20.0,MEDIUM,MEDIUM,3,1.0,"[19.0, 33.0, 34.0]",[1.0],"['HARD', 'HARD', 'HARD']",['UNKNOWN'],1,20.0,False,True
+2023,19,Mexico City Grand Prix,Mercedes,HAM,RUS,186.0,130.0,316.0,5,7.0,MEDIUM,MEDIUM,2,2.0,"[24.0, 34.0]","[26.0, 34.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",2,6.0,False,False
+2023,20,São Paulo Grand Prix,Red Bull Racing,VER,PER,454.0,221.0,675.0,1,7.0,SOFT,SOFT,4,4.0,"[1.0, 2.0, 27.0, 56.0]","[1.0, 2.0, 20.0, 46.0]","['SOFT', 'SOFT', 'MEDIUM', 'SOFT']","['SOFT', 'SOFT', 'MEDIUM', 'SOFT']",1,4.0,False,False
+2023,20,São Paulo Grand Prix,Mercedes,HAM,RUS,205.0,138.0,343.0,3,6.0,SOFT,SOFT,4,5.0,"[1.0, 2.0, 18.0, 46.0]","[1.0, 2.0, 19.0, 45.0, 57.0]","['SOFT', 'SOFT', 'MEDIUM', 'SOFT']","['SOFT', 'SOFT', 'MEDIUM', 'SOFT', 'UNKNOWN']",8,12.0,False,True
+2023,21,Las Vegas Grand Prix,Red Bull Racing,VER,PER,479.0,233.0,712.0,1,11.0,MEDIUM,MEDIUM,2,2.0,"[16.0, 26.0]","[1.0, 26.0]","['HARD', 'HARD']","['HARD', 'HARD']",1,3.0,False,False
+2023,21,Las Vegas Grand Prix,Mercedes,HAM,RUS,209.0,138.0,347.0,15,3.0,HARD,MEDIUM,2,2.0,"[17.0, 26.0]","[15.0, 26.0]","['MEDIUM', 'HARD']","['HARD', 'HARD']",8,4.0,False,False
+2023,22,Abu Dhabi Grand Prix,Red Bull Racing,VER,PER,504.0,248.0,752.0,1,10.0,MEDIUM,MEDIUM,2,2.0,"[16.0, 43.0]","[17.0, 42.0]","['HARD', 'HARD']","['HARD', 'HARD']",1,2.0,False,False
+2023,22,Abu Dhabi Grand Prix,Mercedes,HAM,RUS,215.0,142.0,357.0,9,5.0,MEDIUM,MEDIUM,2,2.0,"[15.0, 35.0]","[14.0, 34.0]","['HARD', 'HARD']","['HARD', 'HARD']",9,4.0,False,False
+2024,1,Bahrain Grand Prix,Red Bull Racing,VER,PER,0.0,0.0,0.0,1,4.0,SOFT,SOFT,2,2.0,"[17.0, 37.0]","[12.0, 36.0]","['HARD', 'SOFT']","['HARD', 'SOFT']",1,2.0,False,False
+2024,1,Bahrain Grand Prix,Ferrari,SAI,LEC,0.0,0.0,0.0,5,2.0,SOFT,SOFT,2,2.0,"[14.0, 35.0]","[11.0, 34.0]","['HARD', 'HARD']","['HARD', 'HARD']",3,4.0,False,False
+2024,2,Saudi Arabian Grand Prix,Red Bull Racing,VER,PER,26.0,18.0,44.0,1,3.0,MEDIUM,MEDIUM,1,1.0,[7.0],[7.0],['HARD'],['HARD'],1,2.0,False,False
+2024,2,Saudi Arabian Grand Prix,Ferrari,LEC,BEA,12.0,0.0,27.0,2,11.0,MEDIUM,SOFT,1,1.0,[7.0],[7.0],['HARD'],['HARD'],3,7.0,False,False
+2024,3,Australian Grand Prix,Red Bull Racing,VER,PER,51.0,36.0,87.0,1,7.0,MEDIUM,MEDIUM,1,2.0,[4.0],"[14.0, 35.0]",['UNKNOWN'],"['HARD', 'HARD']",19,5.0,True,False
+2024,3,Australian Grand Prix,Ferrari,LEC,SAI,28.0,15.0,49.0,4,2.0,MEDIUM,MEDIUM,2,2.0,"[9.0, 34.0]","[16.0, 41.0]","['HARD', 'HARD']","['HARD', 'HARD']",2,1.0,False,False
+2024,4,Japanese Grand Prix,Red Bull Racing,VER,PER,51.0,46.0,97.0,1,2.0,MEDIUM,MEDIUM,3,3.0,"[1.0, 16.0, 34.0]","[1.0, 15.0, 33.0]","['MEDIUM', 'MEDIUM', 'HARD']","['MEDIUM', 'MEDIUM', 'HARD']",1,2.0,False,False
+2024,4,Japanese Grand Prix,Ferrari,LEC,SAI,47.0,40.0,93.0,8,4.0,MEDIUM,MEDIUM,2,3.0,"[1.0, 26.0]","[1.0, 15.0, 36.0]","['MEDIUM', 'HARD']","['MEDIUM', 'MEDIUM', 'HARD']",4,3.0,False,False
+2024,5,Chinese Grand Prix,Red Bull Racing,VER,PER,77.0,64.0,141.0,1,3.0,MEDIUM,MEDIUM,2,2.0,"[13.0, 23.0]","[13.0, 23.0]","['HARD', 'HARD']","['HARD', 'HARD']",1,3.0,False,False
+2024,5,Chinese Grand Prix,Ferrari,LEC,SAI,59.0,55.0,120.0,7,9.0,MEDIUM,MEDIUM,1,1.0,[21.0],[17.0],['HARD'],['HARD'],4,5.0,False,False
+2024,6,Miami Grand Prix,Red Bull Racing,VER,PER,102.0,79.0,181.0,1,5.0,MEDIUM,MEDIUM,1,2.0,[23.0],"[17.0, 28.0]",['HARD'],"['HARD', 'MEDIUM']",2,5.0,False,False
+2024,6,Miami Grand Prix,Ferrari,LEC,SAI,71.0,65.0,142.0,2,4.0,MEDIUM,MEDIUM,1,1.0,[19.0],[27.0],['HARD'],['HARD'],3,4.0,False,False
+2024,7,Emilia Romagna Grand Prix,Red Bull Racing,VER,PER,120.0,91.0,211.0,1,10.0,MEDIUM,HARD,1,1.0,[24.0],[37.0],['HARD'],['MEDIUM'],1,8.0,False,False
+2024,7,Emilia Romagna Grand Prix,Ferrari,LEC,SAI,86.0,75.0,167.0,3,4.0,MEDIUM,MEDIUM,1,1.0,[25.0],[27.0],['HARD'],['HARD'],3,5.0,False,False
+2024,8,Monaco Grand Prix,Red Bull Racing,VER,PER,145.0,95.0,240.0,6,30.0,HARD,HARD,2,0.0,"[1.0, 52.0]",[],"['MEDIUM', 'HARD']",[],6,30.0,False,True
+2024,8,Monaco Grand Prix,Ferrari,LEC,SAI,101.0,85.0,192.0,1,3.0,MEDIUM,MEDIUM,1,1.0,[1.0],[1.0],['HARD'],['HARD'],1,3.0,False,False
+2024,9,Canadian Grand Prix,Red Bull Racing,VER,PER,153.0,95.0,248.0,2,17.0,INTERMEDIATE,INTERMEDIATE,2,3.0,"[25.0, 45.0]","[25.0, 43.0, 52.0]","['INTERMEDIATE', 'MEDIUM']","['INTERMEDIATE', 'MEDIUM', 'UNKNOWN']",1,17.0,False,True
+2024,9,Canadian Grand Prix,Ferrari,LEC,SAI,126.0,100.0,232.0,10,14.0,INTERMEDIATE,INTERMEDIATE,4,3.0,"[25.0, 28.0, 31.0, 41.0]","[25.0, 43.0, 53.0]","['INTERMEDIATE', 'HARD', 'INTERMEDIATE', 'UNKNOWN']","['INTERMEDIATE', 'MEDIUM', 'UNKNOWN']",19,15.0,True,True
+2024,10,Spanish Grand Prix,Red Bull Racing,VER,PER,178.0,95.0,273.0,2,11.0,SOFT,SOFT,2,3.0,"[17.0, 44.0]","[13.0, 31.0, 49.0]","['MEDIUM', 'SOFT']","['SOFT', 'MEDIUM', 'SOFT']",1,8.0,False,False
+2024,10,Spanish Grand Prix,McLaren,NOR,PIA,128.0,76.0,204.0,3,8.0,SOFT,SOFT,2,2.0,"[23.0, 47.0]","[21.0, 46.0]","['MEDIUM', 'SOFT']","['MEDIUM', 'SOFT']",2,7.0,False,False
+2024,11,Austrian Grand Prix,Red Bull Racing,VER,PER,203.0,99.0,302.0,1,6.0,MEDIUM,MEDIUM,3,2.0,"[23.0, 51.0, 64.0]","[21.0, 51.0]","['HARD', 'MEDIUM', 'SOFT']","['HARD', 'MEDIUM']",5,7.0,False,False
+2024,11,Austrian Grand Prix,McLaren,NOR,PIA,147.0,82.0,229.0,2,7.0,MEDIUM,MEDIUM,3,2.0,"[23.0, 51.0, 64.0]","[25.0, 51.0]","['HARD', 'MEDIUM', 'UNKNOWN']","['HARD', 'MEDIUM']",6,2.0,False,False
+2024,12,British Grand Prix,Red Bull Racing,VER,PER,213.0,105.0,318.0,3,19.0,MEDIUM,HARD,2,4.0,"[26.0, 38.0]","[19.0, 28.0, 37.0, 47.0]","['INTERMEDIATE', 'HARD']","['INTERMEDIATE', 'INTERMEDIATE', 'MEDIUM', 'SOFT']",2,17.0,False,False
+2024,12,British Grand Prix,McLaren,NOR,PIA,147.0,100.0,247.0,4,5.0,MEDIUM,MEDIUM,2,2.0,"[27.0, 39.0]","[28.0, 38.0]","['INTERMEDIATE', 'SOFT']","['INTERMEDIATE', 'MEDIUM']",3,4.0,False,False
+2024,13,Hungarian Grand Prix,Red Bull Racing,VER,PER,231.0,105.0,336.0,2,17.0,MEDIUM,HARD,2,2.0,"[21.0, 49.0]","[28.0, 47.0]","['HARD', 'MEDIUM']","['MEDIUM', 'MEDIUM']",5,7.0,False,False
+2024,13,Hungarian Grand Prix,McLaren,NOR,PIA,162.0,112.0,274.0,3,1.0,MEDIUM,MEDIUM,2,2.0,"[17.0, 45.0]","[18.0, 47.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",2,1.0,False,False
+2024,14,Belgian Grand Prix,Red Bull Racing,VER,PER,241.0,111.0,352.0,9,3.0,MEDIUM,MEDIUM,2,3.0,"[10.0, 28.0]","[11.0, 21.0, 42.0]","['HARD', 'MEDIUM']","['MEDIUM', 'HARD', 'SOFT']",5,8.0,False,False
+2024,14,Belgian Grand Prix,McLaren,NOR,PIA,180.0,137.0,317.0,7,4.0,MEDIUM,MEDIUM,2,2.0,"[15.0, 29.0]","[11.0, 30.0]","['HARD', 'HARD']","['HARD', 'HARD']",6,3.0,False,False
+2024,15,Dutch Grand Prix,Red Bull Racing,VER,PER,253.0,118.0,371.0,1,6.0,MEDIUM,MEDIUM,1,1.0,[27.0],[29.0],['HARD'],['HARD'],2,6.0,False,False
+2024,15,Dutch Grand Prix,McLaren,NOR,PIA,190.0,155.0,345.0,2,4.0,MEDIUM,MEDIUM,1,1.0,[28.0],[33.0],['HARD'],['HARD'],1,4.0,False,False
+2024,16,Italian Grand Prix,Red Bull Racing,VER,PER,271.0,126.0,397.0,6,8.0,HARD,HARD,2,2.0,"[22.0, 41.0]","[23.0, 35.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",6,8.0,False,False
+2024,16,Italian Grand Prix,McLaren,NOR,PIA,216.0,167.0,383.0,3,1.0,MEDIUM,MEDIUM,2,2.0,"[14.0, 32.0]","[16.0, 38.0]","['HARD', 'HARD']","['HARD', 'HARD']",3,2.0,False,False
+2024,17,Azerbaijan Grand Prix,Red Bull Racing,VER,PER,279.0,130.0,409.0,5,3.0,MEDIUM,MEDIUM,2,1.0,"[12.0, 49.0]",[13.0],"['HARD', 'SOFT']",['HARD'],5,30.0,False,False
+2024,17,Azerbaijan Grand Prix,McLaren,NOR,PIA,232.0,185.0,417.0,12,2.0,HARD,MEDIUM,1,1.0,[37.0],[15.0],['MEDIUM'],['HARD'],4,1.0,False,False
+2024,18,Singapore Grand Prix,Red Bull Racing,VER,PER,289.0,130.0,419.0,2,10.0,MEDIUM,MEDIUM,1,1.0,[29.0],[28.0],['HARD'],['HARD'],2,10.0,False,False
+2024,18,Singapore Grand Prix,McLaren,NOR,PIA,245.0,210.0,455.0,1,5.0,MEDIUM,MEDIUM,1,1.0,[30.0],[38.0],['HARD'],['HARD'],1,3.0,False,False
+2024,19,United States Grand Prix,Red Bull Racing,VER,PER,307.0,131.0,438.0,2,9.0,MEDIUM,MEDIUM,1,1.0,[25.0],[26.0],['HARD'],['HARD'],4,7.0,False,False
+2024,19,United States Grand Prix,McLaren,NOR,PIA,270.0,225.0,495.0,4,5.0,MEDIUM,MEDIUM,1,1.0,[31.0],[32.0],['HARD'],['HARD'],3,5.0,False,False
+2024,20,Mexico City Grand Prix,Red Bull Racing,VER,PER,322.0,137.0,459.0,1,13.0,MEDIUM,HARD,1,3.0,[26.0],"[20.0, 43.0, 68.0]",['HARD'],"['MEDIUM', 'MEDIUM', 'SOFT']",6,17.0,False,False
+2024,20,Mexico City Grand Prix,McLaren,NOR,PIA,282.0,235.0,517.0,3,17.0,MEDIUM,MEDIUM,1,1.0,[30.0],[39.0],['HARD'],['HARD'],2,8.0,False,False
+2024,21,São Paulo Grand Prix,Red Bull Racing,VER,PER,330.0,137.0,467.0,11,18.0,INTERMEDIATE,INTERMEDIATE,1,2.0,[32.0],"[27.0, 32.0]",['INTERMEDIATE'],"['WET', 'INTERMEDIATE']",1,11.0,False,False
+2024,21,São Paulo Grand Prix,McLaren,NOR,PIA,300.0,239.0,539.0,2,7.0,INTERMEDIATE,INTERMEDIATE,2,2.0,"[28.0, 32.0]","[27.0, 32.0]","['INTERMEDIATE', 'INTERMEDIATE']","['INTERMEDIATE', 'INTERMEDIATE']",6,7.0,False,False
+2024,22,Las Vegas Grand Prix,Red Bull Racing,VER,PER,356.0,137.0,493.0,5,17.0,MEDIUM,HARD,2,2.0,"[11.0, 27.0]","[17.0, 32.0]","['HARD', 'HARD']","['MEDIUM', 'HARD']",5,10.0,False,False
+2024,22,Las Vegas Grand Prix,McLaren,NOR,PIA,308.0,243.0,551.0,6,8.0,MEDIUM,MEDIUM,3,2.0,"[9.0, 30.0, 48.0]","[10.0, 25.0]","['HARD', 'HARD', 'SOFT']","['HARD', 'HARD']",6,7.0,False,False
+2024,23,Qatar Grand Prix,Red Bull Racing,VER,PER,366.0,138.0,504.0,1,7.0,MEDIUM,MEDIUM,3,3.0,"[35.0, 36.0, 37.0]","[35.0, 36.0, 37.0]","['HARD', 'HARD', 'HARD']","['HARD', 'HARD', 'HARD']",1,30.0,False,True
+2024,23,Qatar Grand Prix,McLaren,NOR,PIA,317.0,249.0,566.0,2,5.0,MEDIUM,MEDIUM,4,3.0,"[35.0, 36.0, 37.0, 45.0]","[34.0, 36.0, 37.0]","['HARD', 'HARD', 'HARD', 'HARD']","['HARD', 'HARD', 'HARD']",10,3.0,False,False
+2024,24,Abu Dhabi Grand Prix,Red Bull Racing,VER,PER,391.0,138.0,529.0,11,30.0,MEDIUM,MEDIUM,1,0.0,[29.0],[],['HARD'],[],6,30.0,False,True
+2024,24,Abu Dhabi Grand Prix,McLaren,NOR,PIA,319.0,264.0,583.0,1,19.0,MEDIUM,MEDIUM,1,2.0,[26.0],"[4.0, 32.0]",['HARD'],"['HARD', 'HARD']",1,10.0,False,False
+2025,1,Australian Grand Prix,McLaren,NOR,PIA,0.0,0.0,0.0,1,3.0,INTERMEDIATE,INTERMEDIATE,5,5.0,"[2.0, 3.0, 4.0, 34.0, 44.0]","[2.0, 3.0, 4.0, 34.0, 44.0]","['INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE', 'HARD', 'INTERMEDIATE']","['INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE', 'HARD', 'INTERMEDIATE']",1,9.0,False,False
+2025,1,Australian Grand Prix,Red Bull Racing,VER,LAW,0.0,0.0,0.0,2,16.0,INTERMEDIATE,INTERMEDIATE,5,4.0,"[2.0, 3.0, 4.0, 34.0, 46.0]","[2.0, 3.0, 4.0, 33.0]","['INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE', 'MEDIUM', 'INTERMEDIATE']","['INTERMEDIATE', 'INTERMEDIATE', 'INTERMEDIATE', 'MEDIUM']",2,30.0,False,True
+2025,2,Chinese Grand Prix,McLaren,NOR,PIA,25.0,2.0,27.0,2,1.0,MEDIUM,MEDIUM,1,1.0,[15.0],[14.0],['HARD'],['HARD'],2,1.0,False,False
+2025,2,Chinese Grand Prix,Red Bull Racing,VER,LAW,18.0,0.0,18.0,6,18.0,MEDIUM,HARD,1,2.0,[13.0],"[18.0, 30.0]",['HARD'],"['MEDIUM', 'HARD']",4,16.0,False,False
+2025,3,Japanese Grand Prix,McLaren,NOR,PIA,43.0,27.0,70.0,2,3.0,MEDIUM,MEDIUM,1,1.0,[21.0],[20.0],['HARD'],['HARD'],2,3.0,False,False
+2025,3,Japanese Grand Prix,Red Bull Racing,VER,TSU,30.0,0.0,30.0,1,13.0,MEDIUM,MEDIUM,1,1.0,[21.0],[23.0],['HARD'],['HARD'],1,12.0,False,False
+2025,4,Bahrain Grand Prix,McLaren,NOR,PIA,61.0,42.0,103.0,3,1.0,SOFT,SOFT,2,2.0,"[10.0, 32.0]","[14.0, 32.0]","['MEDIUM', 'MEDIUM']","['MEDIUM', 'MEDIUM']",3,1.0,False,False
+2025,4,Bahrain Grand Prix,Red Bull Racing,VER,TSU,55.0,0.0,55.0,8,10.0,SOFT,SOFT,2,2.0,"[10.0, 26.0]","[11.0, 32.0]","['HARD', 'MEDIUM']","['MEDIUM', 'SOFT']",6,9.0,False,False
+2025,5,Saudi Arabian Grand Prix,McLaren,NOR,PIA,76.0,67.0,143.0,8,2.0,HARD,MEDIUM,1,1.0,[34.0],[19.0],['MEDIUM'],['HARD'],4,1.0,False,False
+2025,5,Saudi Arabian Grand Prix,Red Bull Racing,VER,TSU,63.0,2.0,65.0,1,19.0,MEDIUM,MEDIUM,1,1.0,[21.0],[1.0],['HARD'],['UNKNOWN'],2,19.0,False,True
+2025,6,Miami Grand Prix,McLaren,PIA,NOR,92.0,88.0,180.0,3,6.0,MEDIUM,MEDIUM,1,1.0,[29.0],[29.0],['MEDIUM'],['MEDIUM'],1,2.0,False,False
+2025,6,Miami Grand Prix,Red Bull Racing,VER,TSU,81.0,2.0,83.0,1,9.0,MEDIUM,MEDIUM,1,1.0,[26.0],[27.0],['MEDIUM'],['MEDIUM'],4,10.0,False,False
+2025,7,Emilia Romagna Grand Prix,McLaren,PIA,NOR,117.0,106.0,223.0,2,4.0,MEDIUM,MEDIUM,2,2.0,"[13.0, 30.0]","[28.0, 46.0]","['HARD', 'HARD']","['HARD', 'HARD']",3,2.0,False,False
+2025,7,Emilia Romagna Grand Prix,Red Bull Racing,VER,TSU,93.0,3.0,96.0,1,19.0,MEDIUM,HARD,2,1.0,"[29.0, 46.0]",[29.0],"['HARD', 'HARD']",['MEDIUM'],1,10.0,False,False
+2025,8,Monaco Grand Prix,McLaren,PIA,NOR,132.0,124.0,256.0,3,1.0,MEDIUM,MEDIUM,2,2.0,"[20.0, 48.0]","[19.0, 50.0]","['HARD', 'HARD']","['HARD', 'HARD']",3,1.0,False,False
+2025,8,Monaco Grand Prix,Red Bull Racing,VER,TSU,118.0,4.0,122.0,4,17.0,HARD,SOFT,2,2.0,"[28.0, 77.0]","[1.0, 73.0]","['MEDIUM', 'SOFT']","['HARD', 'MEDIUM']",4,17.0,False,False
+2025,9,Spanish Grand Prix,McLaren,NOR,PIA,149.0,147.0,296.0,3,1.0,SOFT,SOFT,3,3.0,"[21.0, 48.0, 55.0]","[22.0, 49.0, 55.0]","['MEDIUM', 'SOFT', 'SOFT']","['MEDIUM', 'SOFT', 'SOFT']",2,1.0,False,False
+2025,9,Spanish Grand Prix,Red Bull Racing,VER,TSU,130.0,4.0,134.0,2,19.0,SOFT,MEDIUM,4,4.0,"[13.0, 29.0, 47.0, 55.0]","[8.0, 24.0, 44.0, 54.0]","['SOFT', 'MEDIUM', 'SOFT', 'HARD']","['SOFT', 'SOFT', 'SOFT', 'SOFT']",5,14.0,False,False
+2025,10,Canadian Grand Prix,McLaren,PIA,NOR,172.0,167.0,339.0,4,7.0,MEDIUM,HARD,5,2.0,"[16.0, 45.0, 67.0, 68.0, 69.0]","[29.0, 47.0]","['HARD', 'HARD', 'SOFT', 'SOFT', 'SOFT']","['MEDIUM', 'HARD']",4,30.0,False,False
+2025,10,Canadian Grand Prix,Red Bull Racing,VER,TSU,131.0,4.0,135.0,2,17.0,MEDIUM,HARD,5,4.0,"[12.0, 37.0, 67.0, 68.0, 69.0]","[56.0, 66.0, 67.0, 68.0]","['HARD', 'HARD', 'HARD', 'HARD', 'HARD']","['MEDIUM', 'MEDIUM', 'MEDIUM', 'MEDIUM']",2,12.0,False,False
+2025,11,Austrian Grand Prix,McLaren,PIA,NOR,184.0,167.0,351.0,2,1.0,MEDIUM,MEDIUM,2,2.0,"[24.0, 53.0]","[20.0, 52.0]","['HARD', 'MEDIUM']","['HARD', 'MEDIUM']",2,1.0,False,False
+2025,11,Austrian Grand Prix,Red Bull Racing,VER,TSU,149.0,4.0,153.0,30,15.0,MEDIUM,MEDIUM,0,3.0,[],"[18.0, 30.0, 60.0]",[],"['HARD', 'MEDIUM', 'SOFT']",30,16.0,True,False
+2025,12,British Grand Prix,McLaren,PIA,NOR,202.0,192.0,394.0,2,3.0,INTERMEDIATE,INTERMEDIATE,2,2.0,"[11.0, 43.0]","[11.0, 44.0]","['INTERMEDIATE', 'MEDIUM']","['INTERMEDIATE', 'MEDIUM']",2,1.0,False,False
+2025,12,British Grand Prix,Red Bull Racing,VER,TSU,149.0,4.0,153.0,1,10.0,INTERMEDIATE,INTERMEDIATE,2,2.0,"[11.0, 41.0]","[11.0, 41.0]","['INTERMEDIATE', 'MEDIUM']","['INTERMEDIATE', 'MEDIUM']",5,15.0,False,False
+2025,13,Belgian Grand Prix,McLaren,PIA,NOR,220.0,217.0,437.0,2,1.0,INTERMEDIATE,INTERMEDIATE,1,1.0,[12.0],[13.0],['MEDIUM'],['HARD'],1,2.0,False,False
+2025,13,Belgian Grand Prix,Red Bull Racing,VER,TSU,159.0,4.0,163.0,4,7.0,INTERMEDIATE,INTERMEDIATE,1,1.0,[12.0],[13.0],['MEDIUM'],['MEDIUM'],4,13.0,False,False
+2025,14,Hungarian Grand Prix,McLaren,PIA,NOR,245.0,235.0,480.0,2,5.0,MEDIUM,MEDIUM,2,1.0,"[18.0, 45.0]",[31.0],"['HARD', 'HARD']",['HARD'],2,1.0,False,False
+2025,14,Hungarian Grand Prix,Red Bull Racing,VER,TSU,171.0,4.0,175.0,9,20.0,MEDIUM,MEDIUM,2,2.0,"[17.0, 48.0]","[20.0, 37.0]","['HARD', 'HARD']","['SOFT', 'HARD']",9,18.0,False,False
+2025,15,Dutch Grand Prix,McLaren,PIA,NOR,263.0,260.0,523.0,1,3.0,MEDIUM,MEDIUM,2,2.0,"[23.0, 53.0]","[23.0, 53.0]","['HARD', 'HARD']","['HARD', 'HARD']",1,30.0,False,False
+2025,15,Dutch Grand Prix,Red Bull Racing,VER,TSU,173.0,4.0,177.0,2,11.0,SOFT,SOFT,2,2.0,"[23.0, 53.0]","[19.0, 53.0]","['MEDIUM', 'SOFT']","['HARD', 'SOFT']",2,10.0,False,False
+2025,16,Italian Grand Prix,McLaren,PIA,NOR,288.0,260.0,548.0,3,2.0,MEDIUM,MEDIUM,1,1.0,[45.0],[46.0],['SOFT'],['SOFT'],3,2.0,False,False
+2025,16,Italian Grand Prix,Red Bull Racing,VER,TSU,191.0,6.0,197.0,1,9.0,MEDIUM,MEDIUM,1,1.0,[37.0],[19.0],['HARD'],['HARD'],1,13.0,False,False
+2025,17,Azerbaijan Grand Prix,McLaren,PIA,NOR,303.0,278.0,581.0,30,8.0,MEDIUM,MEDIUM,0,1.0,[],[37.0],[],['HARD'],30,7.0,True,False
+2025,17,Azerbaijan Grand Prix,Red Bull Racing,VER,TSU,216.0,6.0,222.0,1,6.0,HARD,HARD,1,1.0,[40.0],[38.0],['MEDIUM'],['MEDIUM'],1,6.0,False,False
+2025,18,Singapore Grand Prix,McLaren,PIA,NOR,303.0,284.0,587.0,4,3.0,MEDIUM,MEDIUM,1,1.0,[27.0],[26.0],['HARD'],['HARD'],4,3.0,False,False
+2025,18,Singapore Grand Prix,Red Bull Racing,VER,TSU,241.0,14.0,255.0,2,16.0,SOFT,SOFT,1,1.0,[19.0],[13.0],['HARD'],['HARD'],2,12.0,False,False
+2025,19,United States Grand Prix,McLaren,PIA,NOR,315.0,299.0,614.0,5,3.0,MEDIUM,MEDIUM,1,1.0,[30.0],[32.0],['SOFT'],['SOFT'],5,2.0,False,False
+2025,19,United States Grand Prix,Red Bull Racing,VER,TSU,259.0,14.0,273.0,1,10.0,MEDIUM,MEDIUM,1,1.0,[33.0],[29.0],['SOFT'],['SOFT'],1,7.0,False,False
+2025,20,Mexico City Grand Prix,McLaren,PIA,NOR,325.0,317.0,642.0,9,1.0,SOFT,SOFT,2,1.0,"[24.0, 47.0]",[34.0],"['MEDIUM', 'SOFT']",['MEDIUM'],5,1.0,False,False
+2025,20,Mexico City Grand Prix,Red Bull Racing,VER,TSU,284.0,20.0,304.0,4,8.0,MEDIUM,MEDIUM,1,1.0,[37.0],[36.0],['SOFT'],['SOFT'],3,11.0,False,False
+2025,21,São Paulo Grand Prix,McLaren,NOR,PIA,342.0,335.0,677.0,1,4.0,MEDIUM,MEDIUM,2,2.0,"[30.0, 50.0]","[38.0, 51.0]","['SOFT', 'MEDIUM']","['SOFT', 'MEDIUM']",1,5.0,False,False
+2025,21,São Paulo Grand Prix,Red Bull Racing,VER,TSU,299.0,20.0,319.0,18,14.0,HARD,HARD,3,3.0,"[7.0, 34.0, 54.0]","[2.0, 24.0, 47.0]","['MEDIUM', 'MEDIUM', 'SOFT']","['MEDIUM', 'MEDIUM', 'MEDIUM']",3,17.0,False,False
+2025,22,Las Vegas Grand Prix,McLaren,NOR,PIA,367.0,345.0,712.0,3,7.0,MEDIUM,MEDIUM,1,1.0,[22.0],[21.0],['HARD'],['HARD'],2,5.0,False,False
+2025,22,Las Vegas Grand Prix,Red Bull Racing,VER,TSU,314.0,20.0,334.0,1,18.0,MEDIUM,MEDIUM,1,2.0,[25.0],"[1.0, 27.0]",['HARD'],"['HARD', 'MEDIUM']",1,14.0,False,False
+2025,23,Qatar Grand Prix,McLaren,NOR,PIA,367.0,345.0,712.0,3,1.0,MEDIUM,MEDIUM,2,2.0,"[25.0, 44.0]","[24.0, 42.0]","['MEDIUM', 'HARD']","['MEDIUM', 'HARD']",4,2.0,False,False
+2025,23,Qatar Grand Prix,Red Bull Racing,VER,TSU,339.0,20.0,359.0,2,16.0,MEDIUM,MEDIUM,2,2.0,"[7.0, 32.0]","[7.0, 32.0]","['MEDIUM', 'HARD']","['MEDIUM', 'HARD']",1,10.0,False,False
+2025,24,Abu Dhabi Grand Prix,McLaren,NOR,PIA,379.0,363.0,742.0,3,2.0,MEDIUM,HARD,2,1.0,"[16.0, 40.0]",[41.0],"['HARD', 'HARD']",['MEDIUM'],3,2.0,False,False
+2025,24,Abu Dhabi Grand Prix,Red Bull Racing,VER,TSU,364.0,21.0,385.0,1,10.0,MEDIUM,HARD,1,1.0,[23.0],[32.0],['HARD'],['MEDIUM'],1,14.0,False,False
+2026,1,Australian Grand Prix,Mercedes,RUS,ANT,0.0,0.0,0.0,2,7.0,MEDIUM,MEDIUM,1,1.0,[12.0],[12.0],['HARD'],['HARD'],1,2.0,False,False
+2026,1,Australian Grand Prix,Ferrari,LEC,HAM,0.0,0.0,0.0,1,3.0,MEDIUM,MEDIUM,1,1.0,[25.0],[28.0],['HARD'],['HARD'],3,4.0,False,False
+2026,2,Chinese Grand Prix,Mercedes,RUS,ANT,25.0,18.0,43.0,4,2.0,MEDIUM,MEDIUM,1,1.0,[10.0],[10.0],['HARD'],['HARD'],2,1.0,False,False
+2026,2,Chinese Grand Prix,Ferrari,LEC,HAM,15.0,12.0,27.0,3,1.0,MEDIUM,MEDIUM,1,1.0,[10.0],[10.0],['HARD'],['HARD'],4,3.0,False,False
+2026,3,Japanese Grand Prix,Mercedes,ANT,RUS,43.0,43.0,86.0,6,4.0,MEDIUM,MEDIUM,1,1.0,[22.0],[21.0],['HARD'],['HARD'],1,4.0,False,False
+2026,3,Japanese Grand Prix,Ferrari,HAM,LEC,27.0,27.0,54.0,5,2.0,MEDIUM,MEDIUM,1,1.0,[22.0],[17.0],['HARD'],['HARD'],6,3.0,False,False

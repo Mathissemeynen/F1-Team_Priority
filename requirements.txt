@@ -1,0 +1,12 @@
+fastf1>=3.8
+pandas
+numpy
+scipy
+lightgbm
+xgboost
+optuna
+scikit-learn
+numpyro
+jax
+matplotlib
+python-docx

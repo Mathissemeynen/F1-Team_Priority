@@ -1,0 +1,1097 @@
+Season,Round,RaceName,Team,SecondDriver,LeadDriverOwn,LeadDriverOpp,Lap,Type,ObservedAction,Detail
+2018,1,Australian Grand Prix,Ferrari,RAI,VET,HAM,29,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.46s behind d1_opp; d2=SOFT opp=SOFT
+2018,1,Australian Grand Prix,Ferrari,RAI,VET,HAM,39,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.57s behind d1_opp; d2=SOFT opp=SOFT
+2018,1,Australian Grand Prix,Ferrari,RAI,VET,HAM,55,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.65s behind d1_opp; d2=SOFT opp=SOFT
+2018,1,Australian Grand Prix,Ferrari,RAI,VET,HAM,48,FASTEST_LAP,stayed_out,d1_opp holds FL (86.523s); d2=SOFT(age 30); softest=ULTRASOFT
+2018,1,Australian Grand Prix,Ferrari,RAI,VET,HAM,11,TEAM_ORDERS,hold_station,window laps 11-17; leading=RAI chasing=VET; d2=ULTRASOFT own=ULTRASOFT; overtook=False(lap None)
+2018,2,Bahrain Grand Prix,Ferrari,RAI,VET,HAM,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P4 vs d2 P3; gap=18.2s; d2=SOFT opp=SOFT"
+2018,2,Bahrain Grand Prix,Mercedes,BOT,HAM,VET,18,BLOCK,pitted_before_catch,"d1_opp pitted lap 17, emerged P4 vs d2 P1; gap=19.0s; d2=SUPERSOFT opp=SUPERSOFT"
+2018,3,Chinese Grand Prix,Ferrari,RAI,VET,HAM,19,BLOCK,pitted_before_catch,"d1_opp pitted lap 18, emerged P5 vs d2 P3; gap=22.3s; d2=SOFT opp=SOFT"
+2018,3,Chinese Grand Prix,Mercedes,BOT,HAM,VET,21,BLOCK,pitted_before_catch,"d1_opp pitted lap 20, emerged P3 vs d2 P2; gap=1.2s; d2=SOFT opp=SOFT"
+2018,4,Azerbaijan Grand Prix,Ferrari,RAI,VET,HAM,48,TEAM_ORDERS,let_them_race,window laps 48-48; leading=RAI chasing=VET; d2=ULTRASOFT own=ULTRASOFT; overtook=False(lap None)
+2018,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VET,31,BLOCK,pitted_before_catch,"d1_opp pitted lap 30, emerged P2 vs d2 P1; gap=9.1s; d2=SUPERSOFT opp=SOFT"
+2018,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VET,41,BLOCK,blocked,"d1_opp pitted lap 40, emerged P2 vs d2 P1; gap=15.2s; d2=ULTRASOFT opp=ULTRASOFT"
+2018,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VET,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=HAM chasing=BOT; d2=SUPERSOFT own=SUPERSOFT; overtook=False(lap None)
+2018,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VET,23,TEAM_ORDERS,let_them_race,window laps 23-23; leading=BOT chasing=HAM; d2=SUPERSOFT own=SOFT; overtook=False(lap None)
+2018,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VET,48,TEAM_ORDERS,let_them_race,window laps 48-48; leading=BOT chasing=HAM; d2=ULTRASOFT own=ULTRASOFT; overtook=False(lap None)
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,18,BLOCK,pitted_before_catch,"d1_opp pitted lap 17, emerged P7 vs d2 P2; gap=21.2s; d2=SOFT opp=MEDIUM"
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,42,BLOCK,pitted_before_catch,"d1_opp pitted lap 41, emerged P4 vs d2 P2; gap=12.7s; d2=MEDIUM opp=MEDIUM"
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.07s behind d1_opp; d2=SOFT opp=SOFT
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,15,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.67s behind d1_opp; d2=SOFT opp=SOFT
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,29,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P4; d2 is 1.29s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,39,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.14s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,59,FASTEST_LAP,stayed_out,d1_opp holds FL (79.435s); d2=MEDIUM(age 40); softest=SUPERSOFT
+2018,5,Spanish Grand Prix,Mercedes,BOT,HAM,VET,41,SC_STAY_OUT,stayed_out,SC 41-41; d1_opp pitted 41; d2 P3 opp P2 (green lap 40); gap=2.2s; d2=MEDIUM(age 22)
+2018,6,Monaco Grand Prix,Mercedes,BOT,HAM,VET,68,FASTEST_LAP,stayed_out,d1_opp holds FL (76.065s); d2=SUPERSOFT(age 51); softest=HYPERSOFT
+2018,6,Monaco Grand Prix,Ferrari,RAI,VET,HAM,13,BLOCK,blocked,"d1_opp pitted lap 12, emerged P6 vs d2 P3; gap=18.1s; d2=HYPERSOFT opp=ULTRASOFT"
+2018,6,Monaco Grand Prix,Ferrari,RAI,VET,HAM,5,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 0.73s behind d1_opp; d2=HYPERSOFT opp=HYPERSOFT
+2018,6,Monaco Grand Prix,Ferrari,RAI,VET,HAM,27,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 1.90s behind d1_opp; d2=ULTRASOFT opp=ULTRASOFT
+2018,6,Monaco Grand Prix,Ferrari,RAI,VET,HAM,37,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 3.85s behind d1_opp; d2=ULTRASOFT opp=ULTRASOFT
+2018,6,Monaco Grand Prix,Ferrari,RAI,VET,HAM,47,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 3.22s behind d1_opp; d2=ULTRASOFT opp=ULTRASOFT
+2018,6,Monaco Grand Prix,Ferrari,RAI,VET,HAM,57,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 2.13s behind d1_opp; d2=ULTRASOFT opp=ULTRASOFT
+2018,6,Monaco Grand Prix,Ferrari,RAI,VET,HAM,70,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 4.61s behind d1_opp; d2=ULTRASOFT opp=ULTRASOFT
+2018,7,Canadian Grand Prix,Mercedes,BOT,HAM,VET,60,FASTEST_LAP,stayed_out,d1_opp holds FL (73.964s); d2=SUPERSOFT(age 24); softest=HYPERSOFT
+2018,7,Canadian Grand Prix,Ferrari,RAI,VET,HAM,17,BLOCK,pitted_before_catch,"d1_opp pitted lap 16, emerged P6 vs d2 P3; gap=16.7s; d2=ULTRASOFT opp=SUPERSOFT"
+2018,7,Canadian Grand Prix,Ferrari,RAI,VET,HAM,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P4; d2 is 1.57s behind d1_opp; d2=ULTRASOFT opp=ULTRASOFT
+2018,7,Canadian Grand Prix,Ferrari,RAI,VET,HAM,15,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P4; d2 is 2.08s behind d1_opp; d2=ULTRASOFT opp=ULTRASOFT
+2018,7,Canadian Grand Prix,Ferrari,RAI,VET,HAM,42,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P5; d2 is 2.74s behind d1_opp; d2=SUPERSOFT opp=SUPERSOFT
+2018,7,Canadian Grand Prix,Ferrari,RAI,VET,HAM,55,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P5; d2 is 4.59s behind d1_opp; d2=SUPERSOFT opp=SUPERSOFT
+2018,7,Canadian Grand Prix,Ferrari,RAI,VET,HAM,65,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P5; d2 is 4.39s behind d1_opp; d2=SUPERSOFT opp=SUPERSOFT
+2018,8,French Grand Prix,Ferrari,RAI,VET,HAM,38,TEAM_ORDERS,let_them_race,window laps 38-39; leading=VET chasing=RAI; d2=SUPERSOFT own=SOFT; overtook=True(lap 39)
+2018,8,French Grand Prix,Ferrari,RAI,VET,HAM,39,TEAM_ORDERS,let_them_race,window laps 39-39; leading=RAI chasing=VET; d2=SUPERSOFT own=SOFT; overtook=False(lap None)
+2018,8,French Grand Prix,Ferrari,RAI,VET,HAM,40,TEAM_ORDERS,let_them_race,window laps 40-40; leading=RAI chasing=VET; d2=SUPERSOFT own=SOFT; overtook=False(lap None)
+2018,8,French Grand Prix,Mercedes,BOT,HAM,VET,11,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P10; d2 is 3.47s behind d1_opp; d2=SOFT opp=SOFT
+2018,9,Austrian Grand Prix,Mercedes,BOT,HAM,VET,11,TEAM_ORDERS,hold_station,window laps 11-13; leading=HAM chasing=BOT; d2=SUPERSOFT own=SUPERSOFT; overtook=False(lap None)
+2018,9,Austrian Grand Prix,Ferrari,RAI,VET,HAM,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P4 vs d2 P3; gap=1.8s; d2=SOFT opp=SOFT"
+2018,9,Austrian Grand Prix,Ferrari,RAI,VET,HAM,53,BLOCK,pitted_before_catch,"d1_opp pitted lap 52, emerged P5 vs d2 P2; gap=24.3s; d2=SOFT opp=SUPERSOFT"
+2018,9,Austrian Grand Prix,Ferrari,RAI,VET,HAM,61,FASTEST_LAP,stayed_out,d1_opp holds FL (67.241s); d2=SOFT(age 46); softest=ULTRASOFT
+2018,9,Austrian Grand Prix,Ferrari,RAI,VET,HAM,25,TEAM_ORDERS,let_them_race,window laps 25-25; leading=RAI chasing=VET; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,9,Austrian Grand Prix,Ferrari,RAI,VET,HAM,39,TEAM_ORDERS,let_them_race,window laps 39-71; leading=RAI chasing=VET; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,10,British Grand Prix,Ferrari,RAI,VET,HAM,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P6 vs d2 P5; gap=11.4s; d2=MEDIUM opp=MEDIUM"
+2018,10,British Grand Prix,Ferrari,RAI,VET,HAM,38,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 3.01s behind d1_opp; d2=SOFT opp=MEDIUM
+2018,10,British Grand Prix,Ferrari,RAI,VET,HAM,48,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.94s behind d1_opp; d2=SOFT opp=MEDIUM
+2018,10,British Grand Prix,Ferrari,RAI,VET,HAM,42,FASTEST_LAP,stayed_out,d1_opp holds FL (91.546s); d2=SOFT(age 9); softest=SOFT
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,21,BLOCK,pitted_before_catch,"d1_opp pitted lap 20, emerged P2 vs d2 P1; gap=14.0s; d2=SOFT opp=MEDIUM"
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,34,BLOCK,blocked,"d1_opp pitted lap 33, emerged P2 vs d2 P1; gap=-153.4s; d2=MEDIUM opp=SOFT"
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,47,FASTEST_LAP,stayed_out,d1_opp holds FL (90.696s); d2=MEDIUM(age 26); softest=SOFT
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,33,SC_STAY_OUT,stayed_out,SC 33-37; d1_opp pitted 33; d2 P2 opp P1 (green lap 32); gap=2.4s; d2=MEDIUM(age 12)
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,23,TEAM_ORDERS,let_them_race,window laps 23-24; leading=BOT chasing=HAM; d2=MEDIUM own=SOFT; overtook=False(lap None)
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,25,TEAM_ORDERS,let_them_race,window laps 25-25; leading=BOT chasing=HAM; d2=MEDIUM own=SOFT; overtook=False(lap None)
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,47,TEAM_ORDERS,let_them_race,window laps 47-48; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=True(lap 48)
+2018,10,British Grand Prix,Mercedes,BOT,HAM,VET,48,TEAM_ORDERS,let_them_race,window laps 48-48; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2018,11,German Grand Prix,Ferrari,RAI,VET,HAM,43,BLOCK,blocked,"d1_opp pitted lap 42, emerged P5 vs d2 P2; gap=20.6s; d2=SOFT opp=ULTRASOFT"
+2018,11,German Grand Prix,Ferrari,RAI,VET,HAM,58,FASTEST_LAP,stayed_out,d1_opp holds FL (76.596s); d2=ULTRASOFT(age 5); softest=ULTRASOFT
+2018,11,German Grand Prix,Ferrari,RAI,VET,HAM,27,TEAM_ORDERS,let_by,window laps 27-39; leading=RAI chasing=VET; d2=SOFT own=SOFT; overtook=True(lap 39)
+2018,11,German Grand Prix,Ferrari,RAI,VET,HAM,39,TEAM_ORDERS,hold_station,window laps 39-46; leading=VET chasing=RAI; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,11,German Grand Prix,Mercedes,BOT,HAM,VET,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P4 vs d2 P1; gap=11.9s; d2=ULTRASOFT opp=SOFT"
+2018,11,German Grand Prix,Mercedes,BOT,HAM,VET,36,TEAM_ORDERS,let_them_race,window laps 36-42; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=True(lap 42)
+2018,11,German Grand Prix,Mercedes,BOT,HAM,VET,42,TEAM_ORDERS,let_them_race,window laps 42-42; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,11,German Grand Prix,Mercedes,BOT,HAM,VET,56,TEAM_ORDERS,let_them_race,window laps 56-66; leading=HAM chasing=BOT; d2=ULTRASOFT own=ULTRASOFT; overtook=False(lap None)
+2018,12,Hungarian Grand Prix,Mercedes,BOT,HAM,VET,40,BLOCK,blocked,"d1_opp pitted lap 39, emerged P3 vs d2 P2; gap=0.8s; d2=SOFT opp=ULTRASOFT"
+2018,12,Hungarian Grand Prix,Mercedes,BOT,HAM,VET,66,FASTEST_LAP,stayed_out,d1_opp holds FL (80.971s); d2=SOFT(age 51); softest=ULTRASOFT
+2018,12,Hungarian Grand Prix,Ferrari,RAI,VET,HAM,11,TEAM_ORDERS,hold_station,window laps 11-13; leading=VET chasing=RAI; d2=ULTRASOFT own=SOFT; overtook=False(lap None)
+2018,12,Hungarian Grand Prix,Ferrari,RAI,VET,HAM,14,TEAM_ORDERS,let_them_race,window laps 14-14; leading=VET chasing=RAI; d2=ULTRASOFT own=SOFT; overtook=False(lap None)
+2018,12,Hungarian Grand Prix,Ferrari,RAI,VET,HAM,57,TEAM_ORDERS,let_them_race,window laps 57-70; leading=VET chasing=RAI; d2=SOFT own=ULTRASOFT; overtook=False(lap None)
+2018,14,Italian Grand Prix,Mercedes,BOT,HAM,VET,2,BLOCK,pitted_before_catch,"d1_opp pitted lap 1, emerged P18 vs d2 P4; gap=19.1s; d2=SUPERSOFT opp=SOFT"
+2018,14,Italian Grand Prix,Mercedes,BOT,HAM,VET,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P10 vs d2 P1; gap=41.8s; d2=SUPERSOFT opp=SUPERSOFT"
+2018,14,Italian Grand Prix,Mercedes,BOT,HAM,VET,36,TEAM_ORDERS,let_them_race,window laps 36-36; leading=HAM chasing=BOT; d2=SUPERSOFT own=SOFT; overtook=False(lap None)
+2018,14,Italian Grand Prix,Ferrari,RAI,VET,HAM,29,BLOCK,blocked,"d1_opp pitted lap 28, emerged P3 vs d2 P2; gap=5.2s; d2=SOFT opp=SOFT"
+2018,14,Italian Grand Prix,Ferrari,RAI,VET,HAM,43,FASTEST_LAP,stayed_out,d1_opp holds FL (82.497s); d2=SOFT(age 23); softest=SUPERSOFT
+2018,15,Singapore Grand Prix,Mercedes,BOT,HAM,VET,15,BLOCK,pitted_before_catch,"d1_opp pitted lap 14, emerged P7 vs d2 P3; gap=17.6s; d2=HYPERSOFT opp=ULTRASOFT"
+2018,15,Singapore Grand Prix,Mercedes,BOT,HAM,VET,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.73s behind d1_opp; d2=HYPERSOFT opp=HYPERSOFT
+2018,15,Singapore Grand Prix,Mercedes,BOT,HAM,VET,26,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P4; d2 is 4.16s behind d1_opp; d2=SOFT opp=ULTRASOFT
+2018,15,Singapore Grand Prix,Mercedes,BOT,HAM,VET,36,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P3; d2 is 4.11s behind d1_opp; d2=SOFT opp=ULTRASOFT
+2018,15,Singapore Grand Prix,Mercedes,BOT,HAM,VET,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=BOT chasing=HAM; d2=HYPERSOFT own=SOFT; overtook=False(lap None)
+2018,15,Singapore Grand Prix,Ferrari,RAI,VET,HAM,16,BLOCK,pitted_before_catch,"d1_opp pitted lap 15, emerged P5 vs d2 P2; gap=12.7s; d2=HYPERSOFT opp=SOFT"
+2018,15,Singapore Grand Prix,Ferrari,RAI,VET,HAM,51,FASTEST_LAP,stayed_out,d1_opp holds FL (103.800s); d2=SOFT(age 29); softest=HYPERSOFT
+2018,16,Russian Grand Prix,Mercedes,BOT,HAM,VET,14,BLOCK,pitted_before_catch,"d1_opp pitted lap 13, emerged P5 vs d2 P4; gap=1.4s; d2=SOFT opp=SOFT"
+2018,16,Russian Grand Prix,Mercedes,BOT,HAM,VET,43,FASTEST_LAP,stayed_out,d1_opp holds FL (97.116s); d2=SOFT(age 31); softest=HYPERSOFT
+2018,16,Russian Grand Prix,Mercedes,BOT,HAM,VET,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=BOT chasing=HAM; d2=ULTRASOFT own=ULTRASOFT; overtook=False(lap None)
+2018,16,Russian Grand Prix,Mercedes,BOT,HAM,VET,16,TEAM_ORDERS,let_by,window laps 16-25; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=True(lap 25)
+2018,16,Russian Grand Prix,Mercedes,BOT,HAM,VET,25,TEAM_ORDERS,let_them_race,window laps 25-53; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,16,Russian Grand Prix,Ferrari,RAI,VET,HAM,15,BLOCK,pitted_before_catch,"d1_opp pitted lap 14, emerged P5 vs d2 P1; gap=15.8s; d2=ULTRASOFT opp=SOFT"
+2018,16,Russian Grand Prix,Ferrari,RAI,VET,HAM,44,FASTEST_LAP,stayed_out,d1_opp holds FL (96.664s); d2=SOFT(age 26); softest=HYPERSOFT
+2018,16,Russian Grand Prix,Ferrari,RAI,VET,HAM,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=VET chasing=RAI; d2=ULTRASOFT own=ULTRASOFT; overtook=False(lap None)
+2018,17,Japanese Grand Prix,Mercedes,BOT,HAM,VET,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P16 vs d2 P2; gap=54.7s; d2=MEDIUM opp=SOFT"
+2018,17,Japanese Grand Prix,Mercedes,BOT,HAM,VET,43,FASTEST_LAP,stayed_out,d1_opp holds FL (93.243s); d2=MEDIUM(age 20); softest=SUPERSOFT
+2018,17,Japanese Grand Prix,Mercedes,BOT,HAM,VET,11,TEAM_ORDERS,hold_station,window laps 11-18; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,17,Japanese Grand Prix,Ferrari,RAI,VET,HAM,44,FASTEST_LAP,stayed_out,d1_opp holds FL (92.959s); d2=MEDIUM(age 27); softest=SUPERSOFT
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,27,BLOCK,blocked,"d1_opp pitted lap 26, emerged P5 vs d2 P4; gap=18.2s; d2=SOFT opp=SOFT"
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,55,EARLY_PIT,stayed_out,d1_own P3 ahead of d1_opp P4; d2 is 2.56s behind d1_opp; d2=SOFT opp=SOFT
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,13,TEAM_ORDERS,let_by,window laps 13-14; leading=BOT chasing=HAM; d2=SUPERSOFT own=SOFT; overtook=True(lap 14)
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,14,TEAM_ORDERS,let_them_race,window laps 14-15; leading=HAM chasing=BOT; d2=SUPERSOFT own=SOFT; overtook=False(lap None)
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,21,TEAM_ORDERS,let_them_race,window laps 21-22; leading=HAM chasing=BOT; d2=SUPERSOFT own=SOFT; overtook=False(lap None)
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,23,TEAM_ORDERS,let_them_race,window laps 23-23; leading=HAM chasing=BOT; d2=SUPERSOFT own=SOFT; overtook=False(lap None)
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,39,TEAM_ORDERS,let_by,window laps 39-40; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=True(lap 40)
+2018,18,United States Grand Prix,Mercedes,BOT,HAM,VET,40,TEAM_ORDERS,hold_station,window laps 40-42; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,18,United States Grand Prix,Ferrari,RAI,VET,HAM,12,BLOCK,pitted_before_catch,"d1_opp pitted lap 11, emerged P3 vs d2 P1; gap=8.3s; d2=ULTRASOFT opp=SOFT"
+2018,18,United States Grand Prix,Ferrari,RAI,VET,HAM,38,BLOCK,pitted_before_catch,"d1_opp pitted lap 37, emerged P4 vs d2 P1; gap=12.1s; d2=SOFT opp=SOFT"
+2018,18,United States Grand Prix,Ferrari,RAI,VET,HAM,46,FASTEST_LAP,stayed_out,d1_opp holds FL (97.392s); d2=SOFT(age 25); softest=ULTRASOFT
+2018,18,United States Grand Prix,Ferrari,RAI,VET,HAM,24,TEAM_ORDERS,let_them_race,window laps 24-25; leading=VET chasing=RAI; d2=SOFT own=SUPERSOFT; overtook=True(lap 25)
+2018,18,United States Grand Prix,Ferrari,RAI,VET,HAM,25,TEAM_ORDERS,let_them_race,window laps 25-25; leading=RAI chasing=VET; d2=SOFT own=SUPERSOFT; overtook=False(lap None)
+2018,19,Mexican Grand Prix,Mercedes,BOT,HAM,VET,61,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (79.522s); d2=ULTRASOFT(age 18); softest=HYPERSOFT
+2018,19,Mexican Grand Prix,Ferrari,RAI,VET,HAM,12,BLOCK,blocked,"d1_opp pitted lap 11, emerged P5 vs d2 P4; gap=6.3s; d2=ULTRASOFT opp=SUPERSOFT"
+2018,19,Mexican Grand Prix,Ferrari,RAI,VET,HAM,48,BLOCK,pitted_before_catch,"d1_opp pitted lap 47, emerged P6 vs d2 P4; gap=14.1s; d2=SUPERSOFT opp=ULTRASOFT"
+2018,20,Brazilian Grand Prix,Mercedes,BOT,HAM,VET,28,BLOCK,pitted_before_catch,"d1_opp pitted lap 27, emerged P9 vs d2 P7; gap=3.3s; d2=MEDIUM opp=MEDIUM"
+2018,20,Brazilian Grand Prix,Mercedes,BOT,HAM,VET,54,BLOCK,pitted_before_catch,"d1_opp pitted lap 53, emerged P7 vs d2 P4; gap=25.5s; d2=MEDIUM opp=SUPERSOFT"
+2018,20,Brazilian Grand Prix,Ferrari,RAI,VET,HAM,20,BLOCK,pitted_before_catch,"d1_opp pitted lap 19, emerged P6 vs d2 P2; gap=10.2s; d2=SOFT opp=MEDIUM"
+2018,20,Brazilian Grand Prix,Ferrari,RAI,VET,HAM,11,TEAM_ORDERS,let_them_race,window laps 11-26; leading=RAI chasing=VET; d2=SOFT own=SOFT; overtook=False(lap None)
+2018,20,Brazilian Grand Prix,Ferrari,RAI,VET,HAM,33,TEAM_ORDERS,let_by,window laps 33-35; leading=VET chasing=RAI; d2=MEDIUM own=MEDIUM; overtook=True(lap 35)
+2018,20,Brazilian Grand Prix,Ferrari,RAI,VET,HAM,35,TEAM_ORDERS,let_them_race,window laps 35-43; leading=RAI chasing=VET; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2018,21,Abu Dhabi Grand Prix,Mercedes,BOT,HAM,VET,16,BLOCK,pitted_before_catch,"d1_opp pitted lap 15, emerged P5 vs d2 P1; gap=24.1s; d2=ULTRASOFT opp=SUPERSOFT"
+2018,21,Abu Dhabi Grand Prix,Mercedes,BOT,HAM,VET,35,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 1.46s behind d1_opp; d2=SUPERSOFT opp=SUPERSOFT
+2018,21,Abu Dhabi Grand Prix,Mercedes,BOT,HAM,VET,54,FASTEST_LAP,stayed_out,d1_opp holds FL (100.867s); d2=ULTRASOFT(age 14); softest=HYPERSOFT
+2019,1,Australian Grand Prix,Mercedes,HAM,BOT,VER,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P5 vs d2 P3; gap=5.9s; d2=MEDIUM opp=MEDIUM"
+2019,1,Australian Grand Prix,Mercedes,HAM,BOT,VER,54,FASTEST_LAP,stayed_out,d1_opp holds FL (86.540s); d2=MEDIUM(age 39); softest=SOFT
+2019,1,Australian Grand Prix,Mercedes,HAM,BOT,VER,11,TEAM_ORDERS,hold_station,window laps 11-14; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,1,Australian Grand Prix,Red Bull Racing,GAS,VER,BOT,48,FASTEST_LAP,stayed_out,d1_opp holds FL (86.739s); d2=SOFT(age 11); softest=SOFT
+2019,2,Bahrain Grand Prix,Mercedes,HAM,BOT,VER,12,BLOCK,pitted_before_catch,"d1_opp pitted lap 11, emerged P8 vs d2 P3; gap=28.1s; d2=SOFT opp=MEDIUM"
+2019,2,Bahrain Grand Prix,Mercedes,HAM,BOT,VER,33,BLOCK,pitted_before_catch,"d1_opp pitted lap 32, emerged P6 vs d2 P3; gap=45.1s; d2=SOFT opp=MEDIUM"
+2019,2,Bahrain Grand Prix,Mercedes,HAM,BOT,VER,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,2,Bahrain Grand Prix,Mercedes,HAM,BOT,VER,38,TEAM_ORDERS,let_them_race,window laps 38-38; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,2,Bahrain Grand Prix,Red Bull Racing,GAS,VER,BOT,47,FASTEST_LAP,stayed_out,d1_opp holds FL (94.209s); d2=MEDIUM(age 8); softest=SOFT
+2019,3,Chinese Grand Prix,Mercedes,HAM,BOT,VER,18,BLOCK,pitted_before_catch,"d1_opp pitted lap 17, emerged P6 vs d2 P1; gap=39.0s; d2=MEDIUM opp=HARD"
+2019,3,Chinese Grand Prix,Mercedes,HAM,BOT,VER,35,BLOCK,pitted_before_catch,"d1_opp pitted lap 34, emerged P5 vs d2 P1; gap=43.9s; d2=HARD opp=MEDIUM"
+2019,3,Chinese Grand Prix,Mercedes,HAM,BOT,VER,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,3,Chinese Grand Prix,Mercedes,HAM,BOT,VER,24,TEAM_ORDERS,hold_station,window laps 24-32; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2019,3,Chinese Grand Prix,Red Bull Racing,GAS,VER,BOT,46,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (94.872s); d2=MEDIUM(age 7); softest=SOFT
+2019,3,Chinese Grand Prix,Red Bull Racing,GAS,VER,BOT,36,TEAM_ORDERS,let_them_race,window laps 36-36; leading=VER chasing=GAS; d2=HARD own=MEDIUM; overtook=False(lap None)
+2019,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,15,BLOCK,pitted_before_catch,"d1_opp pitted lap 14, emerged P6 vs d2 P2; gap=16.1s; d2=MEDIUM opp=MEDIUM"
+2019,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,41,FASTEST_LAP,stayed_out,d1_opp holds FL (104.794s); d2=MEDIUM(age 29); softest=SOFT
+2019,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=True(lap 12)
+2019,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,12,TEAM_ORDERS,let_them_race,window laps 12-12; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,16,TEAM_ORDERS,hold_station,window laps 16-23; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,26,TEAM_ORDERS,hold_station,window laps 26-31; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,4,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,33,TEAM_ORDERS,let_them_race,window laps 33-51; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,4,Azerbaijan Grand Prix,Red Bull Racing,GAS,VER,HAM,16,TEAM_ORDERS,let_by,window laps 16-17; leading=GAS chasing=VER; d2=MEDIUM own=MEDIUM; overtook=True(lap 17)
+2019,4,Azerbaijan Grand Prix,Red Bull Racing,GAS,VER,HAM,17,TEAM_ORDERS,hold_station,window laps 17-19; leading=VER chasing=GAS; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Mercedes,HAM,BOT,VET,20,BLOCK,pitted_before_catch,"d1_opp pitted lap 19, emerged P10 vs d2 P1; gap=47.6s; d2=SOFT opp=MEDIUM"
+2019,5,Spanish Grand Prix,Mercedes,HAM,BOT,VET,41,BLOCK,pitted_before_catch,"d1_opp pitted lap 40, emerged P5 vs d2 P1; gap=45.0s; d2=MEDIUM opp=MEDIUM"
+2019,5,Spanish Grand Prix,Mercedes,HAM,BOT,VET,11,TEAM_ORDERS,hold_station,window laps 11-16; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Mercedes,HAM,BOT,VET,19,TEAM_ORDERS,let_them_race,window laps 19-19; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Mercedes,HAM,BOT,VET,51,TEAM_ORDERS,let_them_race,window laps 51-54; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Mercedes,HAM,BOT,VET,56,TEAM_ORDERS,hold_station,window laps 56-66; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Ferrari,LEC,VET,BOT,56,FASTEST_LAP,stayed_out,d1_opp holds FL (78.737s); d2=MEDIUM(age 10); softest=SOFT
+2019,5,Spanish Grand Prix,Ferrari,LEC,VET,BOT,11,TEAM_ORDERS,let_by,window laps 11-12; leading=VET chasing=LEC; d2=SOFT own=SOFT; overtook=True(lap 12)
+2019,5,Spanish Grand Prix,Ferrari,LEC,VET,BOT,12,TEAM_ORDERS,hold_station,window laps 12-16; leading=LEC chasing=VET; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Ferrari,LEC,VET,BOT,27,TEAM_ORDERS,let_by,window laps 27-36; leading=LEC chasing=VET; d2=HARD own=MEDIUM; overtook=True(lap 36)
+2019,5,Spanish Grand Prix,Ferrari,LEC,VET,BOT,36,TEAM_ORDERS,hold_station,window laps 36-39; leading=VET chasing=LEC; d2=HARD own=MEDIUM; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Ferrari,LEC,VET,BOT,41,TEAM_ORDERS,let_them_race,window laps 41-41; leading=LEC chasing=VET; d2=HARD own=MEDIUM; overtook=False(lap None)
+2019,5,Spanish Grand Prix,Ferrari,LEC,VET,BOT,48,TEAM_ORDERS,let_them_race,window laps 48-66; leading=VET chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,6,Monaco Grand Prix,Mercedes,BOT,HAM,VER,27,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.03s behind d1_opp; d2=HARD opp=HARD
+2019,6,Monaco Grand Prix,Mercedes,BOT,HAM,VER,37,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 3.18s behind d1_opp; d2=HARD opp=HARD
+2019,6,Monaco Grand Prix,Mercedes,BOT,HAM,VER,47,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.58s behind d1_opp; d2=HARD opp=HARD
+2019,6,Monaco Grand Prix,Mercedes,BOT,HAM,VER,57,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 3.20s behind d1_opp; d2=HARD opp=HARD
+2019,6,Monaco Grand Prix,Mercedes,BOT,HAM,VER,67,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 3.15s behind d1_opp; d2=HARD opp=HARD
+2019,6,Monaco Grand Prix,Mercedes,BOT,HAM,VER,77,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.72s behind d1_opp; d2=HARD opp=HARD
+2019,7,Canadian Grand Prix,Mercedes,BOT,HAM,VET,26,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P3; d2 is 4.81s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2019,7,Canadian Grand Prix,Mercedes,BOT,HAM,VET,60,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (74.875s); d2=HARD(age 30); softest=SOFT
+2019,7,Canadian Grand Prix,Mercedes,BOT,HAM,VET,29,TEAM_ORDERS,let_them_race,window laps 29-29; leading=HAM chasing=BOT; d2=MEDIUM own=HARD; overtook=False(lap None)
+2019,7,Canadian Grand Prix,Ferrari,LEC,VET,HAM,29,BLOCK,blocked,"d1_opp pitted lap 28, emerged P3 vs d2 P1; gap=15.8s; d2=MEDIUM opp=HARD"
+2019,7,Canadian Grand Prix,Ferrari,LEC,VET,HAM,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.55s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2019,7,Canadian Grand Prix,Ferrari,LEC,VET,HAM,15,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.21s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2019,7,Canadian Grand Prix,Ferrari,LEC,VET,HAM,25,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.74s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2019,7,Canadian Grand Prix,Ferrari,LEC,VET,HAM,70,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.70s behind d1_opp; d2=HARD opp=HARD
+2019,8,French Grand Prix,Mercedes,BOT,HAM,VET,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P5 vs d2 P2; gap=15.3s; d2=HARD opp=HARD"
+2019,8,French Grand Prix,Mercedes,BOT,HAM,VET,52,BLOCK,pitted_before_catch,"d1_opp pitted lap 51, emerged P5 vs d2 P2; gap=46.3s; d2=HARD opp=SOFT"
+2019,8,French Grand Prix,Mercedes,BOT,HAM,VET,53,FASTEST_LAP,stayed_out,d1_opp holds FL (92.740s); d2=HARD(age 30); softest=SOFT
+2019,8,French Grand Prix,Mercedes,BOT,HAM,VET,11,TEAM_ORDERS,hold_station,window laps 11-17; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,8,French Grand Prix,Ferrari,LEC,VET,HAM,43,FASTEST_LAP,stayed_out,d1_opp holds FL (93.720s); d2=HARD(age 22); softest=SOFT
+2019,9,Austrian Grand Prix,Mercedes,BOT,HAM,VET,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P8 vs d2 P4; gap=8.2s; d2=HARD opp=HARD"
+2019,9,Austrian Grand Prix,Mercedes,BOT,HAM,VET,51,BLOCK,pitted_before_catch,"d1_opp pitted lap 50, emerged P5 vs d2 P2; gap=23.7s; d2=HARD opp=SOFT"
+2019,9,Austrian Grand Prix,Mercedes,BOT,HAM,VET,61,FASTEST_LAP,stayed_out,d1_opp holds FL (67.775s); d2=HARD(age 40); softest=SOFT
+2019,9,Austrian Grand Prix,Mercedes,BOT,HAM,VET,11,TEAM_ORDERS,let_them_race,window laps 11-21; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=True(lap 21)
+2019,9,Austrian Grand Prix,Mercedes,BOT,HAM,VET,21,TEAM_ORDERS,let_them_race,window laps 21-21; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,9,Austrian Grand Prix,Ferrari,LEC,VET,HAM,31,BLOCK,pitted_before_catch,"d1_opp pitted lap 30, emerged P5 vs d2 P2; gap=17.8s; d2=HARD opp=HARD"
+2019,10,British Grand Prix,Mercedes,BOT,HAM,VER,14,BLOCK,pitted_before_catch,"d1_opp pitted lap 13, emerged P5 vs d2 P1; gap=29.9s; d2=MEDIUM opp=MEDIUM"
+2019,10,British Grand Prix,Mercedes,BOT,HAM,VER,21,BLOCK,pitted_before_catch,"d1_opp pitted lap 20, emerged P6 vs d2 P2; gap=19.8s; d2=MEDIUM opp=HARD"
+2019,10,British Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-16; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,10,British Grand Prix,Mercedes,BOT,HAM,VER,22,TEAM_ORDERS,let_them_race,window laps 22-44; leading=HAM chasing=BOT; d2=MEDIUM own=HARD; overtook=False(lap None)
+2019,10,British Grand Prix,Mercedes,BOT,HAM,VER,45,TEAM_ORDERS,let_them_race,window laps 45-46; leading=HAM chasing=BOT; d2=MEDIUM own=HARD; overtook=False(lap None)
+2019,10,British Grand Prix,Red Bull Racing,GAS,VER,HAM,42,FASTEST_LAP,stayed_out,d1_opp holds FL (88.568s); d2=HARD(age 30); softest=SOFT
+2019,10,British Grand Prix,Red Bull Racing,GAS,VER,HAM,12,TEAM_ORDERS,let_them_race,window laps 12-12; leading=VER chasing=GAS; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,10,British Grand Prix,Red Bull Racing,GAS,VER,HAM,23,TEAM_ORDERS,let_by,window laps 23-27; leading=GAS chasing=VER; d2=HARD own=HARD; overtook=True(lap 27)
+2019,10,British Grand Prix,Red Bull Racing,GAS,VER,HAM,27,TEAM_ORDERS,let_them_race,window laps 27-35; leading=VER chasing=GAS; d2=HARD own=HARD; overtook=False(lap None)
+2019,11,German Grand Prix,Mercedes,BOT,HAM,VER,4,BLOCK,pitted_before_catch,"d1_opp pitted lap 3, emerged P4 vs d2 P3; gap=0.7s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2019,11,German Grand Prix,Mercedes,BOT,HAM,VER,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P4 vs d2 P2; gap=22.1s; d2=INTERMEDIATE opp=MEDIUM"
+2019,11,German Grand Prix,Mercedes,BOT,HAM,VER,55,FASTEST_LAP,stayed_out,d1_opp holds FL (77.912s); d2=SOFT(age 11); softest=SOFT
+2019,11,German Grand Prix,Mercedes,BOT,HAM,VER,42,SC_STAY_OUT,pitted,SC 42-45; d1_opp pitted 46; d2 P2 opp P1 (green lap 41); gap=9.8s; d2=INTERMEDIATE(age 12)
+2019,11,German Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=HAM chasing=BOT; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2019,11,German Grand Prix,Mercedes,BOT,HAM,VER,38,TEAM_ORDERS,let_them_race,window laps 38-46; leading=BOT chasing=HAM; d2=INTERMEDIATE own=INTERMEDIATE; overtook=True(lap 46)
+2019,11,German Grand Prix,Mercedes,BOT,HAM,VER,46,TEAM_ORDERS,let_them_race,window laps 46-46; leading=HAM chasing=BOT; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2019,11,German Grand Prix,Red Bull Racing,GAS,VER,HAM,48,BLOCK,blocked,"d1_opp pitted lap 47, emerged P12 vs d2 P8; gap=-321.3s; d2=SOFT opp=SOFT"
+2019,11,German Grand Prix,Red Bull Racing,GAS,VER,HAM,54,BLOCK,blocked,"d1_opp pitted lap 53, emerged P15 vs d2 P8; gap=-287.5s; d2=SOFT opp=SOFT"
+2019,11,German Grand Prix,Red Bull Racing,GAS,VER,HAM,57,BLOCK,blocked,"d1_opp pitted lap 56, emerged P14 vs d2 P7; gap=-247.6s; d2=SOFT opp=SOFT"
+2019,11,German Grand Prix,Red Bull Racing,GAS,VER,HAM,54,FASTEST_LAP,stayed_out,d1_opp holds FL (77.949s); d2=SOFT(age 11); softest=SOFT
+2019,11,German Grand Prix,Red Bull Racing,GAS,VER,HAM,3,SC_STAY_OUT,pitted,SC 3-4; d1_opp pitted 3; d2 P8 opp P1 (green lap 2); gap=11.1s; d2=WET(age 3)
+2019,12,Hungarian Grand Prix,Mercedes,BOT,HAM,VER,69,FASTEST_LAP,stayed_out,d1_opp holds FL (77.103s); d2=MEDIUM(age 23); softest=SOFT
+2019,12,Hungarian Grand Prix,Red Bull Racing,GAS,VER,HAM,60,FASTEST_LAP,stayed_out,d1_opp holds FL (78.528s); d2=HARD(age 32); softest=SOFT
+2019,13,Belgian Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,hold_station,window laps 11-20; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,13,Belgian Grand Prix,Mercedes,BOT,HAM,VER,33,TEAM_ORDERS,let_them_race,window laps 33-33; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,13,Belgian Grand Prix,Red Bull Racing,ALB,VER,HAM,34,FASTEST_LAP,stayed_out,d1_opp holds FL (106.580s); d2=SOFT(age 11); softest=SOFT
+2019,14,Italian Grand Prix,Mercedes,BOT,HAM,VER,2,BLOCK,pitted_before_catch,"d1_opp pitted lap 1, emerged P20 vs d2 P3; gap=38.9s; d2=SOFT opp=SOFT"
+2019,14,Italian Grand Prix,Mercedes,BOT,HAM,VER,28,BLOCK,pitted_before_catch,"d1_opp pitted lap 27, emerged P13 vs d2 P4; gap=67.8s; d2=MEDIUM opp=MEDIUM"
+2019,14,Italian Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-19; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=True(lap 19)
+2019,14,Italian Grand Prix,Mercedes,BOT,HAM,VER,19,TEAM_ORDERS,let_them_race,window laps 19-19; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,14,Italian Grand Prix,Mercedes,BOT,HAM,VER,37,TEAM_ORDERS,let_by,window laps 37-42; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=True(lap 42)
+2019,14,Italian Grand Prix,Mercedes,BOT,HAM,VER,42,TEAM_ORDERS,hold_station,window laps 42-47; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,14,Italian Grand Prix,Red Bull Racing,ALB,VER,HAM,51,FASTEST_LAP,stayed_out,d1_opp holds FL (81.779s); d2=MEDIUM(age 25); softest=SOFT
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,20,BLOCK,pitted_before_catch,"d1_opp pitted lap 19, emerged P11 vs d2 P2; gap=25.9s; d2=SOFT opp=HARD"
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,5,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P4; d2 is 1.29s behind d1_opp; d2=SOFT opp=SOFT
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,15,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P4; d2 is 1.09s behind d1_opp; d2=SOFT opp=SOFT
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,51,FASTEST_LAP,stayed_out,d1_opp holds FL (105.253s); d2=HARD(age 29); softest=SOFT
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,28,TEAM_ORDERS,let_them_race,window laps 28-32; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,34,TEAM_ORDERS,let_them_race,window laps 34-35; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,39,TEAM_ORDERS,let_them_race,window laps 39-57; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2019,15,Singapore Grand Prix,Mercedes,BOT,HAM,VER,59,TEAM_ORDERS,hold_station,window laps 59-61; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2019,15,Singapore Grand Prix,Red Bull Racing,ALB,VER,HAM,30,EARLY_PIT,stayed_out,d1_own P6 ahead of d1_opp P8; d2 is 2.62s behind d1_opp; d2=HARD opp=HARD
+2019,15,Singapore Grand Prix,Red Bull Racing,ALB,VER,HAM,55,FASTEST_LAP,stayed_out,d1_opp holds FL (105.159s); d2=HARD(age 35); softest=SOFT
+2019,16,Russian Grand Prix,Mercedes,BOT,HAM,LEC,23,BLOCK,pitted_before_catch,"d1_opp pitted lap 22, emerged P4 vs d2 P3; gap=6.1s; d2=MEDIUM opp=MEDIUM"
+2019,16,Russian Grand Prix,Mercedes,BOT,HAM,LEC,31,BLOCK,pitted_before_catch,"d1_opp pitted lap 30, emerged P3 vs d2 P2; gap=-159.7s; d2=SOFT opp=MEDIUM"
+2019,16,Russian Grand Prix,Mercedes,BOT,HAM,LEC,31,TEAM_ORDERS,let_them_race,window laps 31-41; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,16,Russian Grand Prix,Mercedes,BOT,HAM,LEC,51,TEAM_ORDERS,let_them_race,window laps 51-51; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,16,Russian Grand Prix,Ferrari,VET,LEC,HAM,11,TEAM_ORDERS,hold_station,window laps 11-19; leading=VET chasing=LEC; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,17,Japanese Grand Prix,Mercedes,BOT,HAM,LEC,4,BLOCK,pitted_before_catch,"d1_opp pitted lap 3, emerged P20 vs d2 P1; gap=32.8s; d2=SOFT opp=MEDIUM"
+2019,17,Japanese Grand Prix,Mercedes,BOT,HAM,LEC,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P12 vs d2 P1; gap=75.3s; d2=MEDIUM opp=SOFT"
+2019,17,Japanese Grand Prix,Mercedes,BOT,HAM,LEC,47,BLOCK,pitted_before_catch,"d1_opp pitted lap 46, emerged P6 vs d2 P1; gap=93.3s; d2=SOFT opp=SOFT"
+2019,17,Japanese Grand Prix,Ferrari,VET,LEC,HAM,22,BLOCK,blocked,"d1_opp pitted lap 21, emerged P3 vs d2 P2; gap=9.9s; d2=SOFT opp=MEDIUM"
+2019,17,Japanese Grand Prix,Ferrari,VET,LEC,HAM,43,BLOCK,pitted_before_catch,"d1_opp pitted lap 42, emerged P3 vs d2 P2; gap=4.6s; d2=MEDIUM opp=SOFT"
+2019,17,Japanese Grand Prix,Ferrari,VET,LEC,HAM,44,FASTEST_LAP,stayed_out,d1_opp holds FL (91.538s); d2=MEDIUM(age 13); softest=SOFT
+2019,18,Mexican Grand Prix,Mercedes,BOT,HAM,LEC,16,BLOCK,blocked,"d1_opp pitted lap 15, emerged P4 vs d2 P3; gap=9.7s; d2=MEDIUM opp=MEDIUM"
+2019,18,Mexican Grand Prix,Mercedes,BOT,HAM,LEC,44,BLOCK,pitted_before_catch,"d1_opp pitted lap 43, emerged P5 vs d2 P4; gap=10.3s; d2=HARD opp=HARD"
+2019,18,Mexican Grand Prix,Mercedes,BOT,HAM,LEC,61,FASTEST_LAP,stayed_out,d1_opp holds FL (79.232s); d2=HARD(age 25); softest=SOFT
+2019,18,Mexican Grand Prix,Ferrari,VET,LEC,HAM,24,BLOCK,pitted_before_catch,"d1_opp pitted lap 23, emerged P4 vs d2 P1; gap=21.1s; d2=MEDIUM opp=HARD"
+2019,18,Mexican Grand Prix,Ferrari,VET,LEC,HAM,11,TEAM_ORDERS,let_them_race,window laps 11-15; leading=LEC chasing=VET; d2=MEDIUM own=MEDIUM; overtook=True(lap 15)
+2019,18,Mexican Grand Prix,Ferrari,VET,LEC,HAM,15,TEAM_ORDERS,let_them_race,window laps 15-15; leading=VET chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,19,United States Grand Prix,Mercedes,BOT,HAM,LEC,21,BLOCK,pitted_before_catch,"d1_opp pitted lap 20, emerged P6 vs d2 P2; gap=46.3s; d2=HARD opp=HARD"
+2019,19,United States Grand Prix,Mercedes,BOT,HAM,LEC,43,BLOCK,pitted_before_catch,"d1_opp pitted lap 42, emerged P4 vs d2 P2; gap=57.5s; d2=MEDIUM opp=SOFT"
+2019,19,United States Grand Prix,Mercedes,BOT,HAM,LEC,46,FASTEST_LAP,stayed_out,d1_opp holds FL (96.169s); d2=MEDIUM(age 11); softest=SOFT
+2019,19,United States Grand Prix,Mercedes,BOT,HAM,LEC,22,TEAM_ORDERS,let_them_race,window laps 22-24; leading=HAM chasing=BOT; d2=HARD own=MEDIUM; overtook=True(lap 24)
+2019,19,United States Grand Prix,Mercedes,BOT,HAM,LEC,24,TEAM_ORDERS,let_them_race,window laps 24-24; leading=BOT chasing=HAM; d2=HARD own=MEDIUM; overtook=False(lap None)
+2019,19,United States Grand Prix,Mercedes,BOT,HAM,LEC,44,TEAM_ORDERS,let_them_race,window laps 44-52; leading=HAM chasing=BOT; d2=MEDIUM own=HARD; overtook=True(lap 52)
+2019,19,United States Grand Prix,Mercedes,BOT,HAM,LEC,52,TEAM_ORDERS,hold_station,window laps 52-56; leading=BOT chasing=HAM; d2=MEDIUM own=HARD; overtook=False(lap None)
+2019,20,Brazilian Grand Prix,Mercedes,BOT,HAM,LEC,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P6 vs d2 P4; gap=18.3s; d2=HARD opp=HARD"
+2019,20,Brazilian Grand Prix,Mercedes,BOT,HAM,LEC,51,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P4; d2 is 0.40s behind d1_opp; d2=MEDIUM opp=HARD
+2019,20,Brazilian Grand Prix,Mercedes,BOT,HAM,LEC,54,SC_STAY_OUT,stayed_out,SC 54-59; gap=0.3s
+2019,20,Brazilian Grand Prix,Mercedes,BOT,HAM,LEC,26,TEAM_ORDERS,let_them_race,window laps 26-26; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,20,Brazilian Grand Prix,Ferrari,VET,LEC,HAM,21,BLOCK,pitted_before_catch,"d1_opp pitted lap 20, emerged P6 vs d2 P2; gap=13.0s; d2=SOFT opp=SOFT"
+2019,20,Brazilian Grand Prix,Ferrari,VET,LEC,HAM,44,BLOCK,blocked,"d1_opp pitted lap 43, emerged P3 vs d2 P2; gap=10.3s; d2=MEDIUM opp=MEDIUM"
+2019,20,Brazilian Grand Prix,Ferrari,VET,LEC,HAM,61,FASTEST_LAP,stayed_out,d1_opp holds FL (71.082s); d2=SOFT(age 14); softest=SOFT
+2019,20,Brazilian Grand Prix,Ferrari,VET,LEC,HAM,28,TEAM_ORDERS,let_them_race,window laps 28-29; leading=LEC chasing=VET; d2=MEDIUM own=MEDIUM; overtook=True(lap 29)
+2019,20,Brazilian Grand Prix,Ferrari,VET,LEC,HAM,29,TEAM_ORDERS,let_them_race,window laps 29-29; leading=VET chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2019,20,Brazilian Grand Prix,Ferrari,VET,LEC,HAM,60,TEAM_ORDERS,let_them_race,window laps 60-66; leading=VET chasing=LEC; d2=SOFT own=SOFT; overtook=True(lap 66)
+2019,20,Brazilian Grand Prix,Ferrari,VET,LEC,HAM,66,TEAM_ORDERS,let_them_race,window laps 66-66; leading=LEC chasing=VET; d2=SOFT own=SOFT; overtook=False(lap None)
+2019,21,Abu Dhabi Grand Prix,Red Bull Racing,ALB,VER,HAM,45,FASTEST_LAP,stayed_out,d1_opp holds FL (100.008s); d2=HARD(age 32); softest=SOFT
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,22,BLOCK,blocked,"d1_opp pitted lap 21, emerged P6 vs d2 P2; gap=12.3s; d2=SOFT opp=SOFT"
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,47,BLOCK,blocked,"d1_opp pitted lap 46, emerged P7 vs d2 P3; gap=17.6s; d2=HARD opp=HARD"
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,49,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P6; d2 is 3.58s behind d1_opp; d2=HARD opp=HARD
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,67,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P30; d2 is 3.16s behind d1_opp; d2=HARD opp=MEDIUM
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,59,FASTEST_LAP,stayed_out,d1_opp holds FL (67.901s); d2=HARD(age 35); softest=SOFT
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,21,TEAM_ORDERS,let_them_race,window laps 21-21; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=False(lap None)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,28,TEAM_ORDERS,let_them_race,window laps 28-29; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=True(lap 29)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,29,TEAM_ORDERS,let_them_race,window laps 29-31; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,33,TEAM_ORDERS,let_them_race,window laps 33-41; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=True(lap 41)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,41,TEAM_ORDERS,let_them_race,window laps 41-46; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,57,TEAM_ORDERS,let_them_race,window laps 57-58; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,63,TEAM_ORDERS,let_by,window laps 63-65; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=True(lap 65)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,65,TEAM_ORDERS,let_them_race,window laps 65-67; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=True(lap 67)
+2020,1,Austrian Grand Prix,Mercedes,HAM,BOT,LEC,67,TEAM_ORDERS,let_them_race,window laps 67-67; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2020,1,Austrian Grand Prix,Ferrari,VET,LEC,BOT,58,EARLY_PIT,stayed_out,d1_own P4 ahead of d1_opp P9; d2 is 1.71s behind d1_opp; d2=SOFT opp=HARD
+2020,1,Austrian Grand Prix,Ferrari,VET,LEC,BOT,58,FASTEST_LAP,stayed_out,d1_opp holds FL (68.131s); d2=SOFT(age 9); softest=SOFT
+2020,2,Styrian Grand Prix,Mercedes,HAM,BOT,LEC,2,BLOCK,pitted_before_catch,"d1_opp pitted lap 1, emerged P19 vs d2 P1; gap=25.5s; d2=SOFT opp=HARD"
+2020,3,Hungarian Grand Prix,Mercedes,HAM,BOT,NOR,5,BLOCK,pitted_before_catch,"d1_opp pitted lap 4, emerged P18 vs d2 P1; gap=32.7s; d2=MEDIUM opp=MEDIUM"
+2020,3,Hungarian Grand Prix,Mercedes,HAM,BOT,NOR,36,BLOCK,pitted_before_catch,"d1_opp pitted lap 35, emerged P15 vs d2 P1; gap=120.3s; d2=MEDIUM opp=HARD"
+2020,3,Hungarian Grand Prix,McLaren,SAI,NOR,BOT,3,BLOCK,pitted_before_catch,"d1_opp pitted lap 2, emerged P19 vs d2 P7; gap=16.2s; d2=INTERMEDIATE opp=MEDIUM"
+2020,3,Hungarian Grand Prix,McLaren,SAI,NOR,BOT,60,FASTEST_LAP,stayed_out,d1_opp holds FL (77.913s); d2=HARD(age 20); softest=SOFT
+2020,4,British Grand Prix,Mercedes,BOT,HAM,VER,14,BLOCK,blocked,"d1_opp pitted lap 13, emerged P3 vs d2 P2; gap=5.5s; d2=HARD opp=HARD"
+2020,4,British Grand Prix,Mercedes,BOT,HAM,VER,42,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (89.070s); d2=HARD(age 29); softest=SOFT
+2020,4,British Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2020,4,British Grand Prix,Mercedes,BOT,HAM,VER,13,TEAM_ORDERS,let_them_race,window laps 13-13; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2020,4,British Grand Prix,Mercedes,BOT,HAM,VER,15,TEAM_ORDERS,let_them_race,window laps 15-46; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2020,5,70th Anniversary Grand Prix,Mercedes,BOT,HAM,VER,42,FASTEST_LAP,stayed_out,d1_opp holds FL (89.666s); d2=HARD(age 10); softest=SOFT
+2020,5,70th Anniversary Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-13; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2020,5,70th Anniversary Grand Prix,Mercedes,BOT,HAM,VER,16,TEAM_ORDERS,let_them_race,window laps 16-24; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2020,5,70th Anniversary Grand Prix,Mercedes,BOT,HAM,VER,29,TEAM_ORDERS,let_them_race,window laps 29-29; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2020,5,70th Anniversary Grand Prix,Mercedes,BOT,HAM,VER,47,TEAM_ORDERS,let_them_race,window laps 47-50; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=True(lap 50)
+2020,5,70th Anniversary Grand Prix,Mercedes,BOT,HAM,VER,50,TEAM_ORDERS,let_them_race,window laps 50-51; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2020,5,70th Anniversary Grand Prix,Red Bull Racing,ALB,VER,HAM,43,FASTEST_LAP,stayed_out,d1_opp holds FL (88.451s); d2=HARD(age 13); softest=SOFT
+2020,6,Spanish Grand Prix,Mercedes,BOT,HAM,VER,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P3 vs d2 P2; gap=18.1s; d2=SOFT opp=MEDIUM"
+2020,6,Spanish Grand Prix,Mercedes,BOT,HAM,VER,42,BLOCK,pitted_before_catch,"d1_opp pitted lap 41, emerged P3 vs d2 P2; gap=19.1s; d2=MEDIUM opp=MEDIUM"
+2020,6,Spanish Grand Prix,Mercedes,BOT,HAM,VER,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.34s behind d1_opp; d2=SOFT opp=SOFT
+2020,6,Spanish Grand Prix,Mercedes,BOT,HAM,VER,15,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.47s behind d1_opp; d2=SOFT opp=SOFT
+2020,6,Spanish Grand Prix,Mercedes,BOT,HAM,VER,33,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.74s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2020,6,Spanish Grand Prix,Red Bull Racing,ALB,VER,HAM,56,FASTEST_LAP,stayed_out,d1_opp holds FL (80.274s); d2=MEDIUM(age 17); softest=SOFT
+2020,7,Belgian Grand Prix,Mercedes,BOT,HAM,VER,12,BLOCK,pitted_before_catch,"d1_opp pitted lap 11, emerged P3 vs d2 P2; gap=4.3s; d2=HARD opp=SOFT"
+2020,7,Belgian Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2020,7,Belgian Grand Prix,Mercedes,BOT,HAM,VER,13,TEAM_ORDERS,let_them_race,window laps 13-26; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2020,7,Belgian Grand Prix,Mercedes,BOT,HAM,VER,28,TEAM_ORDERS,let_them_race,window laps 28-28; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2020,7,Belgian Grand Prix,Red Bull Racing,ALB,VER,HAM,34,FASTEST_LAP,stayed_out,d1_opp holds FL (107.758s); d2=SOFT(age 26); softest=SOFT
+2020,8,Italian Grand Prix,Mercedes,BOT,HAM,VER,23,BLOCK,pitted_before_catch,"d1_opp pitted lap 22, emerged P13 vs d2 P10; gap=1.5s; d2=MEDIUM opp=MEDIUM"
+2020,8,Italian Grand Prix,Mercedes,BOT,HAM,VER,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P11 vs d2 P8; gap=2.7s; d2=MEDIUM opp=MEDIUM"
+2020,8,Italian Grand Prix,Red Bull Racing,ALB,VER,HAM,29,BLOCK,blocked,"d1_opp pitted lap 28, emerged P17 vs d2 P16; gap=-119.3s; d2=HARD opp=HARD"
+2020,8,Italian Grand Prix,Red Bull Racing,ALB,VER,HAM,43,FASTEST_LAP,stayed_out,d1_opp holds FL (82.746s); d2=HARD(age 17); softest=SOFT
+2020,8,Italian Grand Prix,Red Bull Racing,ALB,VER,HAM,30,TEAM_ORDERS,let_them_race,window laps 30-30; leading=ALB chasing=VER; d2=HARD own=MEDIUM; overtook=False(lap None)
+2020,9,Tuscan Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,hold_station,window laps 11-29; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2020,9,Tuscan Grand Prix,Mercedes,BOT,HAM,VER,48,TEAM_ORDERS,let_them_race,window laps 48-59; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2020,9,Tuscan Grand Prix,Red Bull Racing,ALB,VER,HAM,49,FASTEST_LAP,stayed_out,d1_opp holds FL (80.072s); d2=SOFT(age 9); softest=SOFT
+2020,10,Russian Grand Prix,Mercedes,BOT,HAM,VER,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P4 vs d2 P1; gap=31.2s; d2=MEDIUM opp=HARD"
+2020,10,Russian Grand Prix,Mercedes,BOT,HAM,VER,48,FASTEST_LAP,stayed_out,d1_opp holds FL (97.715s); d2=HARD(age 22); softest=SOFT
+2020,10,Russian Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-16; leading=HAM chasing=BOT; d2=MEDIUM own=SOFT; overtook=True(lap 16)
+2020,10,Russian Grand Prix,Mercedes,BOT,HAM,VER,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=BOT chasing=HAM; d2=MEDIUM own=SOFT; overtook=False(lap None)
+2020,10,Russian Grand Prix,Red Bull Racing,ALB,VER,HAM,43,FASTEST_LAP,stayed_out,d1_opp holds FL (98.229s); d2=MEDIUM(age 16); softest=SOFT
+2020,11,Eifel Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=BOT chasing=HAM; d2=SOFT own=SOFT; overtook=False(lap None)
+2020,12,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,24,BLOCK,pitted_before_catch,"d1_opp pitted lap 23, emerged P6 vs d2 P2; gap=39.7s; d2=MEDIUM opp=MEDIUM"
+2020,12,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-20; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=True(lap 20)
+2020,12,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,20,TEAM_ORDERS,hold_station,window laps 20-26; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2020,12,Portuguese Grand Prix,Red Bull Racing,ALB,VER,HAM,56,FASTEST_LAP,stayed_out,d1_opp holds FL (79.502s); d2=SOFT(age 12); softest=SOFT
+2020,13,Emilia Romagna Grand Prix,Mercedes,BOT,HAM,VER,19,BLOCK,pitted_before_catch,"d1_opp pitted lap 18, emerged P3 vs d2 P2; gap=24.6s; d2=MEDIUM opp=HARD"
+2020,13,Emilia Romagna Grand Prix,Mercedes,BOT,HAM,VER,43,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 1.90s behind d1_opp; d2=HARD opp=HARD
+2020,13,Emilia Romagna Grand Prix,Mercedes,BOT,HAM,VER,20,TEAM_ORDERS,let_them_race,window laps 20-20; leading=HAM chasing=BOT; d2=HARD own=MEDIUM; overtook=False(lap None)
+2020,13,Emilia Romagna Grand Prix,Mercedes,BOT,HAM,VER,32,TEAM_ORDERS,let_them_race,window laps 32-32; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2020,13,Emilia Romagna Grand Prix,Mercedes,BOT,HAM,VER,54,TEAM_ORDERS,let_them_race,window laps 54-62; leading=HAM chasing=BOT; d2=SOFT own=SOFT; overtook=False(lap None)
+2020,13,Emilia Romagna Grand Prix,Red Bull Racing,ALB,VER,HAM,53,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (77.279s); d2=HARD(age 39); softest=SOFT
+2020,14,Turkish Grand Prix,Red Bull Racing,ALB,VER,HAM,9,BLOCK,pitted_before_catch,"d1_opp pitted lap 8, emerged P8 vs d2 P4; gap=21.6s; d2=WET opp=INTERMEDIATE"
+2020,14,Turkish Grand Prix,Red Bull Racing,ALB,VER,HAM,45,TEAM_ORDERS,let_them_race,window laps 45-52; leading=ALB chasing=VER; d2=INTERMEDIATE own=INTERMEDIATE; overtook=True(lap 52)
+2020,14,Turkish Grand Prix,Red Bull Racing,ALB,VER,HAM,52,TEAM_ORDERS,hold_station,window laps 52-58; leading=VER chasing=ALB; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2020,15,Bahrain Grand Prix,Mercedes,BOT,HAM,VER,47,FASTEST_LAP,stayed_out,d1_opp holds FL (92.663s); d2=MEDIUM(age 24); softest=SOFT
+2020,16,Sakhir Grand Prix,Mercedes,RUS,BOT,VER,11,TEAM_ORDERS,let_by,window laps 11-46; leading=RUS chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=True(lap 46)
+2020,16,Sakhir Grand Prix,Mercedes,RUS,BOT,VER,46,TEAM_ORDERS,let_them_race,window laps 46-46; leading=BOT chasing=RUS; d2=HARD own=MEDIUM; overtook=False(lap None)
+2020,16,Sakhir Grand Prix,Mercedes,RUS,BOT,VER,65,TEAM_ORDERS,let_them_race,window laps 65-70; leading=BOT chasing=RUS; d2=MEDIUM own=HARD; overtook=True(lap 70)
+2020,16,Sakhir Grand Prix,Mercedes,RUS,BOT,VER,70,TEAM_ORDERS,let_them_race,window laps 70-71; leading=RUS chasing=BOT; d2=MEDIUM own=HARD; overtook=False(lap None)
+2020,16,Sakhir Grand Prix,Mercedes,RUS,BOT,VER,87,TEAM_ORDERS,let_them_race,window laps 87-87; leading=BOT chasing=RUS; d2=SOFT own=HARD; overtook=False(lap None)
+2020,16,Sakhir Grand Prix,Red Bull Racing,ALB,VER,BOT,77,FASTEST_LAP,stayed_out,d1_opp holds FL (56.563s); d2=SOFT(age 15); softest=SOFT
+2020,17,Abu Dhabi Grand Prix,Mercedes,BOT,HAM,VER,45,FASTEST_LAP,stayed_out,d1_opp holds FL (100.958s); d2=HARD(age 35); softest=SOFT
+2020,17,Abu Dhabi Grand Prix,Mercedes,BOT,HAM,VER,13,TEAM_ORDERS,let_them_race,window laps 13-52; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2021,1,Bahrain Grand Prix,Mercedes,BOT,HAM,VER,46,FASTEST_LAP,stayed_out,d1_opp holds FL (93.228s); d2=HARD(age 16); softest=SOFT
+2021,2,Emilia Romagna Grand Prix,Red Bull Racing,PER,VER,HAM,32,BLOCK,pitted_before_catch,"d1_opp pitted lap 31, emerged P9 vs d2 P4; gap=-269.0s; d2=MEDIUM opp=MEDIUM"
+2021,2,Emilia Romagna Grand Prix,Red Bull Racing,PER,VER,HAM,33,BLOCK,pitted_before_catch,"d1_opp pitted lap 32, emerged P9 vs d2 P4; gap=-387.7s; d2=MEDIUM opp=MEDIUM"
+2021,2,Emilia Romagna Grand Prix,Red Bull Racing,PER,VER,HAM,34,BLOCK,blocked,"d1_opp pitted lap 33, emerged P8 vs d2 P4; gap=-387.7s; d2=SOFT opp=MEDIUM"
+2021,2,Emilia Romagna Grand Prix,Red Bull Racing,PER,VER,HAM,53,FASTEST_LAP,stayed_out,d1_opp holds FL (77.858s); d2=SOFT(age 22); softest=SOFT
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,3,BLOCK,pitted_before_catch,"d1_opp pitted lap 2, emerged P3 vs d2 P1; gap=3.4s; d2=MEDIUM opp=MEDIUM"
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,4,BLOCK,pitted_before_catch,"d1_opp pitted lap 3, emerged P3 vs d2 P1; gap=3.1s; d2=MEDIUM opp=MEDIUM"
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,36,BLOCK,pitted_before_catch,"d1_opp pitted lap 35, emerged P4 vs d2 P2; gap=22.8s; d2=MEDIUM opp=HARD"
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,51,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 1.10s behind d1_opp; d2=HARD opp=HARD
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,62,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (80.695s); d2=HARD(age 27); softest=SOFT
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_by,window laps 11-20; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=True(lap 20)
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,20,TEAM_ORDERS,let_them_race,window laps 20-35; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,3,Portuguese Grand Prix,Mercedes,BOT,HAM,VER,36,TEAM_ORDERS,let_them_race,window laps 36-36; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,3,Portuguese Grand Prix,Red Bull Racing,PER,VER,HAM,38,BLOCK,blocked,"d1_opp pitted lap 37, emerged P2 vs d2 P1; gap=12.6s; d2=MEDIUM opp=HARD"
+2021,4,Spanish Grand Prix,Mercedes,BOT,HAM,VER,62,FASTEST_LAP,stayed_out,d1_opp holds FL (78.149s); d2=SOFT(age 12); softest=SOFT
+2021,4,Spanish Grand Prix,Mercedes,BOT,HAM,VER,30,TEAM_ORDERS,let_them_race,window laps 30-31; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,4,Spanish Grand Prix,Mercedes,BOT,HAM,VER,51,TEAM_ORDERS,let_them_race,window laps 51-52; leading=BOT chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=True(lap 52)
+2021,4,Spanish Grand Prix,Mercedes,BOT,HAM,VER,52,TEAM_ORDERS,let_them_race,window laps 52-52; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,4,Spanish Grand Prix,Mercedes,BOT,HAM,VER,53,TEAM_ORDERS,let_them_race,window laps 53-53; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,4,Spanish Grand Prix,Red Bull Racing,PER,VER,HAM,9,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.61s behind d1_opp; d2=SOFT opp=SOFT
+2021,4,Spanish Grand Prix,Red Bull Racing,PER,VER,HAM,56,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (80.665s); d2=MEDIUM(age 29); softest=SOFT
+2021,4,Spanish Grand Prix,Red Bull Racing,PER,VER,HAM,26,TEAM_ORDERS,let_them_race,window laps 26-26; leading=VER chasing=PER; d2=SOFT own=MEDIUM; overtook=False(lap None)
+2021,5,Monaco Grand Prix,Red Bull Racing,PER,VER,HAM,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P8 vs d2 P5; gap=15.0s; d2=SOFT opp=HARD"
+2021,5,Monaco Grand Prix,Red Bull Racing,PER,VER,HAM,68,BLOCK,pitted_before_catch,"d1_opp pitted lap 67, emerged P7 vs d2 P4; gap=48.7s; d2=HARD opp=SOFT"
+2021,5,Monaco Grand Prix,Red Bull Racing,PER,VER,HAM,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P6; d2 is 3.75s behind d1_opp; d2=SOFT opp=SOFT
+2021,5,Monaco Grand Prix,Red Bull Racing,PER,VER,HAM,25,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P6; d2 is 4.97s behind d1_opp; d2=SOFT opp=SOFT
+2021,5,Monaco Grand Prix,Red Bull Racing,PER,VER,HAM,69,FASTEST_LAP,stayed_out,d1_opp holds FL (72.909s); d2=HARD(age 34); softest=SOFT
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,12,BLOCK,pitted_before_catch,"d1_opp pitted lap 11, emerged P4 vs d2 P1; gap=21.4s; d2=SOFT opp=HARD"
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,48,BLOCK,pitted_before_catch,"d1_opp pitted lap 47, emerged P2 vs d2 P1; gap=5.4s; d2=HARD opp=HARD"
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,49,BLOCK,pitted_before_catch,"d1_opp pitted lap 48, emerged P2 vs d2 P1; gap=5.4s; d2=SOFT opp=SOFT"
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,43,FASTEST_LAP,stayed_out,d1_opp holds FL (104.769s); d2=HARD(age 30); softest=SOFT
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=VER chasing=PER; d2=SOFT own=SOFT; overtook=True(lap 12)
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,12,TEAM_ORDERS,let_them_race,window laps 12-12; leading=PER chasing=VER; d2=SOFT own=SOFT; overtook=False(lap None)
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,15,TEAM_ORDERS,let_them_race,window laps 15-17; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,19,TEAM_ORDERS,let_them_race,window laps 19-26; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,33,TEAM_ORDERS,let_them_race,window laps 33-40; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2021,6,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,HAM,43,TEAM_ORDERS,let_them_race,window laps 43-44; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2021,6,Azerbaijan Grand Prix,Mercedes,BOT,HAM,VER,41,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (104.805s); d2=HARD(age 30); softest=SOFT
+2021,7,French Grand Prix,Red Bull Racing,PER,VER,HAM,20,BLOCK,blocked,"d1_opp pitted lap 19, emerged P3 vs d2 P1; gap=11.1s; d2=MEDIUM opp=HARD"
+2021,7,French Grand Prix,Red Bull Racing,PER,VER,HAM,33,TEAM_ORDERS,let_by,window laps 33-35; leading=PER chasing=VER; d2=HARD own=MEDIUM; overtook=True(lap 35)
+2021,7,French Grand Prix,Red Bull Racing,PER,VER,HAM,35,TEAM_ORDERS,hold_station,window laps 35-40; leading=VER chasing=PER; d2=HARD own=MEDIUM; overtook=False(lap None)
+2021,7,French Grand Prix,Mercedes,BOT,HAM,VER,33,BLOCK,blocked,"d1_opp pitted lap 32, emerged P4 vs d2 P2; gap=14.3s; d2=HARD opp=MEDIUM"
+2021,7,French Grand Prix,Mercedes,BOT,HAM,VER,5,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 1.07s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2021,7,French Grand Prix,Mercedes,BOT,HAM,VER,15,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 2.66s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2021,7,French Grand Prix,Mercedes,BOT,HAM,VER,44,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.10s behind d1_opp; d2=HARD opp=MEDIUM
+2021,7,French Grand Prix,Mercedes,BOT,HAM,VER,43,FASTEST_LAP,stayed_out,d1_opp holds FL (96.404s); d2=HARD(age 26); softest=SOFT
+2021,7,French Grand Prix,Mercedes,BOT,HAM,VER,21,TEAM_ORDERS,let_them_race,window laps 21-42; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2021,8,Styrian Grand Prix,Red Bull Racing,PER,VER,HAM,5,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 4.88s behind d1_opp; d2=SOFT opp=MEDIUM
+2021,8,Styrian Grand Prix,Red Bull Racing,PER,VER,HAM,71,FASTEST_LAP,stayed_out,d1_opp holds FL (67.058s); d2=MEDIUM(age 17); softest=SOFT
+2021,8,Styrian Grand Prix,Mercedes,BOT,HAM,VER,68,FASTEST_LAP,stayed_out,d1_opp holds FL (68.017s); d2=HARD(age 41); softest=SOFT
+2021,9,Austrian Grand Prix,Red Bull Racing,PER,VER,HAM,66,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P4; d2 is 4.45s behind d1_opp; d2=HARD opp=HARD
+2021,9,Austrian Grand Prix,Mercedes,BOT,HAM,VER,61,FASTEST_LAP,stayed_out,d1_opp holds FL (67.835s); d2=HARD(age 31); softest=SOFT
+2021,9,Austrian Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,hold_station,window laps 11-19; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,9,Austrian Grand Prix,Mercedes,BOT,HAM,VER,38,TEAM_ORDERS,let_them_race,window laps 38-52; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=True(lap 52)
+2021,9,Austrian Grand Prix,Mercedes,BOT,HAM,VER,52,TEAM_ORDERS,let_them_race,window laps 52-52; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2021,10,British Grand Prix,Red Bull Racing,PER,VER,HAM,43,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (90.160s); d2=MEDIUM(age 5); softest=SOFT
+2021,10,British Grand Prix,Mercedes,BOT,HAM,VER,32,TEAM_ORDERS,let_them_race,window laps 32-33; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2021,10,British Grand Prix,Mercedes,BOT,HAM,VER,35,TEAM_ORDERS,let_by,window laps 35-40; leading=BOT chasing=HAM; d2=HARD own=HARD; overtook=True(lap 40)
+2021,10,British Grand Prix,Mercedes,BOT,HAM,VER,40,TEAM_ORDERS,let_them_race,window laps 40-44; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2021,13,Dutch Grand Prix,Mercedes,BOT,HAM,VER,22,BLOCK,blocked,"d1_opp pitted lap 21, emerged P2 vs d2 P1; gap=9.7s; d2=SOFT opp=MEDIUM"
+2021,13,Dutch Grand Prix,Mercedes,BOT,HAM,VER,21,TEAM_ORDERS,let_them_race,window laps 21-21; leading=BOT chasing=HAM; d2=SOFT own=MEDIUM; overtook=False(lap None)
+2021,13,Dutch Grand Prix,Mercedes,BOT,HAM,VER,30,TEAM_ORDERS,let_them_race,window laps 30-31; leading=BOT chasing=HAM; d2=SOFT own=MEDIUM; overtook=True(lap 31)
+2021,13,Dutch Grand Prix,Mercedes,BOT,HAM,VER,31,TEAM_ORDERS,let_them_race,window laps 31-31; leading=HAM chasing=BOT; d2=SOFT own=MEDIUM; overtook=False(lap None)
+2021,13,Dutch Grand Prix,Mercedes,BOT,HAM,VER,41,TEAM_ORDERS,let_them_race,window laps 41-41; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,62,FASTEST_LAP,stayed_out,d1_opp holds FL (73.124s); d2=SOFT(age 15); softest=SOFT
+2021,14,Italian Grand Prix,Mercedes,BOT,HAM,VER,24,BLOCK,pitted_before_catch,"d1_opp pitted lap 23, emerged P9 vs d2 P7; gap=7.2s; d2=HARD opp=HARD"
+2021,15,Russian Grand Prix,Red Bull Racing,PER,VER,HAM,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P9 vs d2 P2; gap=22.8s; d2=HARD opp=HARD"
+2021,15,Russian Grand Prix,Red Bull Racing,PER,VER,HAM,43,FASTEST_LAP,stayed_out,d1_opp holds FL (97.575s); d2=MEDIUM(age 7); softest=SOFT
+2021,15,Russian Grand Prix,Mercedes,BOT,HAM,VER,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P12 vs d2 P7; gap=8.5s; d2=HARD opp=MEDIUM"
+2021,15,Russian Grand Prix,Mercedes,BOT,HAM,VER,10,EARLY_PIT,stayed_out,d1_own P6 ahead of d1_opp P12; d2 is 2.52s behind d1_opp; d2=HARD opp=HARD
+2021,16,Turkish Grand Prix,Mercedes,BOT,HAM,VER,37,BLOCK,pitted_before_catch,"d1_opp pitted lap 36, emerged P3 vs d2 P1; gap=23.3s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2021,16,Turkish Grand Prix,Red Bull Racing,PER,VER,HAM,51,BLOCK,pitted_before_catch,"d1_opp pitted lap 50, emerged P5 vs d2 P3; gap=4.4s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2021,16,Turkish Grand Prix,Red Bull Racing,PER,VER,HAM,48,FASTEST_LAP,stayed_out,d1_opp holds FL (93.019s); d2=INTERMEDIATE(age 11); softest=MEDIUM
+2021,17,United States Grand Prix,Red Bull Racing,PER,VER,HAM,46,FASTEST_LAP,stayed_out,d1_opp holds FL (98.485s); d2=HARD(age 16); softest=SOFT
+2021,18,Mexico City Grand Prix,Red Bull Racing,PER,VER,HAM,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P4 vs d2 P2; gap=20.9s; d2=MEDIUM opp=HARD"
+2021,18,Mexico City Grand Prix,Red Bull Racing,PER,VER,HAM,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.39s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2021,18,Mexico City Grand Prix,Red Bull Racing,PER,VER,HAM,15,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.98s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2021,18,Mexico City Grand Prix,Red Bull Racing,PER,VER,HAM,25,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.41s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2021,18,Mexico City Grand Prix,Red Bull Racing,PER,VER,HAM,53,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.58s behind d1_opp; d2=HARD opp=HARD
+2021,18,Mexico City Grand Prix,Red Bull Racing,PER,VER,HAM,63,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.14s behind d1_opp; d2=HARD opp=HARD
+2021,18,Mexico City Grand Prix,Mercedes,BOT,HAM,VER,61,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (78.999s); d2=MEDIUM(age 21); softest=SOFT
+2021,19,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,8,BLOCK,pitted_before_catch,"d1_opp pitted lap 7, emerged P3 vs d2 P2; gap=0.9s; d2=MEDIUM opp=MEDIUM"
+2021,19,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,9,BLOCK,blocked,"d1_opp pitted lap 8, emerged P3 vs d2 P2; gap=0.2s; d2=MEDIUM opp=MEDIUM"
+2021,19,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P6 vs d2 P2; gap=14.6s; d2=MEDIUM opp=HARD"
+2021,19,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,19,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.54s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2021,19,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,61,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (71.982s); d2=HARD(age 19); softest=SOFT
+2021,19,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,11,TEAM_ORDERS,let_them_race,window laps 11-18; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,19,São Paulo Grand Prix,Mercedes,BOT,HAM,VER,28,BLOCK,pitted_before_catch,"d1_opp pitted lap 27, emerged P3 vs d2 P1; gap=9.5s; d2=MEDIUM opp=HARD"
+2021,19,São Paulo Grand Prix,Mercedes,BOT,HAM,VER,41,BLOCK,pitted_before_catch,"d1_opp pitted lap 40, emerged P4 vs d2 P2; gap=10.3s; d2=HARD opp=HARD"
+2021,19,São Paulo Grand Prix,Mercedes,BOT,HAM,VER,40,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 2.13s behind d1_opp; d2=HARD opp=HARD
+2021,19,São Paulo Grand Prix,Mercedes,BOT,HAM,VER,70,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.55s behind d1_opp; d2=HARD opp=HARD
+2021,19,São Paulo Grand Prix,Mercedes,BOT,HAM,VER,7,SC_STAY_OUT,pitted,SC 7-9; d1_opp pitted 7; d2 P4 opp P1 (green lap 6); gap=6.2s; d2=MEDIUM(age 7)
+2021,19,São Paulo Grand Prix,Mercedes,BOT,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-18; leading=HAM chasing=BOT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2021,20,Qatar Grand Prix,Mercedes,BOT,HAM,VER,47,FASTEST_LAP,stayed_out,d1_opp holds FL (85.030s); d2=HARD(age 14); softest=SOFT
+2021,21,Saudi Arabian Grand Prix,Red Bull Racing,PER,VER,HAM,10,SC_STAY_OUT,pitted,SC 10-13; d1_opp pitted 10; d2 P5 opp P1 (green lap 9); gap=11.0s; d2=MEDIUM(age 17)
+2021,21,Saudi Arabian Grand Prix,Mercedes,BOT,HAM,VER,12,TEAM_ORDERS,let_them_race,window laps 12-12; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2021,21,Saudi Arabian Grand Prix,Mercedes,BOT,HAM,VER,13,TEAM_ORDERS,let_them_race,window laps 13-14; leading=HAM chasing=BOT; d2=HARD own=HARD; overtook=False(lap None)
+2021,22,Abu Dhabi Grand Prix,Mercedes,BOT,HAM,VER,48,FASTEST_LAP,stayed_out,d1_opp holds FL (86.103s); d2=HARD(age 19); softest=SOFT
+2021,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,HAM,15,BLOCK,blocked,"d1_opp pitted lap 14, emerged P2 vs d2 P1; gap=10.6s; d2=SOFT opp=HARD"
+2021,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,HAM,11,TEAM_ORDERS,hold_station,window laps 11-13; leading=VER chasing=PER; d2=SOFT own=SOFT; overtook=False(lap None)
+2021,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,HAM,21,TEAM_ORDERS,let_them_race,window laps 21-21; leading=VER chasing=PER; d2=SOFT own=HARD; overtook=False(lap None)
+2022,1,Bahrain Grand Prix,Ferrari,SAI,LEC,HAM,12,BLOCK,pitted_before_catch,"d1_opp pitted lap 11, emerged P12 vs d2 P3; gap=30.8s; d2=SOFT opp=HARD"
+2022,1,Bahrain Grand Prix,Ferrari,SAI,LEC,HAM,28,BLOCK,pitted_before_catch,"d1_opp pitted lap 27, emerged P8 vs d2 P3; gap=42.2s; d2=SOFT opp=MEDIUM"
+2022,1,Bahrain Grand Prix,Ferrari,SAI,LEC,HAM,45,BLOCK,pitted_before_catch,"d1_opp pitted lap 44, emerged P6 vs d2 P3; gap=29.5s; d2=SOFT opp=SOFT"
+2022,1,Bahrain Grand Prix,Ferrari,SAI,LEC,HAM,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,1,Bahrain Grand Prix,Ferrari,SAI,LEC,HAM,54,TEAM_ORDERS,let_them_race,window laps 54-54; leading=LEC chasing=SAI; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,1,Bahrain Grand Prix,Mercedes,RUS,HAM,LEC,48,FASTEST_LAP,stayed_out,d1_opp holds FL (96.399s); d2=SOFT(age 5); softest=SOFT
+2022,1,Bahrain Grand Prix,Mercedes,RUS,HAM,LEC,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,1,Bahrain Grand Prix,Mercedes,RUS,HAM,LEC,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=HAM chasing=RUS; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,1,Bahrain Grand Prix,Mercedes,RUS,HAM,LEC,48,TEAM_ORDERS,let_them_race,window laps 48-48; leading=HAM chasing=RUS; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,1,Bahrain Grand Prix,Mercedes,RUS,HAM,LEC,50,TEAM_ORDERS,let_them_race,window laps 50-57; leading=HAM chasing=RUS; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,2,Saudi Arabian Grand Prix,Ferrari,SAI,LEC,HAM,41,BLOCK,pitted_before_catch,"d1_opp pitted lap 40, emerged P12 vs d2 P3; gap=235.0s; d2=HARD opp=MEDIUM"
+2022,2,Saudi Arabian Grand Prix,Ferrari,SAI,LEC,HAM,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,2,Saudi Arabian Grand Prix,Mercedes,RUS,HAM,LEC,40,FASTEST_LAP,stayed_out,d1_opp holds FL (92.481s); d2=HARD(age 24); softest=MEDIUM
+2022,2,Saudi Arabian Grand Prix,Mercedes,RUS,HAM,LEC,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started HARD"
+2022,2,Saudi Arabian Grand Prix,Mercedes,RUS,HAM,LEC,23,TEAM_ORDERS,let_them_race,window laps 23-23; leading=RUS chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2022,3,Australian Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2022,3,Australian Grand Prix,Red Bull Racing,PER,VER,LEC,48,FASTEST_LAP,stayed_out,d1_opp holds FL (81.291s); d2=HARD(age 28); softest=SOFT
+2022,3,Australian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,4,Emilia Romagna Grand Prix,Mercedes,HAM,RUS,LEC,53,FASTEST_LAP,stayed_out,d1_opp holds FL (78.849s); d2=MEDIUM(age 35); softest=SOFT
+2022,5,Miami Grand Prix,Ferrari,SAI,LEC,VER,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P2 vs d2 P1; gap=1.1s; d2=MEDIUM opp=HARD"
+2022,5,Miami Grand Prix,Ferrari,SAI,LEC,VER,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.56s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2022,5,Miami Grand Prix,Ferrari,SAI,LEC,VER,53,FASTEST_LAP,stayed_out,d1_opp holds FL (91.456s); d2=HARD(age 26); softest=SOFT
+2022,5,Miami Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,5,Miami Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,let_them_race,window laps 11-20; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,5,Miami Grand Prix,Ferrari,SAI,LEC,VER,43,TEAM_ORDERS,let_them_race,window laps 43-50; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=False(lap None)
+2022,5,Miami Grand Prix,Red Bull Racing,PER,VER,LEC,25,BLOCK,blocked,"d1_opp pitted lap 24, emerged P4 vs d2 P3; gap=8.3s; d2=MEDIUM opp=HARD"
+2022,5,Miami Grand Prix,Red Bull Racing,PER,VER,LEC,9,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.35s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2022,5,Miami Grand Prix,Red Bull Racing,PER,VER,LEC,47,FASTEST_LAP,stayed_out,d1_opp holds FL (92.096s); d2=MEDIUM(age 6); softest=SOFT
+2022,5,Miami Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,6,Spanish Grand Prix,Ferrari,SAI,LEC,VER,56,FASTEST_LAP,stayed_out,d1_opp holds FL (85.456s); d2=SOFT(age 14); softest=SOFT
+2022,6,Spanish Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,6,Spanish Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,6,Spanish Grand Prix,Red Bull Racing,PER,VER,LEC,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=VER chasing=PER; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,6,Spanish Grand Prix,Red Bull Racing,PER,VER,LEC,24,TEAM_ORDERS,let_them_race,window laps 24-28; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=True(lap 28)
+2022,6,Spanish Grand Prix,Red Bull Racing,PER,VER,LEC,28,TEAM_ORDERS,let_them_race,window laps 28-28; leading=PER chasing=VER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,6,Spanish Grand Prix,Red Bull Racing,PER,VER,LEC,38,TEAM_ORDERS,let_them_race,window laps 38-38; leading=VER chasing=PER; d2=MEDIUM own=SOFT; overtook=False(lap None)
+2022,6,Spanish Grand Prix,Red Bull Racing,PER,VER,LEC,47,TEAM_ORDERS,let_by,window laps 47-49; leading=PER chasing=VER; d2=MEDIUM own=MEDIUM; overtook=True(lap 49)
+2022,6,Spanish Grand Prix,Red Bull Racing,PER,VER,LEC,49,TEAM_ORDERS,hold_station,window laps 49-52; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,7,Monaco Grand Prix,Red Bull Racing,PER,VER,LEC,19,BLOCK,pitted_before_catch,"d1_opp pitted lap 18, emerged P3 vs d2 P2; gap=4.1s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2022,7,Monaco Grand Prix,Red Bull Racing,PER,VER,LEC,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P4 vs d2 P1; gap=9.8s; d2=INTERMEDIATE opp=HARD"
+2022,7,Monaco Grand Prix,Red Bull Racing,PER,VER,LEC,31,BLOCK,pitted_before_catch,"d1_opp pitted lap 30, emerged P4 vs d2 P1; gap=5.4s; d2=MEDIUM opp=HARD"
+2022,7,Monaco Grand Prix,Red Bull Racing,PER,VER,LEC,11,TEAM_ORDERS,hold_station,window laps 11-15; leading=PER chasing=VER; d2=WET own=WET; overtook=False(lap None)
+2022,7,Monaco Grand Prix,Ferrari,SAI,LEC,VER,19,BLOCK,blocked,"d1_opp pitted lap 18, emerged P4 vs d2 P1; gap=17.9s; d2=WET opp=INTERMEDIATE"
+2022,7,Monaco Grand Prix,Ferrari,SAI,LEC,VER,23,BLOCK,pitted_before_catch,"d1_opp pitted lap 22, emerged P3 vs d2 P2; gap=2.5s; d2=HARD opp=HARD"
+2022,7,Monaco Grand Prix,Ferrari,SAI,LEC,VER,31,BLOCK,pitted_before_catch,"d1_opp pitted lap 30, emerged P3 vs d2 P2; gap=1.0s; d2=HARD opp=MEDIUM"
+2022,7,Monaco Grand Prix,Ferrari,SAI,LEC,VER,54,FASTEST_LAP,stayed_out,d1_opp holds FL (76.052s); d2=HARD(age 33); softest=SOFT
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,LEC,10,BLOCK,pitted_before_catch,"d1_opp pitted lap 9, emerged P3 vs d2 P1; gap=14.9s; d2=MEDIUM opp=HARD"
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,LEC,21,BLOCK,pitted_before_catch,"d1_opp pitted lap 20, emerged P17 vs d2 P2; gap=-98.7s; d2=HARD opp=HARD"
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,LEC,11,TEAM_ORDERS,let_them_race,window laps 11-15; leading=PER chasing=VER; d2=MEDIUM own=MEDIUM; overtook=True(lap 15)
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,LEC,15,TEAM_ORDERS,let_them_race,window laps 15-15; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,LEC,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,8,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,LEC,20,TEAM_ORDERS,let_them_race,window laps 20-20; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2022,8,Azerbaijan Grand Prix,Ferrari,SAI,LEC,VER,5,EARLY_PIT,stayed_out,d1_own P2 ahead of d1_opp P3; d2 is 3.58s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2022,8,Azerbaijan Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,9,Canadian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2022,9,Canadian Grand Prix,Ferrari,SAI,LEC,VER,10,BLOCK,blocked,"d1_opp pitted lap 9, emerged P3 vs d2 P1; gap=6.4s; d2=MEDIUM opp=HARD"
+2022,9,Canadian Grand Prix,Ferrari,SAI,LEC,VER,44,BLOCK,blocked,"d1_opp pitted lap 43, emerged P2 vs d2 P1; gap=10.8s; d2=HARD opp=HARD"
+2022,9,Canadian Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started HARD"
+2022,10,British Grand Prix,Red Bull Racing,PER,VER,LEC,44,FASTEST_LAP,stayed_out,d1_opp holds FL (91.347s); d2=SOFT(age 5); softest=SOFT
+2022,10,British Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started SOFT"
+2022,10,British Grand Prix,Red Bull Racing,PER,VER,LEC,23,TEAM_ORDERS,let_them_race,window laps 23-23; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,2,BLOCK,blocked,"d1_opp pitted lap 1, emerged P2 vs d2 P1; gap=-2.0s; d2=MEDIUM opp=MEDIUM"
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,13,BLOCK,pitted_before_catch,"d1_opp pitted lap 12, emerged P6 vs d2 P1; gap=19.7s; d2=MEDIUM opp=MEDIUM"
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,24,BLOCK,pitted_before_catch,"d1_opp pitted lap 23, emerged P8 vs d2 P3; gap=41.8s; d2=HARD opp=HARD"
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,40,BLOCK,pitted_before_catch,"d1_opp pitted lap 39, emerged P10 vs d2 P2; gap=237.0s; d2=SOFT opp=SOFT"
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,let_them_race,window laps 11-20; leading=SAI chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,27,TEAM_ORDERS,let_by,window laps 27-31; leading=SAI chasing=LEC; d2=HARD own=HARD; overtook=True(lap 31)
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,31,TEAM_ORDERS,let_them_race,window laps 31-38; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=False(lap None)
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,40,TEAM_ORDERS,let_them_race,window laps 40-43; leading=LEC chasing=SAI; d2=SOFT own=HARD; overtook=True(lap 43)
+2022,10,British Grand Prix,Ferrari,SAI,LEC,VER,43,TEAM_ORDERS,let_them_race,window laps 43-44; leading=SAI chasing=LEC; d2=SOFT own=HARD; overtook=False(lap None)
+2022,11,Austrian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,11,Austrian Grand Prix,Ferrari,SAI,LEC,VER,14,BLOCK,pitted_before_catch,"d1_opp pitted lap 13, emerged P7 vs d2 P2; gap=18.7s; d2=MEDIUM opp=HARD"
+2022,11,Austrian Grand Prix,Ferrari,SAI,LEC,VER,37,BLOCK,pitted_before_catch,"d1_opp pitted lap 36, emerged P3 vs d2 P2; gap=19.5s; d2=HARD opp=HARD"
+2022,11,Austrian Grand Prix,Ferrari,SAI,LEC,VER,12,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.39s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2022,11,Austrian Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,11,Austrian Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,11,Austrian Grand Prix,Ferrari,SAI,LEC,VER,13,TEAM_ORDERS,let_them_race,window laps 13-20; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,11,Austrian Grand Prix,Ferrari,SAI,LEC,VER,42,TEAM_ORDERS,let_them_race,window laps 42-42; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=False(lap None)
+2022,12,French Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,12,French Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2022,13,Hungarian Grand Prix,Red Bull Racing,PER,VER,LEC,55,BLOCK,pitted_before_catch,"d1_opp pitted lap 54, emerged P6 vs d2 P5; gap=7.2s; d2=MEDIUM opp=SOFT"
+2022,13,Hungarian Grand Prix,Red Bull Racing,PER,VER,LEC,60,FASTEST_LAP,stayed_out,d1_opp holds FL (81.622s); d2=MEDIUM(age 18); softest=SOFT
+2022,13,Hungarian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,13,Hungarian Grand Prix,Red Bull Racing,PER,VER,LEC,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=VER chasing=PER; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,13,Hungarian Grand Prix,Red Bull Racing,PER,VER,LEC,13,TEAM_ORDERS,let_them_race,window laps 13-16; leading=VER chasing=PER; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,13,Hungarian Grand Prix,Red Bull Racing,PER,VER,LEC,40,TEAM_ORDERS,let_them_race,window laps 40-41; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,13,Hungarian Grand Prix,Ferrari,SAI,LEC,VER,17,BLOCK,pitted_before_catch,"d1_opp pitted lap 16, emerged P8 vs d2 P2; gap=26.0s; d2=MEDIUM opp=MEDIUM"
+2022,13,Hungarian Grand Prix,Ferrari,SAI,LEC,VER,39,BLOCK,pitted_before_catch,"d1_opp pitted lap 38, emerged P6 vs d2 P2; gap=17.9s; d2=MEDIUM opp=MEDIUM"
+2022,13,Hungarian Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,13,Hungarian Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,let_them_race,window laps 11-17; leading=SAI chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=True(lap 17)
+2022,13,Hungarian Grand Prix,Ferrari,SAI,LEC,VER,17,TEAM_ORDERS,let_them_race,window laps 17-17; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,13,Hungarian Grand Prix,Ferrari,SAI,LEC,VER,23,TEAM_ORDERS,hold_station,window laps 23-30; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,13,Hungarian Grand Prix,Ferrari,SAI,LEC,VER,54,TEAM_ORDERS,let_them_race,window laps 54-54; leading=SAI chasing=LEC; d2=SOFT own=HARD; overtook=False(lap None)
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,4,BLOCK,pitted_before_catch,"d1_opp pitted lap 3, emerged P17 vs d2 P2; gap=16.0s; d2=MEDIUM opp=MEDIUM"
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P7 vs d2 P2; gap=52.1s; d2=MEDIUM opp=MEDIUM"
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,43,BLOCK,pitted_before_catch,"d1_opp pitted lap 42, emerged P6 vs d2 P2; gap=63.9s; d2=HARD opp=SOFT"
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started SOFT"
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=PER chasing=VER; d2=MEDIUM own=SOFT; overtook=True(lap 12)
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,12,TEAM_ORDERS,let_them_race,window laps 12-13; leading=VER chasing=PER; d2=MEDIUM own=SOFT; overtook=False(lap None)
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,14,TEAM_ORDERS,let_them_race,window laps 14-14; leading=VER chasing=PER; d2=MEDIUM own=SOFT; overtook=False(lap None)
+2022,14,Belgian Grand Prix,Red Bull Racing,PER,VER,LEC,17,TEAM_ORDERS,let_them_race,window laps 17-17; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,14,Belgian Grand Prix,Ferrari,SAI,LEC,VER,16,BLOCK,blocked,"d1_opp pitted lap 15, emerged P2 vs d2 P1; gap=17.9s; d2=MEDIUM opp=MEDIUM"
+2022,14,Belgian Grand Prix,Ferrari,SAI,LEC,VER,34,FASTEST_LAP,stayed_out,d1_opp holds FL (109.354s); d2=HARD(age 9); softest=SOFT
+2022,14,Belgian Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,15,Dutch Grand Prix,Red Bull Racing,PER,VER,LEC,5,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 4.95s behind d1_opp; d2=SOFT opp=SOFT
+2022,15,Dutch Grand Prix,Red Bull Racing,PER,VER,LEC,55,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P4; d2 is 4.77s behind d1_opp; d2=HARD opp=HARD
+2022,15,Dutch Grand Prix,Red Bull Racing,PER,VER,LEC,67,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P3; d2 is 3.88s behind d1_opp; d2=MEDIUM opp=SOFT
+2022,15,Dutch Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,15,Dutch Grand Prix,Red Bull Racing,PER,VER,LEC,56,SC_STAY_OUT,pitted,SC 56-60; d1_opp pitted 56; d2 P5 opp P4 (green lap 55); gap=4.7s; d2=HARD(age 16)
+2022,15,Dutch Grand Prix,Ferrari,SAI,LEC,VER,62,FASTEST_LAP,stayed_out,d1_opp holds FL (73.652s); d2=SOFT(age 8); softest=SOFT
+2022,15,Dutch Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,15,Dutch Grand Prix,Ferrari,SAI,LEC,VER,61,TEAM_ORDERS,let_them_race,window laps 61-65; leading=LEC chasing=SAI; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,16,Italian Grand Prix,Red Bull Racing,PER,VER,LEC,53,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 3.65s behind d1_opp; d2=SOFT opp=SOFT
+2022,16,Italian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started SOFT"
+2022,16,Italian Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started SOFT"
+2022,16,Italian Grand Prix,Ferrari,SAI,LEC,VER,14,TEAM_ORDERS,let_them_race,window laps 14-15; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,17,Singapore Grand Prix,Red Bull Racing,PER,VER,LEC,35,BLOCK,pitted_before_catch,"d1_opp pitted lap 34, emerged P3 vs d2 P1; gap=32.8s; d2=INTERMEDIATE opp=MEDIUM"
+2022,17,Singapore Grand Prix,Red Bull Racing,PER,VER,LEC,49,FASTEST_LAP,stayed_out,d1_opp holds FL (109.177s); d2=MEDIUM(age 14); softest=SOFT
+2022,17,Singapore Grand Prix,Ferrari,SAI,LEC,VER,36,BLOCK,pitted_before_catch,"d1_opp pitted lap 35, emerged P6 vs d2 P4; gap=41.7s; d2=MEDIUM opp=MEDIUM"
+2022,17,Singapore Grand Prix,Ferrari,SAI,LEC,VER,41,BLOCK,pitted_before_catch,"d1_opp pitted lap 40, emerged P12 vs d2 P3; gap=228.4s; d2=MEDIUM opp=SOFT"
+2022,17,Singapore Grand Prix,Ferrari,SAI,LEC,VER,52,FASTEST_LAP,stayed_out,d1_opp holds FL (109.142s); d2=MEDIUM(age 17); softest=SOFT
+2022,17,Singapore Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,let_them_race,window laps 11-14; leading=LEC chasing=SAI; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2022,17,Singapore Grand Prix,Ferrari,SAI,LEC,VER,39,TEAM_ORDERS,let_them_race,window laps 39-41; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,18,Japanese Grand Prix,Red Bull Racing,PER,VER,LEC,20,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.05s behind d1_opp; d2=INTERMEDIATE opp=INTERMEDIATE
+2022,19,United States Grand Prix,Red Bull Racing,PER,VER,LEC,19,BLOCK,blocked,"d1_opp pitted lap 18, emerged P4 vs d2 P3; gap=-15.6s; d2=HARD opp=HARD"
+2022,19,United States Grand Prix,Red Bull Racing,PER,VER,LEC,36,BLOCK,pitted_before_catch,"d1_opp pitted lap 35, emerged P5 vs d2 P1; gap=0.3s; d2=HARD opp=MEDIUM"
+2022,19,United States Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,19,United States Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,20,Mexico City Grand Prix,Red Bull Racing,PER,VER,LEC,29,BLOCK,pitted_before_catch,"d1_opp pitted lap 28, emerged P11 vs d2 P4; gap=26.1s; d2=MEDIUM opp=MEDIUM"
+2022,20,Mexico City Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,20,Mexico City Grand Prix,Ferrari,SAI,LEC,VER,61,FASTEST_LAP,stayed_out,d1_opp holds FL (82.046s); d2=MEDIUM(age 32); softest=SOFT
+2022,20,Mexico City Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,20,Mexico City Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,hold_station,window laps 11-19; leading=SAI chasing=LEC; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,20,Mexico City Grand Prix,Ferrari,SAI,LEC,VER,31,TEAM_ORDERS,let_them_race,window laps 31-32; leading=SAI chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,20,Mexico City Grand Prix,Ferrari,SAI,LEC,VER,34,TEAM_ORDERS,let_them_race,window laps 34-34; leading=SAI chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,20,Mexico City Grand Prix,Ferrari,SAI,LEC,VER,42,TEAM_ORDERS,hold_station,window laps 42-49; leading=SAI chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,20,Mexico City Grand Prix,Ferrari,SAI,LEC,VER,52,TEAM_ORDERS,hold_station,window laps 52-58; leading=SAI chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,21,São Paulo Grand Prix,Red Bull Racing,PER,VER,LEC,8,BLOCK,pitted_before_catch,"d1_opp pitted lap 7, emerged P18 vs d2 P2; gap=39.9s; d2=SOFT opp=MEDIUM"
+2022,21,São Paulo Grand Prix,Red Bull Racing,PER,VER,LEC,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P17 vs d2 P2; gap=61.6s; d2=SOFT opp=SOFT"
+2022,21,São Paulo Grand Prix,Red Bull Racing,PER,VER,LEC,45,BLOCK,pitted_before_catch,"d1_opp pitted lap 44, emerged P14 vs d2 P3; gap=59.0s; d2=MEDIUM opp=SOFT"
+2022,21,São Paulo Grand Prix,Red Bull Racing,PER,VER,LEC,63,FASTEST_LAP,stayed_out,d1_opp holds FL (74.253s); d2=MEDIUM(age 16); softest=SOFT
+2022,21,São Paulo Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2022,21,São Paulo Grand Prix,Red Bull Racing,PER,VER,LEC,65,TEAM_ORDERS,let_them_race,window laps 65-67; leading=PER chasing=VER; d2=MEDIUM own=SOFT; overtook=True(lap 67)
+2022,21,São Paulo Grand Prix,Red Bull Racing,PER,VER,LEC,67,TEAM_ORDERS,hold_station,window laps 67-71; leading=VER chasing=PER; d2=MEDIUM own=SOFT; overtook=False(lap None)
+2022,21,São Paulo Grand Prix,Ferrari,SAI,LEC,VER,8,BLOCK,pitted_before_catch,"d1_opp pitted lap 7, emerged P17 vs d2 P4; gap=31.1s; d2=MEDIUM opp=MEDIUM"
+2022,21,São Paulo Grand Prix,Ferrari,SAI,LEC,VER,24,BLOCK,pitted_before_catch,"d1_opp pitted lap 23, emerged P17 vs d2 P5; gap=44.0s; d2=SOFT opp=SOFT"
+2022,21,São Paulo Grand Prix,Ferrari,SAI,LEC,VER,49,BLOCK,pitted_before_catch,"d1_opp pitted lap 48, emerged P11 vs d2 P2; gap=53.8s; d2=MEDIUM opp=SOFT"
+2022,21,São Paulo Grand Prix,Ferrari,SAI,LEC,VER,61,FASTEST_LAP,stayed_out,d1_opp holds FL (74.709s); d2=SOFT(age 14); softest=SOFT
+2022,21,São Paulo Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,21,São Paulo Grand Prix,Ferrari,SAI,LEC,VER,60,TEAM_ORDERS,let_them_race,window laps 60-62; leading=SAI chasing=LEC; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,21,São Paulo Grand Prix,Ferrari,SAI,LEC,VER,64,TEAM_ORDERS,let_them_race,window laps 64-71; leading=SAI chasing=LEC; d2=SOFT own=SOFT; overtook=False(lap None)
+2022,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,LEC,22,BLOCK,blocked,"d1_opp pitted lap 21, emerged P3 vs d2 P2; gap=6.2s; d2=HARD opp=HARD"
+2022,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,LEC,53,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.70s behind d1_opp; d2=HARD opp=HARD
+2022,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,LEC,11,TEAM_ORDERS,hold_station,window laps 11-13; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,LEC,22,TEAM_ORDERS,let_them_race,window laps 22-32; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2022,22,Abu Dhabi Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2022,22,Abu Dhabi Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,hold_station,window laps 11-14; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,22,Abu Dhabi Grand Prix,Ferrari,SAI,LEC,VER,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,22,Abu Dhabi Grand Prix,Ferrari,SAI,LEC,VER,17,TEAM_ORDERS,let_them_race,window laps 17-17; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2022,22,Abu Dhabi Grand Prix,Ferrari,SAI,LEC,VER,23,TEAM_ORDERS,hold_station,window laps 23-31; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=False(lap None)
+2023,1,Bahrain Grand Prix,Red Bull Racing,PER,VER,ALO,15,BLOCK,pitted_before_catch,"d1_opp pitted lap 14, emerged P8 vs d2 P1; gap=40.1s; d2=SOFT opp=HARD"
+2023,1,Bahrain Grand Prix,Red Bull Racing,PER,VER,ALO,35,BLOCK,pitted_before_catch,"d1_opp pitted lap 34, emerged P6 vs d2 P2; gap=22.6s; d2=HARD opp=HARD"
+2023,1,Bahrain Grand Prix,Red Bull Racing,PER,VER,ALO,47,FASTEST_LAP,stayed_out,d1_opp holds FL (96.156s); d2=HARD(age 13); softest=SOFT
+2023,1,Bahrain Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2023,1,Bahrain Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2023,1,Bahrain Grand Prix,Aston Martin,STR,ALO,VER,11,TEAM_ORDERS,let_them_race,window laps 11-11; leading=ALO chasing=STR; d2=SOFT own=SOFT; overtook=False(lap None)
+2023,1,Bahrain Grand Prix,Aston Martin,STR,ALO,VER,13,TEAM_ORDERS,let_them_race,window laps 13-14; leading=ALO chasing=STR; d2=SOFT own=SOFT; overtook=True(lap 14)
+2023,1,Bahrain Grand Prix,Aston Martin,STR,ALO,VER,14,TEAM_ORDERS,let_them_race,window laps 14-14; leading=STR chasing=ALO; d2=SOFT own=SOFT; overtook=False(lap None)
+2023,2,Saudi Arabian Grand Prix,Red Bull Racing,PER,VER,ALO,19,BLOCK,pitted_before_catch,"d1_opp pitted lap 18, emerged P2 vs d2 P1; gap=8.2s; d2=HARD opp=HARD"
+2023,2,Saudi Arabian Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,2,Saudi Arabian Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,3,Australian Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2023,3,Australian Grand Prix,Aston Martin,STR,ALO,VER,49,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (80.342s); d2=HARD(age 41); softest=SOFT
+2023,3,Australian Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,3,Australian Grand Prix,Aston Martin,STR,ALO,VER,8,SC_STAY_OUT,pitted,SC 8-8; d1_opp pitted 8; d2 P4 opp P2 (green lap 7); gap=4.7s; d2=MEDIUM(age 9)
+2023,4,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,ALO,12,BLOCK,pitted_before_catch,"d1_opp pitted lap 11, emerged P5 vs d2 P1; gap=15.0s; d2=HARD opp=HARD"
+2023,4,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,ALO,43,FASTEST_LAP,stayed_out,d1_opp holds FL (104.673s); d2=HARD(age 32); softest=SOFT
+2023,4,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,4,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,ALO,14,TEAM_ORDERS,let_them_race,window laps 14-51; leading=PER chasing=VER; d2=HARD own=HARD; overtook=False(lap None)
+2023,4,Azerbaijan Grand Prix,Aston Martin,STR,ALO,VER,11,BLOCK,pitted_before_catch,"d1_opp pitted lap 10, emerged P7 vs d2 P6; gap=-7.5s; d2=MEDIUM opp=HARD"
+2023,4,Azerbaijan Grand Prix,Aston Martin,STR,ALO,VER,51,FASTEST_LAP,stayed_out,d1_opp holds FL (104.232s); d2=HARD(age 43); softest=SOFT
+2023,4,Azerbaijan Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,5,Miami Grand Prix,Red Bull Racing,PER,VER,ALO,25,BLOCK,pitted_before_catch,"d1_opp pitted lap 24, emerged P5 vs d2 P2; gap=7.9s; d2=HARD opp=HARD"
+2023,5,Miami Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started HARD"
+2023,5,Miami Grand Prix,Red Bull Racing,PER,VER,ALO,15,TEAM_ORDERS,let_them_race,window laps 15-19; leading=PER chasing=VER; d2=MEDIUM own=HARD; overtook=False(lap None)
+2023,5,Miami Grand Prix,Red Bull Racing,PER,VER,ALO,47,TEAM_ORDERS,let_them_race,window laps 47-48; leading=PER chasing=VER; d2=HARD own=MEDIUM; overtook=True(lap 48)
+2023,5,Miami Grand Prix,Red Bull Racing,PER,VER,ALO,48,TEAM_ORDERS,hold_station,window laps 48-56; leading=VER chasing=PER; d2=HARD own=MEDIUM; overtook=False(lap None)
+2023,5,Miami Grand Prix,Aston Martin,STR,ALO,VER,48,FASTEST_LAP,stayed_out,d1_opp holds FL (90.637s); d2=MEDIUM(age 7); softest=SOFT
+2023,5,Miami Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2023,6,Monaco Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,6,Monaco Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started HARD, d1_own started HARD"
+2023,7,Spanish Grand Prix,Red Bull Racing,PER,VER,ALO,20,BLOCK,pitted_before_catch,"d1_opp pitted lap 19, emerged P10 vs d2 P4; gap=20.9s; d2=MEDIUM opp=SOFT"
+2023,7,Spanish Grand Prix,Red Bull Racing,PER,VER,ALO,45,BLOCK,pitted_before_catch,"d1_opp pitted lap 44, emerged P10 vs d2 P4; gap=37.4s; d2=HARD opp=HARD"
+2023,7,Spanish Grand Prix,Red Bull Racing,PER,VER,ALO,10,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P7; d2 is 0.73s behind d1_opp; d2=MEDIUM opp=SOFT
+2023,7,Spanish Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,7,Spanish Grand Prix,Aston Martin,STR,ALO,VER,56,FASTEST_LAP,stayed_out,d1_opp holds FL (77.183s); d2=HARD(age 22); softest=SOFT
+2023,7,Spanish Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2023,7,Spanish Grand Prix,Aston Martin,STR,ALO,VER,51,TEAM_ORDERS,hold_station,window laps 51-66; leading=STR chasing=ALO; d2=HARD own=HARD; overtook=False(lap None)
+2023,8,Canadian Grand Prix,Red Bull Racing,PER,VER,ALO,15,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P3; d2 is 2.99s behind d1_opp; d2=HARD opp=HARD
+2023,8,Canadian Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2023,8,Canadian Grand Prix,Red Bull Racing,PER,VER,ALO,8,SC_STAY_OUT,stayed_out,SC 8-8; d1_opp pitted 12; d2 P12 opp P3 (green lap 7); gap=10.7s; d2=HARD(age 8)
+2023,8,Canadian Grand Prix,Aston Martin,STR,ALO,VER,60,FASTEST_LAP,stayed_out,d1_opp holds FL (75.694s); d2=HARD(age 33); softest=SOFT
+2023,8,Canadian Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,9,Austrian Grand Prix,Red Bull Racing,PER,VER,ALO,16,BLOCK,pitted_before_catch,"d1_opp pitted lap 15, emerged P7 vs d2 P3; gap=8.4s; d2=MEDIUM opp=MEDIUM"
+2023,9,Austrian Grand Prix,Red Bull Racing,PER,VER,ALO,45,BLOCK,pitted_before_catch,"d1_opp pitted lap 44, emerged P6 vs d2 P4; gap=26.4s; d2=MEDIUM opp=MEDIUM"
+2023,9,Austrian Grand Prix,Red Bull Racing,PER,VER,ALO,7,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P6; d2 is 4.00s behind d1_opp; d2=MEDIUM opp=HARD
+2023,9,Austrian Grand Prix,Red Bull Racing,PER,VER,ALO,37,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P6; d2 is 4.94s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2023,9,Austrian Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,9,Austrian Grand Prix,Red Bull Racing,PER,VER,ALO,15,SC_STAY_OUT,stayed_out,SC 15-15; d1_opp pitted 15; d2 P9 opp P6 (green lap 14); gap=4.9s; d2=MEDIUM(age 15)
+2023,9,Austrian Grand Prix,Aston Martin,STR,ALO,VER,61,FASTEST_LAP,stayed_out,d1_opp holds FL (68.150s); d2=MEDIUM(age 7); softest=SOFT
+2023,9,Austrian Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started HARD"
+2023,9,Austrian Grand Prix,Aston Martin,STR,ALO,VER,11,TEAM_ORDERS,hold_station,window laps 11-14; leading=ALO chasing=STR; d2=MEDIUM own=HARD; overtook=False(lap None)
+2023,10,British Grand Prix,Red Bull Racing,PER,VER,ALO,10,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P8; d2 is 4.25s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2023,10,British Grand Prix,Red Bull Racing,PER,VER,ALO,20,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P7; d2 is 2.81s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2023,10,British Grand Prix,Red Bull Racing,PER,VER,ALO,35,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P6; d2 is 2.55s behind d1_opp; d2=SOFT opp=SOFT
+2023,10,British Grand Prix,Red Bull Racing,PER,VER,ALO,45,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P6; d2 is 0.47s behind d1_opp; d2=SOFT opp=SOFT
+2023,10,British Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,10,British Grand Prix,Aston Martin,STR,ALO,VER,42,FASTEST_LAP,stayed_out,d1_opp holds FL (90.275s); d2=SOFT(age 14); softest=SOFT
+2023,10,British Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,11,Hungarian Grand Prix,Red Bull Racing,PER,VER,ALO,21,BLOCK,pitted_before_catch,"d1_opp pitted lap 20, emerged P11 vs d2 P2; gap=27.7s; d2=HARD opp=HARD"
+2023,11,Hungarian Grand Prix,Red Bull Racing,PER,VER,ALO,44,BLOCK,pitted_before_catch,"d1_opp pitted lap 43, emerged P9 vs d2 P5; gap=29.2s; d2=MEDIUM opp=HARD"
+2023,11,Hungarian Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2023,11,Hungarian Grand Prix,Aston Martin,STR,ALO,VER,60,FASTEST_LAP,stayed_out,d1_opp holds FL (80.504s); d2=HARD(age 30); softest=SOFT
+2023,11,Hungarian Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,split,"d2 started SOFT, d1_own started MEDIUM"
+2023,11,Hungarian Grand Prix,Aston Martin,STR,ALO,VER,22,TEAM_ORDERS,let_by,window laps 22-29; leading=STR chasing=ALO; d2=HARD own=HARD; overtook=True(lap 29)
+2023,11,Hungarian Grand Prix,Aston Martin,STR,ALO,VER,29,TEAM_ORDERS,hold_station,window laps 29-32; leading=ALO chasing=STR; d2=HARD own=HARD; overtook=False(lap None)
+2023,11,Hungarian Grand Prix,Aston Martin,STR,ALO,VER,45,TEAM_ORDERS,hold_station,window laps 45-49; leading=ALO chasing=STR; d2=HARD own=HARD; overtook=False(lap None)
+2023,12,Belgian Grand Prix,Red Bull Racing,PER,VER,ALO,11,BLOCK,pitted_before_catch,"d1_opp pitted lap 10, emerged P9 vs d2 P1; gap=37.4s; d2=SOFT opp=MEDIUM"
+2023,12,Belgian Grand Prix,Red Bull Racing,PER,VER,ALO,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P5 vs d2 P2; gap=28.8s; d2=SOFT opp=SOFT"
+2023,12,Belgian Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2023,12,Belgian Grand Prix,Red Bull Racing,PER,VER,ALO,11,TEAM_ORDERS,let_them_race,window laps 11-13; leading=PER chasing=VER; d2=SOFT own=SOFT; overtook=True(lap 13)
+2023,12,Belgian Grand Prix,Red Bull Racing,PER,VER,ALO,13,TEAM_ORDERS,let_them_race,window laps 13-14; leading=VER chasing=PER; d2=SOFT own=SOFT; overtook=False(lap None)
+2023,12,Belgian Grand Prix,Red Bull Racing,PER,VER,ALO,16,TEAM_ORDERS,let_them_race,window laps 16-17; leading=PER chasing=VER; d2=MEDIUM own=MEDIUM; overtook=True(lap 17)
+2023,12,Belgian Grand Prix,Red Bull Racing,PER,VER,ALO,17,TEAM_ORDERS,hold_station,window laps 17-21; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2023,12,Belgian Grand Prix,Aston Martin,STR,ALO,VER,34,FASTEST_LAP,stayed_out,d1_opp holds FL (108.922s); d2=SOFT(age 14); softest=SOFT
+2023,12,Belgian Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,12,Belgian Grand Prix,Aston Martin,STR,ALO,VER,15,TEAM_ORDERS,let_them_race,window laps 15-16; leading=STR chasing=ALO; d2=MEDIUM own=MEDIUM; overtook=True(lap 16)
+2023,12,Belgian Grand Prix,Aston Martin,STR,ALO,VER,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=ALO chasing=STR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2023,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,4,BLOCK,pitted_before_catch,"d1_opp pitted lap 3, emerged P19 vs d2 P1; gap=54.2s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2023,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,10,BLOCK,pitted_before_catch,"d1_opp pitted lap 9, emerged P18 vs d2 P1; gap=73.4s; d2=INTERMEDIATE opp=SOFT"
+2023,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,46,BLOCK,pitted_before_catch,"d1_opp pitted lap 45, emerged P14 vs d2 P4; gap=27.5s; d2=SOFT opp=SOFT"
+2023,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,61,BLOCK,pitted_before_catch,"d1_opp pitted lap 60, emerged P8 vs d2 P3; gap=20.4s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2023,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,65,BLOCK,pitted_before_catch,"d1_opp pitted lap 64, emerged P6 vs d2 P3; gap=7.6s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2023,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2023,13,Dutch Grand Prix,Red Bull Racing,PER,VER,HAM,14,TEAM_ORDERS,let_them_race,window laps 14-32; leading=VER chasing=PER; d2=SOFT own=SOFT; overtook=False(lap None)
+2023,13,Dutch Grand Prix,Mercedes,RUS,HAM,VER,3,BLOCK,blocked,"d1_opp pitted lap 2, emerged P5 vs d2 P3; gap=2.9s; d2=SOFT opp=INTERMEDIATE"
+2023,13,Dutch Grand Prix,Mercedes,RUS,HAM,VER,62,FASTEST_LAP,stayed_out,d1_opp holds FL (73.889s); d2=INTERMEDIATE(age 14); softest=SOFT
+2023,13,Dutch Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,split,"d2 started SOFT, d1_own started MEDIUM"
+2023,13,Dutch Grand Prix,Mercedes,RUS,HAM,VER,57,TEAM_ORDERS,let_them_race,window laps 57-58; leading=HAM chasing=RUS; d2=HARD own=SOFT; overtook=False(lap None)
+2023,14,Italian Grand Prix,Red Bull Racing,PER,VER,ALO,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P12 vs d2 P7; gap=18.9s; d2=HARD opp=HARD"
+2023,14,Italian Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,14,Italian Grand Prix,Aston Martin,STR,ALO,VER,41,FASTEST_LAP,stayed_out,d1_opp holds FL (85.240s); d2=HARD(age 25); softest=MEDIUM
+2023,14,Italian Grand Prix,Aston Martin,STR,ALO,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,15,Singapore Grand Prix,Red Bull Racing,PER,VER,ALO,21,BLOCK,blocked,"d1_opp pitted lap 20, emerged P8 vs d2 P4; gap=-9.4s; d2=HARD opp=HARD"
+2023,15,Singapore Grand Prix,Red Bull Racing,PER,VER,ALO,45,BLOCK,pitted_before_catch,"d1_opp pitted lap 44, emerged P15 vs d2 P13; gap=2.2s; d2=MEDIUM opp=SOFT"
+2023,15,Singapore Grand Prix,Red Bull Racing,PER,VER,ALO,52,FASTEST_LAP,stayed_out,d1_opp holds FL (96.456s); d2=MEDIUM(age 13); softest=SOFT
+2023,15,Singapore Grand Prix,Red Bull Racing,PER,VER,ALO,1,STRATEGY_SPLIT,same,"d2 started HARD, d1_own started HARD"
+2023,15,Singapore Grand Prix,Red Bull Racing,PER,VER,ALO,28,TEAM_ORDERS,let_them_race,window laps 28-34; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2023,16,Japanese Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,17,BLOCK,blocked,"d1_opp pitted lap 16, emerged P5 vs d2 P4; gap=-6.9s; d2=MEDIUM opp=MEDIUM"
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,43,FASTEST_LAP,stayed_out,d1_opp holds FL (94.183s); d2=HARD(age 19); softest=SOFT
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,12,TEAM_ORDERS,let_them_race,window laps 12-16; leading=HAM chasing=RUS; d2=MEDIUM own=MEDIUM; overtook=True(lap 16)
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=RUS chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,34,TEAM_ORDERS,let_them_race,window laps 34-34; leading=HAM chasing=RUS; d2=HARD own=HARD; overtook=False(lap None)
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,45,TEAM_ORDERS,let_by,window laps 45-49; leading=RUS chasing=HAM; d2=HARD own=HARD; overtook=True(lap 49)
+2023,16,Japanese Grand Prix,Mercedes,RUS,HAM,VER,49,TEAM_ORDERS,let_them_race,window laps 49-49; leading=HAM chasing=RUS; d2=HARD own=HARD; overtook=False(lap None)
+2023,17,Qatar Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2023,17,Qatar Grand Prix,Mercedes,RUS,HAM,VER,47,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (85.475s); d2=HARD(age 15); softest=SOFT
+2023,17,Qatar Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started SOFT"
+2023,18,United States Grand Prix,Red Bull Racing,PER,VER,HAM,46,FASTEST_LAP,stayed_out,d1_opp holds FL (99.582s); d2=HARD(age 9); softest=SOFT
+2023,18,United States Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,18,United States Grand Prix,Mercedes,RUS,HAM,VER,17,BLOCK,pitted_before_catch,"d1_opp pitted lap 16, emerged P9 vs d2 P5; gap=10.5s; d2=MEDIUM opp=MEDIUM"
+2023,18,United States Grand Prix,Mercedes,RUS,HAM,VER,5,EARLY_PIT,stayed_out,d1_own P3 ahead of d1_opp P4; d2 is 4.29s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2023,18,United States Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,19,Mexico City Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,19,Mexico City Grand Prix,Mercedes,RUS,HAM,VER,20,BLOCK,blocked,"d1_opp pitted lap 19, emerged P7 vs d2 P6; gap=2.2s; d2=MEDIUM opp=HARD"
+2023,19,Mexico City Grand Prix,Mercedes,RUS,HAM,VER,22,EARLY_PIT,stayed_out,d1_own P3 ahead of d1_opp P6; d2 is 1.93s behind d1_opp; d2=MEDIUM opp=HARD
+2023,19,Mexico City Grand Prix,Mercedes,RUS,HAM,VER,61,FASTEST_LAP,stayed_out,d1_opp holds FL (81.644s); d2=MEDIUM(age 32); softest=SOFT
+2023,19,Mexico City Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,20,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,19,BLOCK,pitted_before_catch,"d1_opp pitted lap 18, emerged P11 vs d2 P4; gap=21.9s; d2=SOFT opp=MEDIUM"
+2023,20,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,47,BLOCK,pitted_before_catch,"d1_opp pitted lap 46, emerged P9 vs d2 P7; gap=15.4s; d2=SOFT opp=SOFT"
+2023,20,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,7,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P4; d2 is 0.53s behind d1_opp; d2=SOFT opp=SOFT
+2023,20,São Paulo Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2023,20,São Paulo Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2023,20,São Paulo Grand Prix,Mercedes,RUS,HAM,VER,11,TEAM_ORDERS,let_them_race,window laps 11-13; leading=HAM chasing=RUS; d2=SOFT own=SOFT; overtook=False(lap None)
+2023,20,São Paulo Grand Prix,Mercedes,RUS,HAM,VER,23,TEAM_ORDERS,let_them_race,window laps 23-23; leading=HAM chasing=RUS; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2023,20,São Paulo Grand Prix,Mercedes,RUS,HAM,VER,26,TEAM_ORDERS,let_them_race,window laps 26-33; leading=HAM chasing=RUS; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2023,20,São Paulo Grand Prix,Mercedes,RUS,HAM,VER,37,TEAM_ORDERS,hold_station,window laps 37-42; leading=HAM chasing=RUS; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2023,21,Las Vegas Grand Prix,Red Bull Racing,PER,VER,HAM,18,BLOCK,pitted_before_catch,"d1_opp pitted lap 17, emerged P18 vs d2 P2; gap=-124.8s; d2=HARD opp=MEDIUM"
+2023,21,Las Vegas Grand Prix,Red Bull Racing,PER,VER,HAM,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P17 vs d2 P2; gap=39.6s; d2=HARD opp=HARD"
+2023,21,Las Vegas Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,21,Las Vegas Grand Prix,Red Bull Racing,PER,VER,HAM,35,TEAM_ORDERS,let_them_race,window laps 35-36; leading=PER chasing=VER; d2=HARD own=HARD; overtook=True(lap 36)
+2023,21,Las Vegas Grand Prix,Red Bull Racing,PER,VER,HAM,36,TEAM_ORDERS,let_them_race,window laps 36-36; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2023,21,Las Vegas Grand Prix,Red Bull Racing,PER,VER,HAM,43,TEAM_ORDERS,let_them_race,window laps 43-45; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2023,21,Las Vegas Grand Prix,Mercedes,RUS,HAM,VER,17,BLOCK,blocked,"d1_opp pitted lap 16, emerged P10 vs d2 P9; gap=3.0s; d2=HARD opp=HARD"
+2023,21,Las Vegas Grand Prix,Mercedes,RUS,HAM,VER,40,FASTEST_LAP,stayed_out,d1_opp holds FL (95.938s); d2=HARD(age 14); softest=SOFT
+2023,21,Las Vegas Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started HARD"
+2023,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,HAM,16,BLOCK,pitted_before_catch,"d1_opp pitted lap 15, emerged P15 vs d2 P4; gap=23.9s; d2=MEDIUM opp=HARD"
+2023,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,HAM,36,BLOCK,pitted_before_catch,"d1_opp pitted lap 35, emerged P12 vs d2 P2; gap=31.6s; d2=HARD opp=HARD"
+2023,22,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,HAM,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2023,22,Abu Dhabi Grand Prix,Mercedes,RUS,HAM,VER,48,FASTEST_LAP,stayed_out,d1_opp holds FL (86.993s); d2=HARD(age 14); softest=SOFT
+2023,22,Abu Dhabi Grand Prix,Mercedes,RUS,HAM,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,1,Bahrain Grand Prix,Red Bull Racing,PER,VER,SAI,15,BLOCK,pitted_before_catch,"d1_opp pitted lap 14, emerged P7 vs d2 P3; gap=3.1s; d2=HARD opp=HARD"
+2024,1,Bahrain Grand Prix,Red Bull Racing,PER,VER,SAI,36,BLOCK,pitted_before_catch,"d1_opp pitted lap 35, emerged P3 vs d2 P2; gap=22.1s; d2=HARD opp=HARD"
+2024,1,Bahrain Grand Prix,Red Bull Racing,PER,VER,SAI,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2024,1,Bahrain Grand Prix,Ferrari,LEC,SAI,VER,47,FASTEST_LAP,stayed_out,d1_opp holds FL (92.608s); d2=HARD(age 13); softest=SOFT
+2024,1,Bahrain Grand Prix,Ferrari,LEC,SAI,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2024,1,Bahrain Grand Prix,Ferrari,LEC,SAI,VER,16,TEAM_ORDERS,let_them_race,window laps 16-17; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=True(lap 17)
+2024,1,Bahrain Grand Prix,Ferrari,LEC,SAI,VER,17,TEAM_ORDERS,let_them_race,window laps 17-17; leading=SAI chasing=LEC; d2=HARD own=HARD; overtook=False(lap None)
+2024,2,Saudi Arabian Grand Prix,Red Bull Racing,PER,VER,LEC,8,BLOCK,pitted_before_catch,"d1_opp pitted lap 7, emerged P5 vs d2 P4; gap=1.7s; d2=HARD opp=HARD"
+2024,2,Saudi Arabian Grand Prix,Red Bull Racing,PER,VER,LEC,49,FASTEST_LAP,stayed_out,d1_opp holds FL (91.931s); d2=HARD(age 42); softest=SOFT
+2024,2,Saudi Arabian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,2,Saudi Arabian Grand Prix,Ferrari,BEA,LEC,VER,40,FASTEST_LAP,stayed_out,d1_opp holds FL (91.995s); d2=HARD(age 33); softest=SOFT
+2024,2,Saudi Arabian Grand Prix,Ferrari,BEA,LEC,VER,1,STRATEGY_SPLIT,split,"d2 started SOFT, d1_own started MEDIUM"
+2024,3,Australian Grand Prix,Red Bull Racing,PER,VER,LEC,10,BLOCK,blocked,"d1_opp pitted lap 9, emerged P7 vs d2 P3; gap=13.4s; d2=MEDIUM opp=HARD"
+2024,3,Australian Grand Prix,Red Bull Racing,PER,VER,LEC,48,FASTEST_LAP,stayed_out,d1_opp holds FL (79.999s); d2=HARD(age 13); softest=SOFT
+2024,3,Australian Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,3,Australian Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,3,Australian Grand Prix,Ferrari,SAI,LEC,VER,18,TEAM_ORDERS,hold_station,window laps 18-26; leading=SAI chasing=LEC; d2=HARD own=HARD; overtook=False(lap None)
+2024,3,Australian Grand Prix,Ferrari,SAI,LEC,VER,57,TEAM_ORDERS,let_them_race,window laps 57-58; leading=SAI chasing=LEC; d2=HARD own=HARD; overtook=False(lap None)
+2024,4,Japanese Grand Prix,Red Bull Racing,PER,VER,LEC,2,BLOCK,pitted_before_catch,"d1_opp pitted lap 1, emerged P8 vs d2 P2; gap=21.8s; d2=MEDIUM opp=MEDIUM"
+2024,4,Japanese Grand Prix,Red Bull Racing,PER,VER,LEC,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P6 vs d2 P2; gap=42.1s; d2=MEDIUM opp=HARD"
+2024,4,Japanese Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,4,Japanese Grand Prix,Red Bull Racing,PER,VER,LEC,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=VER chasing=PER; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,4,Japanese Grand Prix,Ferrari,SAI,LEC,VER,35,BLOCK,blocked,"d1_opp pitted lap 34, emerged P2 vs d2 P1; gap=-0.5s; d2=MEDIUM opp=HARD"
+2024,4,Japanese Grand Prix,Ferrari,SAI,LEC,VER,50,FASTEST_LAP,stayed_out,d1_opp holds FL (93.706s); d2=HARD(age 14); softest=SOFT
+2024,4,Japanese Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,4,Japanese Grand Prix,Ferrari,SAI,LEC,VER,44,TEAM_ORDERS,let_them_race,window laps 44-46; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=True(lap 46)
+2024,4,Japanese Grand Prix,Ferrari,SAI,LEC,VER,46,TEAM_ORDERS,hold_station,window laps 46-49; leading=SAI chasing=LEC; d2=HARD own=HARD; overtook=False(lap None)
+2024,5,Chinese Grand Prix,Red Bull Racing,PER,VER,LEC,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P5 vs d2 P3; gap=-131.7s; d2=HARD opp=HARD"
+2024,5,Chinese Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,5,Chinese Grand Prix,Ferrari,SAI,LEC,VER,14,EARLY_PIT,early_pit,d1_own P2 ahead of d1_opp P3; d2 is 3.28s behind d1_opp; d2=MEDIUM opp=HARD
+2024,5,Chinese Grand Prix,Ferrari,SAI,LEC,VER,46,FASTEST_LAP,stayed_out,d1_opp holds FL (98.406s); d2=HARD(age 29); softest=SOFT
+2024,5,Chinese Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,6,Miami Grand Prix,Red Bull Racing,PER,VER,LEC,5,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P3; d2 is 1.82s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2024,6,Miami Grand Prix,Red Bull Racing,PER,VER,LEC,48,FASTEST_LAP,stayed_out,d1_opp holds FL (91.227s); d2=MEDIUM(age 25); softest=SOFT
+2024,6,Miami Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,6,Miami Grand Prix,Ferrari,SAI,LEC,VER,24,BLOCK,pitted_before_catch,"d1_opp pitted lap 23, emerged P4 vs d2 P2; gap=13.1s; d2=MEDIUM opp=HARD"
+2024,6,Miami Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,6,Miami Grand Prix,Ferrari,SAI,LEC,VER,23,SC_STAY_OUT,pitted,SC 23-23; d1_opp pitted 23; d2 P3 opp P1 (green lap 22); gap=6.0s; d2=MEDIUM(age 23)
+2024,6,Miami Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,let_them_race,window laps 11-19; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=True(lap 19)
+2024,6,Miami Grand Prix,Ferrari,SAI,LEC,VER,19,TEAM_ORDERS,let_them_race,window laps 19-19; leading=SAI chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,6,Miami Grand Prix,Ferrari,SAI,LEC,VER,39,TEAM_ORDERS,let_them_race,window laps 39-41; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=False(lap None)
+2024,6,Miami Grand Prix,Ferrari,SAI,LEC,VER,44,TEAM_ORDERS,hold_station,window laps 44-57; leading=LEC chasing=SAI; d2=HARD own=HARD; overtook=False(lap None)
+2024,7,Emilia Romagna Grand Prix,Red Bull Racing,PER,VER,LEC,26,BLOCK,blocked,"d1_opp pitted lap 25, emerged P6 vs d2 P5; gap=0.1s; d2=HARD opp=HARD"
+2024,7,Emilia Romagna Grand Prix,Red Bull Racing,PER,VER,LEC,27,EARLY_PIT,early_pit,d1_own P2 ahead of d1_opp P5; d2 is 3.71s behind d1_opp; d2=HARD opp=HARD
+2024,7,Emilia Romagna Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2024,7,Emilia Romagna Grand Prix,Ferrari,SAI,LEC,VER,25,BLOCK,pitted_before_catch,"d1_opp pitted lap 24, emerged P4 vs d2 P1; gap=14.1s; d2=MEDIUM opp=HARD"
+2024,7,Emilia Romagna Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,7,Emilia Romagna Grand Prix,Ferrari,SAI,LEC,VER,11,TEAM_ORDERS,let_them_race,window laps 11-20; leading=LEC chasing=SAI; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,8,Monaco Grand Prix,Red Bull Racing,PER,VER,LEC,1,STRATEGY_SPLIT,same,"d2 started HARD, d1_own started HARD"
+2024,8,Monaco Grand Prix,Ferrari,SAI,LEC,VER,2,BLOCK,pitted_before_catch,"d1_opp pitted lap 1, emerged P6 vs d2 P3; gap=0.0s; d2=HARD opp=MEDIUM"
+2024,8,Monaco Grand Prix,Ferrari,SAI,LEC,VER,53,BLOCK,pitted_before_catch,"d1_opp pitted lap 52, emerged P6 vs d2 P3; gap=34.8s; d2=HARD opp=HARD"
+2024,8,Monaco Grand Prix,Ferrari,SAI,LEC,VER,68,FASTEST_LAP,stayed_out,d1_opp holds FL (74.569s); d2=HARD(age 67); softest=SOFT
+2024,8,Monaco Grand Prix,Ferrari,SAI,LEC,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,9,Canadian Grand Prix,Red Bull Racing,PER,VER,LEC,29,BLOCK,pitted_before_catch,"d1_opp pitted lap 28, emerged P19 vs d2 P16; gap=11.2s; d2=INTERMEDIATE opp=HARD"
+2024,9,Canadian Grand Prix,Red Bull Racing,PER,VER,LEC,32,BLOCK,pitted_before_catch,"d1_opp pitted lap 31, emerged P19 vs d2 P16; gap=68.4s; d2=INTERMEDIATE opp=INTERMEDIATE"
+2024,9,Canadian Grand Prix,Ferrari,SAI,LEC,VER,21,TEAM_ORDERS,hold_station,window laps 21-24; leading=LEC chasing=SAI; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2024,10,Spanish Grand Prix,Red Bull Racing,PER,VER,NOR,56,FASTEST_LAP,stayed_out,d1_opp holds FL (77.115s); d2=SOFT(age 10); softest=SOFT
+2024,10,Spanish Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2024,10,Spanish Grand Prix,McLaren,PIA,NOR,VER,18,BLOCK,blocked,"d1_opp pitted lap 17, emerged P4 vs d2 P3; gap=5.1s; d2=SOFT opp=MEDIUM"
+2024,10,Spanish Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2024,11,Austrian Grand Prix,Red Bull Racing,PER,VER,NOR,5,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P2; d2 is 4.47s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2024,11,Austrian Grand Prix,Red Bull Racing,PER,VER,NOR,61,FASTEST_LAP,stayed_out,d1_opp holds FL (68.016s); d2=MEDIUM(age 15); softest=SOFT
+2024,11,Austrian Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,11,Austrian Grand Prix,McLaren,PIA,NOR,VER,24,BLOCK,blocked,"d1_opp pitted lap 23, emerged P2 vs d2 P1; gap=2.2s; d2=MEDIUM opp=HARD"
+2024,11,Austrian Grand Prix,McLaren,PIA,NOR,VER,65,BLOCK,pitted_before_catch,"d1_opp pitted lap 64, emerged P5 vs d2 P2; gap=31.9s; d2=MEDIUM opp=SOFT"
+2024,11,Austrian Grand Prix,McLaren,PIA,NOR,VER,68,FASTEST_LAP,stayed_out,d1_opp holds FL (67.719s); d2=MEDIUM(age 17); softest=SOFT
+2024,11,Austrian Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,12,British Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2024,12,British Grand Prix,McLaren,PIA,NOR,VER,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P5 vs d2 P3; gap=21.0s; d2=MEDIUM opp=INTERMEDIATE"
+2024,12,British Grand Prix,McLaren,PIA,NOR,VER,15,EARLY_PIT,stayed_out,d1_own P3 ahead of d1_opp P4; d2 is 1.43s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2024,12,British Grand Prix,McLaren,PIA,NOR,VER,43,FASTEST_LAP,stayed_out,d1_opp holds FL (89.105s); d2=MEDIUM(age 5); softest=SOFT
+2024,12,British Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,12,British Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,let_them_race,window laps 11-14; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,12,British Grand Prix,McLaren,PIA,NOR,VER,17,TEAM_ORDERS,let_them_race,window laps 17-18; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,12,British Grand Prix,McLaren,PIA,NOR,VER,20,TEAM_ORDERS,let_them_race,window laps 20-26; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P5 vs d2 P2; gap=11.2s; d2=HARD opp=HARD"
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,50,BLOCK,pitted_before_catch,"d1_opp pitted lap 49, emerged P5 vs d2 P2; gap=11.4s; d2=MEDIUM opp=MEDIUM"
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,60,FASTEST_LAP,stayed_out,d1_opp holds FL (80.908s); d2=MEDIUM(age 14); softest=SOFT
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,hold_station,window laps 11-16; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,17,TEAM_ORDERS,let_them_race,window laps 17-17; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,20,TEAM_ORDERS,let_them_race,window laps 20-20; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,22,TEAM_ORDERS,hold_station,window laps 22-30; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,34,TEAM_ORDERS,hold_station,window laps 34-44; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,45,TEAM_ORDERS,let_them_race,window laps 45-45; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,49,TEAM_ORDERS,hold_station,window laps 49-58; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,13,Hungarian Grand Prix,McLaren,PIA,NOR,VER,68,TEAM_ORDERS,let_them_race,window laps 68-70; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,14,Belgian Grand Prix,Red Bull Racing,PER,VER,NOR,16,BLOCK,blocked,"d1_opp pitted lap 15, emerged P8 vs d2 P5; gap=6.8s; d2=MEDIUM opp=HARD"
+2024,14,Belgian Grand Prix,Red Bull Racing,PER,VER,NOR,30,BLOCK,blocked,"d1_opp pitted lap 29, emerged P7 vs d2 P6; gap=0.4s; d2=HARD opp=HARD"
+2024,14,Belgian Grand Prix,Red Bull Racing,PER,VER,NOR,34,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (105.563s); d2=HARD(age 13); softest=SOFT
+2024,14,Belgian Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,14,Belgian Grand Prix,Red Bull Racing,PER,VER,NOR,30,TEAM_ORDERS,let_them_race,window laps 30-30; leading=VER chasing=PER; d2=HARD own=MEDIUM; overtook=False(lap None)
+2024,14,Belgian Grand Prix,McLaren,PIA,NOR,VER,11,BLOCK,pitted_before_catch,"d1_opp pitted lap 10, emerged P13 vs d2 P6; gap=16.5s; d2=MEDIUM opp=HARD"
+2024,14,Belgian Grand Prix,McLaren,PIA,NOR,VER,29,BLOCK,pitted_before_catch,"d1_opp pitted lap 28, emerged P7 vs d2 P1; gap=24.1s; d2=HARD opp=MEDIUM"
+2024,14,Belgian Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,15,Dutch Grand Prix,Red Bull Racing,PER,VER,NOR,29,BLOCK,pitted_before_catch,"d1_opp pitted lap 28, emerged P4 vs d2 P3; gap=0.5s; d2=MEDIUM opp=HARD"
+2024,15,Dutch Grand Prix,Red Bull Racing,PER,VER,NOR,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.06s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2024,15,Dutch Grand Prix,Red Bull Racing,PER,VER,NOR,62,FASTEST_LAP,stayed_out,d1_opp holds FL (74.312s); d2=HARD(age 33); softest=SOFT
+2024,15,Dutch Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,15,Dutch Grand Prix,McLaren,PIA,NOR,VER,28,BLOCK,pitted_before_catch,"d1_opp pitted lap 27, emerged P5 vs d2 P2; gap=15.9s; d2=MEDIUM opp=HARD"
+2024,15,Dutch Grand Prix,McLaren,PIA,NOR,VER,27,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.79s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2024,15,Dutch Grand Prix,McLaren,PIA,NOR,VER,72,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 4.44s behind d1_opp; d2=HARD opp=HARD
+2024,15,Dutch Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,15,BLOCK,blocked,"d1_opp pitted lap 14, emerged P8 vs d2 P5; gap=14.2s; d2=HARD opp=HARD"
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,33,EARLY_PIT,early_pit,d1_own P5 ahead of d1_opp P6; d2 is 2.78s behind d1_opp; d2=HARD opp=HARD
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,53,FASTEST_LAP,stayed_out,d1_opp holds FL (81.432s); d2=MEDIUM(age 18); softest=SOFT
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started HARD, d1_own started HARD"
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,11,TEAM_ORDERS,let_them_race,window laps 11-18; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,20,TEAM_ORDERS,let_them_race,window laps 20-22; leading=VER chasing=PER; d2=HARD own=HARD; overtook=True(lap 22)
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,22,TEAM_ORDERS,let_them_race,window laps 22-22; leading=PER chasing=VER; d2=HARD own=HARD; overtook=False(lap None)
+2024,16,Italian Grand Prix,Red Bull Racing,PER,VER,NOR,25,TEAM_ORDERS,let_them_race,window laps 25-29; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2024,16,Italian Grand Prix,McLaren,PIA,NOR,VER,23,BLOCK,pitted_before_catch,"d1_opp pitted lap 22, emerged P8 vs d2 P1; gap=23.0s; d2=HARD opp=HARD"
+2024,16,Italian Grand Prix,McLaren,PIA,NOR,VER,42,BLOCK,pitted_before_catch,"d1_opp pitted lap 41, emerged P6 vs d2 P3; gap=32.5s; d2=HARD opp=MEDIUM"
+2024,16,Italian Grand Prix,McLaren,PIA,NOR,VER,43,FASTEST_LAP,stayed_out,d1_opp holds FL (81.745s); d2=HARD(age 5); softest=SOFT
+2024,16,Italian Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,16,Italian Grand Prix,McLaren,PIA,NOR,VER,18,TEAM_ORDERS,let_them_race,window laps 18-31; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2024,16,Italian Grand Prix,McLaren,PIA,NOR,VER,49,TEAM_ORDERS,hold_station,window laps 49-53; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2024,17,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,NOR,38,BLOCK,blocked,"d1_opp pitted lap 37, emerged P7 vs d2 P3; gap=36.9s; d2=HARD opp=MEDIUM"
+2024,17,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,NOR,41,FASTEST_LAP,stayed_out,d1_opp holds FL (105.662s); d2=HARD(age 28); softest=SOFT
+2024,17,Azerbaijan Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,17,Azerbaijan Grand Prix,McLaren,PIA,NOR,VER,13,BLOCK,pitted_before_catch,"d1_opp pitted lap 12, emerged P9 vs d2 P2; gap=31.6s; d2=MEDIUM opp=HARD"
+2024,17,Azerbaijan Grand Prix,McLaren,PIA,NOR,VER,50,BLOCK,pitted_before_catch,"d1_opp pitted lap 49, emerged P5 vs d2 P1; gap=-80.6s; d2=HARD opp=SOFT"
+2024,17,Azerbaijan Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started HARD"
+2024,18,Singapore Grand Prix,Red Bull Racing,PER,VER,NOR,52,FASTEST_LAP,stayed_out,d1_opp holds FL (94.925s); d2=HARD(age 24); softest=SOFT
+2024,18,Singapore Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,18,Singapore Grand Prix,McLaren,PIA,NOR,VER,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P3 vs d2 P2; gap=19.1s; d2=MEDIUM opp=HARD"
+2024,18,Singapore Grand Prix,McLaren,PIA,NOR,VER,29,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.63s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2024,18,Singapore Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,18,Singapore Grand Prix,McLaren,PIA,NOR,VER,32,TEAM_ORDERS,let_them_race,window laps 32-32; leading=NOR chasing=PIA; d2=MEDIUM own=HARD; overtook=False(lap None)
+2024,19,United States Grand Prix,Red Bull Racing,PER,VER,NOR,46,FASTEST_LAP,stayed_out,d1_opp holds FL (97.918s); d2=HARD(age 20); softest=SOFT
+2024,19,United States Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,19,United States Grand Prix,McLaren,PIA,NOR,VER,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P5 vs d2 P3; gap=-141.2s; d2=MEDIUM opp=HARD"
+2024,19,United States Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,19,United States Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,hold_station,window laps 11-21; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2024,20,Mexico City Grand Prix,Red Bull Racing,PER,VER,NOR,61,FASTEST_LAP,pitted_for_fl,d1_opp holds FL (80.045s); d2=MEDIUM(age 18); softest=SOFT
+2024,20,Mexico City Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2024,20,Mexico City Grand Prix,McLaren,PIA,NOR,VER,27,BLOCK,blocked,"d1_opp pitted lap 26, emerged P15 vs d2 P10; gap=13.3s; d2=MEDIUM opp=HARD"
+2024,20,Mexico City Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,10,EARLY_PIT,early_pit,d1_own P2 ahead of d1_opp P7; d2 is 1.32s behind d1_opp; d2=INTERMEDIATE opp=INTERMEDIATE
+2024,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,22,EARLY_PIT,early_pit,d1_own P2 ahead of d1_opp P6; d2 is 4.50s behind d1_opp; d2=INTERMEDIATE opp=INTERMEDIATE
+2024,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,43,TEAM_ORDERS,let_by,window laps 43-46; leading=PIA chasing=NOR; d2=INTERMEDIATE own=INTERMEDIATE; overtook=True(lap 46)
+2024,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,46,TEAM_ORDERS,let_them_race,window laps 46-67; leading=NOR chasing=PIA; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2024,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,69,TEAM_ORDERS,let_them_race,window laps 69-69; leading=NOR chasing=PIA; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2024,22,Las Vegas Grand Prix,Red Bull Racing,PER,VER,NOR,10,BLOCK,blocked,"d1_opp pitted lap 9, emerged P17 vs d2 P8; gap=11.7s; d2=HARD opp=HARD"
+2024,22,Las Vegas Grand Prix,Red Bull Racing,PER,VER,NOR,31,EARLY_PIT,early_pit,d1_own P4 ahead of d1_opp P7; d2 is 1.14s behind d1_opp; d2=MEDIUM opp=HARD
+2024,22,Las Vegas Grand Prix,Red Bull Racing,PER,VER,NOR,40,FASTEST_LAP,stayed_out,d1_opp holds FL (95.843s); d2=HARD(age 8); softest=SOFT
+2024,22,Las Vegas Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2024,22,Las Vegas Grand Prix,Red Bull Racing,PER,VER,NOR,15,TEAM_ORDERS,let_them_race,window laps 15-15; leading=VER chasing=PER; d2=HARD own=HARD; overtook=False(lap None)
+2024,22,Las Vegas Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,23,Qatar Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,45,TEAM_ORDERS,let_them_race,window laps 45-45; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2024,24,Abu Dhabi Grand Prix,Red Bull Racing,PER,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2024,24,Abu Dhabi Grand Prix,McLaren,PIA,NOR,VER,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P11 vs d2 P9; gap=5.8s; d2=HARD opp=HARD"
+2024,24,Abu Dhabi Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,1,Australian Grand Prix,McLaren,PIA,NOR,VER,35,BLOCK,blocked,"d1_opp pitted lap 34, emerged P3 vs d2 P2; gap=17.6s; d2=HARD opp=MEDIUM"
+2025,1,Australian Grand Prix,McLaren,PIA,NOR,VER,9,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 0.99s behind d1_opp; d2=INTERMEDIATE opp=INTERMEDIATE
+2025,1,Australian Grand Prix,McLaren,PIA,NOR,VER,40,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P3; d2 is 0.86s behind d1_opp; d2=HARD opp=MEDIUM
+2025,1,Australian Grand Prix,McLaren,PIA,NOR,VER,17,TEAM_ORDERS,let_them_race,window laps 17-33; leading=NOR chasing=PIA; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2025,1,Australian Grand Prix,McLaren,PIA,NOR,VER,34,TEAM_ORDERS,let_them_race,window laps 34-34; leading=NOR chasing=PIA; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2025,1,Australian Grand Prix,McLaren,PIA,NOR,VER,37,TEAM_ORDERS,let_them_race,window laps 37-37; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,1,Australian Grand Prix,McLaren,PIA,NOR,VER,39,TEAM_ORDERS,let_them_race,window laps 39-43; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,14,BLOCK,pitted_before_catch,"d1_opp pitted lap 13, emerged P11 vs d2 P2; gap=30.7s; d2=MEDIUM opp=HARD"
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,let_them_race,window laps 11-14; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=True(lap 14)
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,14,TEAM_ORDERS,let_them_race,window laps 14-14; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,19,TEAM_ORDERS,let_them_race,window laps 19-20; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,23,TEAM_ORDERS,let_them_race,window laps 23-23; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,25,TEAM_ORDERS,let_them_race,window laps 25-25; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,28,TEAM_ORDERS,hold_station,window laps 28-43; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,2,Chinese Grand Prix,McLaren,PIA,NOR,VER,48,TEAM_ORDERS,hold_station,window laps 48-54; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,2,Chinese Grand Prix,Red Bull Racing,LAW,VER,NOR,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2025,2,Chinese Grand Prix,Red Bull Racing,LAW,VER,NOR,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=LAW chasing=VER; d2=HARD own=HARD; overtook=False(lap None)
+2025,3,Japanese Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,3,Japanese Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,let_them_race,window laps 11-19; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,3,Japanese Grand Prix,McLaren,PIA,NOR,VER,20,TEAM_ORDERS,let_them_race,window laps 20-20; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,3,Japanese Grand Prix,McLaren,PIA,NOR,VER,23,TEAM_ORDERS,hold_station,window laps 23-29; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,3,Japanese Grand Prix,McLaren,PIA,NOR,VER,31,TEAM_ORDERS,let_them_race,window laps 31-53; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,3,Japanese Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,4,Bahrain Grand Prix,McLaren,PIA,NOR,VER,11,BLOCK,pitted_before_catch,"d1_opp pitted lap 10, emerged P17 vs d2 P1; gap=35.9s; d2=SOFT opp=HARD"
+2025,4,Bahrain Grand Prix,McLaren,PIA,NOR,VER,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P19 vs d2 P1; gap=51.4s; d2=MEDIUM opp=MEDIUM"
+2025,4,Bahrain Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2025,4,Bahrain Grand Prix,Red Bull Racing,TSU,VER,NOR,11,BLOCK,pitted_before_catch,"d1_opp pitted lap 10, emerged P14 vs d2 P7; gap=11.9s; d2=SOFT opp=MEDIUM"
+2025,4,Bahrain Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2025,4,Bahrain Grand Prix,Red Bull Racing,TSU,VER,NOR,26,TEAM_ORDERS,let_them_race,window laps 26-26; leading=TSU chasing=VER; d2=MEDIUM own=HARD; overtook=False(lap None)
+2025,5,Saudi Arabian Grand Prix,McLaren,PIA,NOR,VER,22,BLOCK,pitted_before_catch,"d1_opp pitted lap 21, emerged P5 vs d2 P3; gap=1.6s; d2=HARD opp=HARD"
+2025,5,Saudi Arabian Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started HARD"
+2025,5,Saudi Arabian Grand Prix,McLaren,PIA,NOR,VER,29,TEAM_ORDERS,let_them_race,window laps 29-34; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=True(lap 34)
+2025,5,Saudi Arabian Grand Prix,McLaren,PIA,NOR,VER,34,TEAM_ORDERS,let_them_race,window laps 34-34; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,5,Saudi Arabian Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,6,Miami Grand Prix,McLaren,NOR,PIA,VER,27,BLOCK,pitted_before_catch,"d1_opp pitted lap 26, emerged P5 vs d2 P2; gap=27.8s; d2=MEDIUM opp=MEDIUM"
+2025,6,Miami Grand Prix,McLaren,NOR,PIA,VER,15,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 0.30s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2025,6,Miami Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,6,Miami Grand Prix,McLaren,NOR,PIA,VER,12,TEAM_ORDERS,let_them_race,window laps 12-13; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,6,Miami Grand Prix,McLaren,NOR,PIA,VER,51,TEAM_ORDERS,hold_station,window laps 51-56; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,6,Miami Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,7,Emilia Romagna Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,7,Emilia Romagna Grand Prix,McLaren,NOR,PIA,VER,49,TEAM_ORDERS,let_by,window laps 49-58; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=True(lap 58)
+2025,7,Emilia Romagna Grand Prix,McLaren,NOR,PIA,VER,58,TEAM_ORDERS,hold_station,window laps 58-60; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,7,Emilia Romagna Grand Prix,Red Bull Racing,TSU,VER,PIA,14,BLOCK,blocked,"d1_opp pitted lap 13, emerged P12 vs d2 P11; gap=4.6s; d2=HARD opp=HARD"
+2025,7,Emilia Romagna Grand Prix,Red Bull Racing,TSU,VER,PIA,18,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P10; d2 is 1.24s behind d1_opp; d2=HARD opp=HARD
+2025,7,Emilia Romagna Grand Prix,Red Bull Racing,TSU,VER,PIA,53,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 3.43s behind d1_opp; d2=MEDIUM opp=HARD
+2025,7,Emilia Romagna Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2025,8,Monaco Grand Prix,McLaren,NOR,PIA,VER,29,BLOCK,blocked,"d1_opp pitted lap 28, emerged P4 vs d2 P1; gap=14.2s; d2=HARD opp=MEDIUM"
+2025,8,Monaco Grand Prix,McLaren,NOR,PIA,VER,78,BLOCK,pitted_before_catch,"d1_opp pitted lap 77, emerged P4 vs d2 P1; gap=20.6s; d2=HARD opp=SOFT"
+2025,8,Monaco Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,8,Monaco Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,split,"d2 started SOFT, d1_own started HARD"
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,14,BLOCK,pitted_before_catch,"d1_opp pitted lap 13, emerged P8 vs d2 P1; gap=25.7s; d2=SOFT opp=SOFT"
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,30,BLOCK,pitted_before_catch,"d1_opp pitted lap 29, emerged P4 vs d2 P1; gap=17.7s; d2=MEDIUM opp=MEDIUM"
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,48,BLOCK,pitted_before_catch,"d1_opp pitted lap 47, emerged P3 vs d2 P1; gap=29.9s; d2=MEDIUM opp=SOFT"
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,56,BLOCK,pitted_before_catch,"d1_opp pitted lap 55, emerged P3 vs d2 P1; gap=5.7s; d2=SOFT opp=HARD"
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,37,TEAM_ORDERS,hold_station,window laps 37-45; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,51,TEAM_ORDERS,let_them_race,window laps 51-54; leading=PIA chasing=NOR; d2=SOFT own=SOFT; overtook=False(lap None)
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,55,TEAM_ORDERS,let_them_race,window laps 55-55; leading=PIA chasing=NOR; d2=SOFT own=SOFT; overtook=False(lap None)
+2025,9,Spanish Grand Prix,McLaren,PIA,NOR,VER,57,TEAM_ORDERS,let_them_race,window laps 57-66; leading=PIA chasing=NOR; d2=SOFT own=SOFT; overtook=False(lap None)
+2025,9,Spanish Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,split,"d2 started MEDIUM, d1_own started SOFT"
+2025,10,Canadian Grand Prix,McLaren,NOR,PIA,VER,13,BLOCK,blocked,"d1_opp pitted lap 12, emerged P9 vs d2 P4; gap=10.8s; d2=HARD opp=HARD"
+2025,10,Canadian Grand Prix,McLaren,NOR,PIA,VER,38,BLOCK,blocked,"d1_opp pitted lap 37, emerged P6 vs d2 P3; gap=10.6s; d2=MEDIUM opp=HARD"
+2025,10,Canadian Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2025,10,Canadian Grand Prix,McLaren,NOR,PIA,VER,15,TEAM_ORDERS,let_them_race,window laps 15-15; leading=PIA chasing=NOR; d2=HARD own=MEDIUM; overtook=False(lap None)
+2025,10,Canadian Grand Prix,McLaren,NOR,PIA,VER,41,TEAM_ORDERS,hold_station,window laps 41-44; leading=PIA chasing=NOR; d2=MEDIUM own=HARD; overtook=False(lap None)
+2025,10,Canadian Grand Prix,McLaren,NOR,PIA,VER,48,TEAM_ORDERS,let_them_race,window laps 48-48; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,10,Canadian Grand Prix,McLaren,NOR,PIA,VER,52,TEAM_ORDERS,let_them_race,window laps 52-66; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,10,Canadian Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2025,11,Austrian Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,11,Austrian Grand Prix,McLaren,NOR,PIA,VER,11,TEAM_ORDERS,let_them_race,window laps 11-20; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=True(lap 20)
+2025,11,Austrian Grand Prix,McLaren,NOR,PIA,VER,20,TEAM_ORDERS,let_them_race,window laps 20-20; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,11,Austrian Grand Prix,McLaren,NOR,PIA,VER,41,TEAM_ORDERS,hold_station,window laps 41-46; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,11,Austrian Grand Prix,McLaren,NOR,PIA,VER,48,TEAM_ORDERS,let_them_race,window laps 48-48; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,11,Austrian Grand Prix,McLaren,NOR,PIA,VER,52,TEAM_ORDERS,let_them_race,window laps 52-53; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,11,Austrian Grand Prix,McLaren,NOR,PIA,VER,56,TEAM_ORDERS,hold_station,window laps 56-70; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,11,Austrian Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,12,British Grand Prix,McLaren,NOR,PIA,VER,42,BLOCK,pitted_before_catch,"d1_opp pitted lap 41, emerged P9 vs d2 P2; gap=69.5s; d2=INTERMEDIATE opp=MEDIUM"
+2025,12,British Grand Prix,McLaren,NOR,PIA,VER,8,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 2.67s behind d1_opp; d2=INTERMEDIATE opp=INTERMEDIATE
+2025,12,British Grand Prix,McLaren,NOR,PIA,VER,18,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 3.72s behind d1_opp; d2=INTERMEDIATE opp=INTERMEDIATE
+2025,12,British Grand Prix,McLaren,NOR,PIA,VER,6,SC_STAY_OUT,pitted,SC 6-7; d1_opp pitted 11; d2 P3 opp P1 (green lap 5); gap=3.3s; d2=INTERMEDIATE(age 6)
+2025,12,British Grand Prix,McLaren,NOR,PIA,VER,22,TEAM_ORDERS,let_them_race,window laps 22-26; leading=PIA chasing=NOR; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2025,12,British Grand Prix,McLaren,NOR,PIA,VER,28,TEAM_ORDERS,hold_station,window laps 28-43; leading=PIA chasing=NOR; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2025,12,British Grand Prix,McLaren,NOR,PIA,VER,44,TEAM_ORDERS,let_them_race,window laps 44-44; leading=NOR chasing=PIA; d2=INTERMEDIATE own=MEDIUM; overtook=False(lap None)
+2025,12,British Grand Prix,Red Bull Racing,TSU,VER,PIA,6,SC_STAY_OUT,pitted,SC 6-7; d1_opp pitted 11; d2 P9 opp P2 (green lap 5); gap=9.1s; d2=INTERMEDIATE(age 6)
+2025,13,Belgian Grand Prix,McLaren,NOR,PIA,VER,13,BLOCK,pitted_before_catch,"d1_opp pitted lap 12, emerged P6 vs d2 P1; gap=32.5s; d2=INTERMEDIATE opp=MEDIUM"
+2025,13,Belgian Grand Prix,McLaren,NOR,PIA,VER,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=PIA chasing=NOR; d2=INTERMEDIATE own=INTERMEDIATE; overtook=True(lap 12)
+2025,13,Belgian Grand Prix,McLaren,NOR,PIA,VER,12,TEAM_ORDERS,let_them_race,window laps 12-13; leading=NOR chasing=PIA; d2=INTERMEDIATE own=INTERMEDIATE; overtook=False(lap None)
+2025,13,Belgian Grand Prix,McLaren,NOR,PIA,VER,42,TEAM_ORDERS,let_them_race,window laps 42-43; leading=PIA chasing=NOR; d2=HARD own=MEDIUM; overtook=False(lap None)
+2025,14,Hungarian Grand Prix,McLaren,NOR,PIA,VER,18,BLOCK,pitted_before_catch,"d1_opp pitted lap 17, emerged P16 vs d2 P4; gap=36.7s; d2=MEDIUM opp=HARD"
+2025,14,Hungarian Grand Prix,McLaren,NOR,PIA,VER,49,BLOCK,pitted_before_catch,"d1_opp pitted lap 48, emerged P9 vs d2 P1; gap=65.0s; d2=HARD opp=HARD"
+2025,14,Hungarian Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,14,Hungarian Grand Prix,McLaren,NOR,PIA,VER,59,TEAM_ORDERS,let_them_race,window laps 59-70; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,14,Hungarian Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,14,Hungarian Grand Prix,Red Bull Racing,TSU,VER,PIA,20,TEAM_ORDERS,let_them_race,window laps 20-20; leading=VER chasing=TSU; d2=MEDIUM own=HARD; overtook=False(lap None)
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,24,BLOCK,pitted_before_catch,"d1_opp pitted lap 23, emerged P3 vs d2 P2; gap=13.8s; d2=HARD opp=MEDIUM"
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,54,BLOCK,blocked,"d1_opp pitted lap 53, emerged P3 vs d2 P2; gap=2.5s; d2=HARD opp=SOFT"
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.51s behind d1_opp; d2=MEDIUM opp=SOFT
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,13,TEAM_ORDERS,hold_station,window laps 13-22; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,23,TEAM_ORDERS,let_them_race,window laps 23-23; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,26,TEAM_ORDERS,let_them_race,window laps 26-52; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,53,TEAM_ORDERS,let_them_race,window laps 53-53; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,15,Dutch Grand Prix,McLaren,NOR,PIA,VER,55,TEAM_ORDERS,let_them_race,window laps 55-64; leading=PIA chasing=NOR; d2=HARD own=HARD; overtook=False(lap None)
+2025,15,Dutch Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2025,16,Italian Grand Prix,McLaren,NOR,PIA,VER,38,BLOCK,pitted_before_catch,"d1_opp pitted lap 37, emerged P3 vs d2 P1; gap=19.0s; d2=MEDIUM opp=HARD"
+2025,16,Italian Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,16,Italian Grand Prix,McLaren,NOR,PIA,VER,44,TEAM_ORDERS,let_them_race,window laps 44-44; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,16,Italian Grand Prix,McLaren,NOR,PIA,VER,45,TEAM_ORDERS,let_them_race,window laps 45-45; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,16,Italian Grand Prix,McLaren,NOR,PIA,VER,48,TEAM_ORDERS,let_by,window laps 48-49; leading=PIA chasing=NOR; d2=SOFT own=SOFT; overtook=True(lap 49)
+2025,16,Italian Grand Prix,McLaren,NOR,PIA,VER,49,TEAM_ORDERS,let_them_race,window laps 49-53; leading=NOR chasing=PIA; d2=SOFT own=SOFT; overtook=False(lap None)
+2025,16,Italian Grand Prix,Red Bull Racing,TSU,VER,PIA,5,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P4; d2 is 3.82s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2025,16,Italian Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,17,Azerbaijan Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,17,Azerbaijan Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started HARD, d1_own started HARD"
+2025,18,Singapore Grand Prix,McLaren,NOR,PIA,VER,20,BLOCK,pitted_before_catch,"d1_opp pitted lap 19, emerged P7 vs d2 P2; gap=20.7s; d2=MEDIUM opp=HARD"
+2025,18,Singapore Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,18,Singapore Grand Prix,McLaren,NOR,PIA,VER,11,TEAM_ORDERS,let_them_race,window laps 11-12; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,18,Singapore Grand Prix,McLaren,NOR,PIA,VER,48,TEAM_ORDERS,let_them_race,window laps 48-49; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,18,Singapore Grand Prix,McLaren,NOR,PIA,VER,54,TEAM_ORDERS,hold_station,window laps 54-62; leading=NOR chasing=PIA; d2=HARD own=HARD; overtook=False(lap None)
+2025,18,Singapore Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2025,19,United States Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,19,United States Grand Prix,Red Bull Racing,TSU,VER,PIA,10,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P5; d2 is 3.23s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2025,19,United States Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,20,Mexico City Grand Prix,McLaren,NOR,PIA,VER,38,BLOCK,pitted_before_catch,"d1_opp pitted lap 37, emerged P8 vs d2 P1; gap=35.9s; d2=MEDIUM opp=SOFT"
+2025,20,Mexico City Grand Prix,McLaren,NOR,PIA,VER,1,STRATEGY_SPLIT,same,"d2 started SOFT, d1_own started SOFT"
+2025,20,Mexico City Grand Prix,Red Bull Racing,TSU,VER,PIA,25,BLOCK,blocked,"d1_opp pitted lap 24, emerged P13 vs d2 P5; gap=13.9s; d2=MEDIUM opp=MEDIUM"
+2025,20,Mexico City Grand Prix,Red Bull Racing,TSU,VER,PIA,11,EARLY_PIT,stayed_out,d1_own P5 ahead of d1_opp P8; d2 is 1.26s behind d1_opp; d2=MEDIUM opp=SOFT
+2025,20,Mexico City Grand Prix,Red Bull Racing,TSU,VER,PIA,24,EARLY_PIT,early_pit,d1_own P3 ahead of d1_opp P6; d2 is 4.27s behind d1_opp; d2=MEDIUM opp=SOFT
+2025,20,Mexico City Grand Prix,Red Bull Racing,TSU,VER,PIA,34,EARLY_PIT,early_pit,d1_own P2 ahead of d1_opp P7; d2 is 2.57s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2025,20,Mexico City Grand Prix,Red Bull Racing,TSU,VER,PIA,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,8,BLOCK,pitted_before_catch,"d1_opp pitted lap 7, emerged P18 vs d2 P2; gap=15.7s; d2=MEDIUM opp=MEDIUM"
+2025,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,35,BLOCK,pitted_before_catch,"d1_opp pitted lap 34, emerged P11 vs d2 P1; gap=35.5s; d2=MEDIUM opp=MEDIUM"
+2025,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,43,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P4; d2 is 4.39s behind d1_opp; d2=SOFT opp=MEDIUM
+2025,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,61,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P4; d2 is 4.43s behind d1_opp; d2=MEDIUM opp=SOFT
+2025,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,71,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P3; d2 is 5.00s behind d1_opp; d2=MEDIUM opp=SOFT
+2025,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,21,São Paulo Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,let_them_race,window laps 11-19; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,21,São Paulo Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started HARD, d1_own started HARD"
+2025,21,São Paulo Grand Prix,Red Bull Racing,TSU,VER,NOR,13,TEAM_ORDERS,let_them_race,window laps 13-15; leading=TSU chasing=VER; d2=MEDIUM own=MEDIUM; overtook=True(lap 15)
+2025,21,São Paulo Grand Prix,Red Bull Racing,TSU,VER,NOR,15,TEAM_ORDERS,let_them_race,window laps 15-16; leading=VER chasing=TSU; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,22,Las Vegas Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,22,Las Vegas Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,8,BLOCK,pitted_before_catch,"d1_opp pitted lap 7, emerged P3 vs d2 P1; gap=4.7s; d2=MEDIUM opp=MEDIUM"
+2025,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,33,BLOCK,pitted_before_catch,"d1_opp pitted lap 32, emerged P3 vs d2 P1; gap=7.7s; d2=MEDIUM opp=HARD"
+2025,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,let_them_race,window laps 11-24; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=True(lap 24)
+2025,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,24,TEAM_ORDERS,let_them_race,window laps 24-24; leading=NOR chasing=PIA; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,23,Qatar Grand Prix,McLaren,PIA,NOR,VER,33,TEAM_ORDERS,let_them_race,window laps 33-33; leading=PIA chasing=NOR; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2025,23,Qatar Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2025,24,Abu Dhabi Grand Prix,McLaren,PIA,NOR,VER,24,BLOCK,blocked,"d1_opp pitted lap 23, emerged P2 vs d2 P1; gap=18.8s; d2=HARD opp=HARD"
+2025,24,Abu Dhabi Grand Prix,McLaren,PIA,NOR,VER,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2025,24,Abu Dhabi Grand Prix,McLaren,PIA,NOR,VER,11,TEAM_ORDERS,let_them_race,window laps 11-15; leading=PIA chasing=NOR; d2=HARD own=MEDIUM; overtook=False(lap None)
+2025,24,Abu Dhabi Grand Prix,McLaren,PIA,NOR,VER,16,TEAM_ORDERS,let_them_race,window laps 16-16; leading=PIA chasing=NOR; d2=HARD own=MEDIUM; overtook=False(lap None)
+2025,24,Abu Dhabi Grand Prix,McLaren,PIA,NOR,VER,53,TEAM_ORDERS,hold_station,window laps 53-58; leading=PIA chasing=NOR; d2=MEDIUM own=HARD; overtook=False(lap None)
+2025,24,Abu Dhabi Grand Prix,Red Bull Racing,TSU,VER,NOR,17,BLOCK,blocked,"d1_opp pitted lap 16, emerged P9 vs d2 P4; gap=5.2s; d2=HARD opp=HARD"
+2025,24,Abu Dhabi Grand Prix,Red Bull Racing,TSU,VER,NOR,23,EARLY_PIT,early_pit,d1_own P1 ahead of d1_opp P3; d2 is 1.96s behind d1_opp; d2=HARD opp=HARD
+2025,24,Abu Dhabi Grand Prix,Red Bull Racing,TSU,VER,NOR,1,STRATEGY_SPLIT,split,"d2 started HARD, d1_own started MEDIUM"
+2026,1,Australian Grand Prix,Mercedes,ANT,RUS,LEC,26,BLOCK,pitted_before_catch,"d1_opp pitted lap 25, emerged P4 vs d2 P3; gap=7.7s; d2=HARD opp=HARD"
+2026,1,Australian Grand Prix,Mercedes,ANT,RUS,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2026,1,Australian Grand Prix,Mercedes,ANT,RUS,LEC,58,TEAM_ORDERS,let_them_race,window laps 58-58; leading=RUS chasing=ANT; d2=HARD own=HARD; overtook=False(lap None)
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,13,BLOCK,blocked,"d1_opp pitted lap 12, emerged P3 vs d2 P2; gap=11.3s; d2=MEDIUM opp=HARD"
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,5,EARLY_PIT,stayed_out,d1_own P1 ahead of d1_opp P2; d2 is 1.38s behind d1_opp; d2=MEDIUM opp=MEDIUM
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,12,SC_STAY_OUT,stayed_out,SC 12-13; d1_opp pitted 12; d2 P3 opp P2 (green lap 11); gap=0.9s; d2=MEDIUM(age 12)
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,12,TEAM_ORDERS,let_them_race,window laps 12-13; leading=LEC chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,15,TEAM_ORDERS,hold_station,window laps 15-24; leading=LEC chasing=HAM; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,29,TEAM_ORDERS,let_them_race,window laps 29-29; leading=LEC chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2026,1,Australian Grand Prix,Ferrari,HAM,LEC,RUS,48,TEAM_ORDERS,hold_station,window laps 48-58; leading=LEC chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
+2026,2,Chinese Grand Prix,Mercedes,ANT,RUS,LEC,11,BLOCK,pitted_before_catch,"d1_opp pitted lap 10, emerged P7 vs d2 P1; gap=11.6s; d2=HARD opp=HARD"
+2026,2,Chinese Grand Prix,Mercedes,ANT,RUS,LEC,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,16,TEAM_ORDERS,let_them_race,window laps 16-24; leading=HAM chasing=LEC; d2=HARD own=HARD; overtook=True(lap 24)
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,24,TEAM_ORDERS,let_them_race,window laps 24-26; leading=LEC chasing=HAM; d2=HARD own=HARD; overtook=True(lap 26)
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,26,TEAM_ORDERS,let_them_race,window laps 26-26; leading=HAM chasing=LEC; d2=HARD own=HARD; overtook=False(lap None)
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,29,TEAM_ORDERS,let_by,window laps 29-35; leading=LEC chasing=HAM; d2=HARD own=HARD; overtook=True(lap 35)
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,35,TEAM_ORDERS,let_by,window laps 35-39; leading=HAM chasing=LEC; d2=HARD own=HARD; overtook=True(lap 39)
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,39,TEAM_ORDERS,let_by,window laps 39-40; leading=LEC chasing=HAM; d2=HARD own=HARD; overtook=True(lap 40)
+2026,2,Chinese Grand Prix,Ferrari,HAM,LEC,RUS,40,TEAM_ORDERS,let_them_race,window laps 40-56; leading=HAM chasing=LEC; d2=HARD own=HARD; overtook=False(lap None)
+2026,3,Japanese Grand Prix,Mercedes,RUS,ANT,HAM,23,BLOCK,blocked,"d1_opp pitted lap 22, emerged P4 vs d2 P3; gap=-155.3s; d2=HARD opp=HARD"
+2026,3,Japanese Grand Prix,Mercedes,RUS,ANT,HAM,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2026,3,Japanese Grand Prix,Mercedes,RUS,ANT,HAM,15,TEAM_ORDERS,let_them_race,window laps 15-15; leading=RUS chasing=ANT; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2026,3,Japanese Grand Prix,Mercedes,RUS,ANT,HAM,19,TEAM_ORDERS,let_them_race,window laps 19-21; leading=RUS chasing=ANT; d2=MEDIUM own=MEDIUM; overtook=True(lap 21)
+2026,3,Japanese Grand Prix,Mercedes,RUS,ANT,HAM,21,TEAM_ORDERS,let_them_race,window laps 21-21; leading=ANT chasing=RUS; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2026,3,Japanese Grand Prix,Ferrari,LEC,HAM,ANT,1,STRATEGY_SPLIT,same,"d2 started MEDIUM, d1_own started MEDIUM"
+2026,3,Japanese Grand Prix,Ferrari,LEC,HAM,ANT,17,TEAM_ORDERS,let_them_race,window laps 17-17; leading=HAM chasing=LEC; d2=MEDIUM own=MEDIUM; overtook=False(lap None)
+2026,3,Japanese Grand Prix,Ferrari,LEC,HAM,ANT,24,TEAM_ORDERS,let_them_race,window laps 24-27; leading=HAM chasing=LEC; d2=HARD own=HARD; overtook=False(lap None)
+2026,3,Japanese Grand Prix,Ferrari,LEC,HAM,ANT,37,TEAM_ORDERS,let_them_race,window laps 37-42; leading=HAM chasing=LEC; d2=HARD own=HARD; overtook=True(lap 42)
+2026,3,Japanese Grand Prix,Ferrari,LEC,HAM,ANT,42,TEAM_ORDERS,let_them_race,window laps 42-42; leading=LEC chasing=HAM; d2=HARD own=HARD; overtook=False(lap None)
