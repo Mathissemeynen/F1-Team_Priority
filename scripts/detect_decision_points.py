@@ -48,7 +48,7 @@ TEAM_ORDERS  (replaces separate LET_BY and HOLD_STATION)
                 delta) with no car between them in position. Window stays open
                 until a car appears between them OR the chasing driver pits.
                 Baseline lap time = lap time of the leading driver on the lap
-                BEFORE the chasing driver first comes within 2 s.
+                BEFORE the chasing driver first comes within 4 s.
   Observed actions (mutually exclusive, evaluated over the full window):
     hold_station : For the ENTIRE window duration —
                    (a) no significant lap-time spike for the leading driver
@@ -86,6 +86,13 @@ SC_RECENT_PIT_OTHER  = 10    # laps lookback for recent pit on other stints
 TEAM_ORDERS_GAP      = 2.0   # s: cumulative time gap to open a team-orders window
 TEAM_ORDERS_MAX_GAP  = 5.0   # s: gap must stay below this for hold_station
 BATTLE_SPIKE         = 1.0   # s: lap time increase above baseline = fight
+TEAM_ORDERS_GAP_THRESH    = 4.0   # window open/close gap
+TEAM_ORDERS_MIN_WINDOW    = 3     # min lap count in window for hold_station
+TEAM_ORDERS_EXCLUDE_FIRST = 10    # exclude windows opening before this lap
+TEAM_ORDERS_BATTLE_SPIKE  = 1.0   # lap-time spike threshold for let_by
+TEAM_ORDERS_WITHIN_1S     = 1.0   # strong-attack gap threshold
+TEAM_ORDERS_ROOM_BEHIND   = 1.5   # gap-behind threshold for room behind chasing driver
+SC_WINDOW_EXT             = 6     # laps after SC end during which a d2 pit counts
 
 
 def detect_for_race(season, rnd, race_laps, pairs_row, circumstances_df,
@@ -423,7 +430,7 @@ def detect_for_race(season, rnd, race_laps, pairs_row, circumstances_df,
             if L - sc_start < SC_MIN_REMAINING:
                 continue
 
-            sc_window = list(range(sc_start, min(sc_end + 6, L + 1)))
+            sc_window = list(range(sc_start, min(sc_end + SC_WINDOW_EXT, L + 1)))
             opp_pits_in_window = [p for p in d1opp_pit_laps if p in sc_window]
             if not opp_pits_in_window:
                 continue
@@ -567,13 +574,13 @@ def detect_for_race(season, rnd, race_laps, pairs_row, circumstances_df,
                     lt_a  = lead_idx_l.loc[green_after,  "LapTime_sec"]                             if green_after  in lead_idx_l.index else np.nan
                     if (pd.notna(lt_ot) and pd.notna(lt_b) and pd.notna(lt_a)):
                         avg_surrounding = (float(lt_b) + float(lt_a)) / 2.0
-                        if float(lt_ot) > avg_surrounding + 1.0:
+                        if float(lt_ot) > avg_surrounding + TEAM_ORDERS_BATTLE_SPIKE:
                             action = "let_by"
                 # else: no green laps on both sides → let_them_race
 
             # ── HOLD_STATION check (only if no overtake) ──────────────────────
             elif not overtake_happened:
-                min_window = 3
+                min_window = TEAM_ORDERS_MIN_WINDOW
                 if len(window_laps) < min_window:
                     action = "let_them_race"
                 else:
@@ -584,7 +591,7 @@ def detect_for_race(season, rnd, race_laps, pairs_row, circumstances_df,
                         gaps.append((wl, g))
 
                     within_2s = [(wl,g) for wl,g in gaps if g is not None and 0 < g <= 2.0]
-                    within_1s = [(wl,g) for wl,g in gaps if g is not None and 0 < g <= 1.0]
+                    within_1s = [(wl,g) for wl,g in gaps if g is not None and 0 < g <= TEAM_ORDERS_WITHIN_1S]
                     sustained_attack = len(within_2s) > 1 and len(within_1s) >= 1
 
                     if sustained_attack:
@@ -634,7 +641,7 @@ def detect_for_race(season, rnd, race_laps, pairs_row, circumstances_df,
                                 continue
 
                             gap_behind = behind_ls - chase_ref
-                            if gap_behind <= 1.5:
+                            if gap_behind <= TEAM_ORDERS_ROOM_BEHIND:
                                 room_behind_ok = False
                                 break
 
@@ -697,10 +704,10 @@ def detect_for_race(season, rnd, race_laps, pairs_row, circumstances_df,
 
             gap = on_track_gap(lap, chasing, leading, chase_ls, lead_ls)
             # Window stays open for gap -4 to +4 so overtakes don't close it
-            in_range   = (gap is not None and -4.0 <= gap <= 4.0)
+            in_range   = (gap is not None and -TEAM_ORDERS_GAP_THRESH <= gap <= TEAM_ORDERS_GAP_THRESH)
             no_between = no_car_between_pos(lap, lead_pos, chase_pos)
 
-            if in_range and no_between and lap > 10:
+            if in_range and no_between and lap > TEAM_ORDERS_EXCLUDE_FIRST:
                 if not to_window_open:
                     to_window_open  = True
                     to_window_start = lap

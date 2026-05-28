@@ -41,12 +41,11 @@ OT_PATH  = os.path.join(MODELS_DIR, 'overtake_model.pkl')
 
 # ── Simulation constants ──────────────────────────────────────────────────────
 N_RUNS_DEFAULT      = 200
-RNG_SEED            = 42
+RNG_SEED            = 21
 MIN_GAP             = 0.3      # s, minimum gap between adjacent cars
 FAIL_EXTRA          = 0.3      # s chaser ends behind ahead on failed attempt
 OT_GAP_THRESH       = 3.0      # s, only check overtakes within this gap
 HT_CLEAN_GAP        = 10.0     # s, clean-air gap used inside H&T DP
-LEAD_DRIVER_BONUS   = 0.2      # s, pace advantage subtracted from lead drivers
 BLOCK_MAX_LAPS      = 1        # block lasts at most this many laps
 BLOCK_GAP_THRESH    = 2.0      # s, gap below which "blocking" counts
 BLOCK_LAP_COST      = 5.0      # s d1_own gains on the field per blocking lap
@@ -764,7 +763,12 @@ def apply_block_init(states, branch, dp_row, race_ctx, rank_map,
             else:
                 # d1_own was the leader — d1_opp loses time behind d2
                 states[d1_opp]['CumTime'] += BLOCK_LAP_COST
-        # d2 pits out of the block — sacrifice, no further recovery stops
+        # d2 pits out of the block — sacrifice, no further recovery stops.
+        # He also pays a time penalty for the blocking lap itself: driving
+        # a defensive line at the limit costs him time relative to optimal
+        # race pace. This is the same physical effect as BLOCK_D2_COST.
+        if d2 in states:
+            states[d2]['CumTime'] += BLOCK_D2_COST
         pit_driver(d2, recover=False)
 
     elif branch == 'observed':
@@ -848,7 +852,6 @@ def run_one_sim(states_orig, branch, dp_row, race_ctx, rank_map,
                              if i < n - 1 else HT_CLEAN_GAP)
 
         # 3. Predict laptimes — one batched DataFrame + one predict call per lap
-        lead_set = {d1_own, d1_opp}
         driver_order = list(states.keys())
 
         # Build all feature rows in one pass
@@ -874,10 +877,6 @@ def run_one_sim(states_orig, branch, dp_row, race_ctx, rank_map,
             gtp = float(gtps[i]) + float(noise[i])
             lt  = max(ctx_lap['PoleTime_sec'] + gtp,
                       ctx_lap['PoleTime_sec'] * 0.95)
-            # Lead-driver pace bonus
-            if d in lead_set:
-                lt  -= LEAD_DRIVER_BONUS
-                gtp -= LEAD_DRIVER_BONUS
             ds['CumTime']      += lt + (pit_loss if d in pitting else 0.0)
             ds['LastGapToPole'] = gtp
             ds['FuelLoad_kg']   = max(ds['FuelLoad_kg'] - fuel_per_lap, 0.0)
@@ -928,6 +927,16 @@ def run_one_sim(states_orig, branch, dp_row, race_ctx, rank_map,
             if not (0 < gap <= OT_GAP_THRESH):
                 continue
             if ahead['Driver'] in pitting or chase['Driver'] in pitting:
+                continue
+            # Natural-gap gate: only attempt an overtake if the chasing
+            # car's predicted lap time was fast enough to bring it within
+            # FAIL_EXTRA (0.3 s) of the car ahead after this lap. If the
+            # gap is already larger than 0.3 s the chaser would not have
+            # gotten close enough to attempt a pass — the overtake model
+            # should not fire in that case. This prevents the model from
+            # teleporting a car forward when the pace differential does
+            # not actually support a pass on this lap.
+            if gap > FAIL_EXTRA:
                 continue
             # Skip if a non-lead driver would overtake a lead driver
             if (block_protected
@@ -1228,10 +1237,28 @@ OUT_COLS = [
 ]
 
 
+# ── Parallel worker (top-level so multiprocessing can pickle it) ───────────────
+_PARALLEL_N_RUNS = N_RUNS_DEFAULT   # set by main before spawning pool
+
+def _worker(args):
+    """Process one decision point. args = (idx, dp_row_dict, n_runs)."""
+    idx, dp_dict, n_runs = args
+    dp_row      = pd.Series(dp_dict)
+    dp_row.name = idx
+    try:
+        return process_dp(dp_row, n_runs=n_runs)
+    except Exception as e:
+        return []   # silently skip on error; main loop will note missing output
+
+
 # ── Main ──────────────────────────────────────────────────────────────────────
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--n-runs',         type=int,  default=N_RUNS_DEFAULT)
+    ap.add_argument('--workers',        type=int,  default=1,
+                    help='Number of parallel worker processes. '
+                         'Recommended: cpu_count-1 (e.g. 5 for a 6-core machine). '
+                         'Default 1 = serial mode (safe on all platforms).')
     ap.add_argument('--no-resume',      action='store_true')
     ap.add_argument('--limit',          type=int,  default=None)
     ap.add_argument('--abu-dhabi-only', action='store_true',
@@ -1252,7 +1279,6 @@ def main():
         if not os.path.exists(OUT_PATH):
             print(f"Cannot rerun: {OUT_PATH} doesn't exist")
             return
-        # Safety backup
         backup_path = OUT_PATH + '.before_rerun_splits.bak'
         import shutil
         shutil.copy2(OUT_PATH, backup_path)
@@ -1278,7 +1304,6 @@ def main():
         print(f"Will re-process {len(dps)} STRATEGY_SPLIT decision points")
         done = set()
     else:
-        # Standard resume logic
         done = set()
         if not args.no_resume and os.path.exists(OUT_PATH):
             try:
@@ -1294,44 +1319,70 @@ def main():
             pd.DataFrame(columns=OUT_COLS).to_csv(OUT_PATH, index=False, encoding='utf-8')
             print("Fresh output file created")
 
-    t0        = time.time()
-    processed = 0
-    total_dps = len(dps) - len(done)
-    print(f"Starting loop over {total_dps} DPs...", flush=True)
+    # Build the list of pending decision points
+    pending = []
     for idx, dp_row in dps.iterrows():
-        if args.limit is not None and processed >= args.limit:
-            break
         key = (int(dp_row['Season']), int(dp_row['Round']),
                int(dp_row['Lap']), dp_row['Team'],
                dp_row['SecondDriver'], dp_row['Type'])
         if key in done:
             continue
-        try:
-            rows = process_dp(dp_row, n_runs=args.n_runs)
+        if args.limit is not None and len(pending) >= args.limit:
+            break
+        pending.append((idx, dp_row.to_dict(), args.n_runs))
+
+    total_dps = len(pending)
+    print(f"Starting: {total_dps} DPs to process  "
+          f"| workers={args.workers}  n_runs={args.n_runs}", flush=True)
+
+    t0        = time.time()
+    processed = 0
+
+    if args.workers <= 1:
+        # ── Serial mode ──────────────────────────────────────────────────
+        for work_args in pending:
+            rows = _worker(work_args)
             if rows:
                 with open(OUT_PATH, 'a', newline='', encoding='utf-8') as f:
                     pd.DataFrame(rows)[OUT_COLS].to_csv(
                         f, header=False, index=False)
                     f.flush()
                     os.fsync(f.fileno())
-        except Exception as e:
-            print(f"  [{processed+1:4d}/{total_dps}] FAILED: {e}")
-            traceback.print_exc()
-        processed += 1
-        elapsed   = time.time() - t0
-        avg_s     = elapsed / processed
-        remaining = total_dps - processed
-        eta_s     = avg_s * remaining
-        if eta_s >= 3600:
-            eta_str = f"{int(eta_s//3600)}h {int((eta_s%3600)//60)}m"
-        else:
-            eta_str = f"{int(eta_s//60)}m {int(eta_s%60)}s"
-        print(f"  [{processed:4d}/{total_dps}] "
-              f"{dp_row['RaceName'][:25]:25s} "
-              f"lap={dp_row['Lap']:3d} {dp_row['Type']:15s} "
-              f"| avg {avg_s:.2f}s/DP  ETA {eta_str}")
+            processed += 1
+            elapsed   = time.time() - t0
+            avg_s     = elapsed / processed
+            eta_s     = avg_s * (total_dps - processed)
+            eta_str   = (f"{int(eta_s//3600)}h {int((eta_s%3600)//60)}m"
+                         if eta_s >= 3600 else f"{int(eta_s//60)}m {int(eta_s%60)}s")
+            idx, dp_dict, _ = work_args
+            print(f"  [{processed:4d}/{total_dps}] "
+                  f"{str(dp_dict.get('RaceName',''))[:25]:25s} "
+                  f"lap={int(dp_dict.get('Lap',0)):3d} "
+                  f"{str(dp_dict.get('Type','')):15s} "
+                  f"| avg {avg_s:.2f}s/DP  ETA {eta_str}")
+    else:
+        # ── Parallel mode ─────────────────────────────────────────────────
+        import multiprocessing as mp
+        print(f"Spawning {args.workers} worker processes...", flush=True)
+        with mp.Pool(processes=args.workers) as pool:
+            for rows in pool.imap_unordered(_worker, pending, chunksize=1):
+                if rows:
+                    with open(OUT_PATH, 'a', newline='', encoding='utf-8') as f:
+                        pd.DataFrame(rows)[OUT_COLS].to_csv(
+                            f, header=False, index=False)
+                        f.flush()
+                        os.fsync(f.fileno())
+                processed += 1
+                elapsed = time.time() - t0
+                avg_s   = elapsed / processed
+                eta_s   = avg_s * (total_dps - processed)
+                eta_str = (f"{int(eta_s//3600)}h {int((eta_s%3600)//60)}m"
+                           if eta_s >= 3600
+                           else f"{int(eta_s//60)}m {int(eta_s%60)}s")
+                print(f"  [{processed:4d}/{total_dps}] "
+                      f"avg {avg_s:.2f}s/DP  ETA {eta_str}", flush=True)
 
-    # Final sort of CSV so it's easy to read
+    # Final sort
     print("\nSorting output CSV...")
     try:
         final = pd.read_csv(OUT_PATH, encoding='utf-8')

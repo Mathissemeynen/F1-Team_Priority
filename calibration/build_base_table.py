@@ -250,14 +250,6 @@ def main():
             team_pos[(int(s), int(rnd), str(tr['Team']))] = i + 1
 
     # ── Overtake flag per decision point ──────────────────────────────────────
-    dp['Overtake'] = dp['Detail'].apply(parse_overtake)
-    dp_key_cols = ['Season', 'Round', 'Team', 'SecondDriver', 'Lap', 'Type']
-    overtake_lookup = {}
-    for _, r in dp.iterrows():
-        key = (int(r['Season']), int(r['Round']), str(r['Team']),
-               str(r['SecondDriver']), int(r['Lap']), str(r['Type']))
-        overtake_lookup[key] = r['Overtake']
-
     # ── Index the ISTP table by decision point + branch ──────────────────────
     # istp DP key columns
     istp_dp_key = ['Season', 'Round', 'Team', 'SecondDriver', 'DecisionLap', 'Type']
@@ -282,11 +274,7 @@ def main():
                str(r['SecondDriver']), int(r['DecisionLap']), str(r['Type']))
         cf_by_dp.setdefault(key, {})[str(r['Timeline'])] = r
 
-    # ── Build one row per decision point ─────────────────────────────────────
     out_rows = []
-    n_reassigned = 0
-    n_no_istp_kept = 0
-
     # Iterate over unique decision points in the counterfactual table
     cf_dp_keys = sorted(cf_by_dp.keys())
     for key in cf_dp_keys:
@@ -314,48 +302,10 @@ def main():
                 team_opp = str(pr['TeamA'])
                 d2_opp   = str(pr['SecondDriverA'])
 
-        # ── Determine observed branch and apply reassignment if needed ───────
+        # ── Determine observed branch ──────────────────────────────────────────
         obs_lbl = observed_branch_label(dp_type, obs_act)
-        observed_reassigned = False
 
-        if dp_type == 'TEAM_ORDERS':
-            obs_istp = istp_branches.get(obs_lbl, {})
-            if not obs_istp.get('HasISTP', False):
-                # Detected observed branch has no ISTP — try fallback.
-                overtake = overtake_lookup.get(
-                    (season, rnd, team, d2, dec_lap, dp_type))
-                if overtake is True:
-                    alternatives = {'let_by', 'let_them_race'}
-                elif overtake is False:
-                    alternatives = {'hold_station', 'let_them_race'}
-                else:
-                    alternatives = set()
-                # The single fallback candidate is the alternative != detected.
-                # NOTE: a branch "has an ISTP" if it was optimal for at least
-                # one TP value, which is recorded as a non-null TP_low/TP_high.
-                # The HasISTP flag in the istp file is only ever True for the
-                # detected-observed branch, so we must NOT use it here.
-                fallback = None
-                for alt in alternatives:
-                    if alt != obs_lbl and alt in istp_branches:
-                        alt_tp_low = istp_branches[alt].get('TP_low', np.nan)
-                        if pd.notna(alt_tp_low):
-                            fallback = alt
-                            break
-                if fallback is not None:
-                    obs_lbl = fallback
-                    observed_reassigned = True
-                    n_reassigned += 1
-                else:
-                    n_no_istp_kept += 1
-
-        # ── Observed branch ISTP / TP ─────────────────────────────────────────
-        # TP_low / TP_high in the istp file are populated for EVERY branch
-        # that was optimal for at least one TP value. ISTP_low / ISTP_high are
-        # only populated for the detected-observed branch. Since the observed
-        # branch here may have been reassigned, read the interval from
-        # TP_low / TP_high, which is correct for both the original and the
-        # reassigned branch.
+        # ── Observed branch ISTP / TP ──────────────────────────────────────────
         obs_istp = istp_branches.get(obs_lbl, {})
         tp_low   = obs_istp.get('TP_low',  np.nan)
         tp_high  = obs_istp.get('TP_high', np.nan)
@@ -421,7 +371,6 @@ def main():
             # Observed action + ISTP
             'ObservedAction'      : obs_act,
             'ObservedBranch'      : obs_lbl,
-            'ObservedReassigned'  : observed_reassigned,
             'HasISTP'             : has_istp,
             'TP_low'              : tp_low,
             'TP_high'             : tp_high,
@@ -467,7 +416,7 @@ def main():
         'Gap_D1Own_D1Opp', 'Gap_D1Own_D2Own', 'Gap_D1Own_D2Opp',
         'Gap_D1Opp_D2Own', 'Gap_D1Opp_D2Opp', 'Gap_D2Own_D2Opp',
         # Observed action + ISTP
-        'ObservedAction', 'ObservedBranch', 'ObservedReassigned',
+        'ObservedAction', 'ObservedBranch',
         'HasISTP', 'TP_low', 'TP_high',
     ]
     branch_cols = sorted(c for c in base.columns if c.startswith('br_'))
@@ -490,8 +439,6 @@ def main():
     print(f"  Columns               : {len(base.columns)}")
     print(f"  With ISTP             : {base['HasISTP'].sum()} "
           f"({100*base['HasISTP'].sum()/len(base):.1f}%)")
-    print(f"  TEAM_ORDERS reassigned: {n_reassigned}")
-    print(f"  TEAM_ORDERS no-ISTP kept as detected: {n_no_istp_kept}")
     print()
     print("By Type:")
     for t, sub in base.groupby('Type'):
